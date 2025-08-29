@@ -1,93 +1,63 @@
-import { Inspirations, InspirationLink } from "../components/Inspirations";
-
 export function Description() {
-  const links: InspirationLink[] = [
-    { year: 2024, teamName: "Heidelberg", pageName: "description" },
-    { year: 2024, teamName: "Marburg", pageName: "description" },
-    { year: 2024, teamName: "EPFL", pageName: "description" },
-    { year: 2024, teamName: "JU-Krakow", pageName: "description" },
-    { year: 2024, teamName: "UToronto", pageName: "description" },
-    { year: 2023, teamName: "Estonia-TUIT", pageName: "description" },
-  ];
-
   return (
     <>
-      <div className="row mt-4">
-        <div className="col">
-          <div className="bd-callout bd-callout-info">
-            <h4>Bronze Medal Criterion #1: Wiki</h4>
-            <p>Describe how and why you chose your iGEM project.</p>
-            <hr />
-            <p>
-              Visit the{" "}
-              <a href="https://competition.igem.org/judging/medals">
-                Medals page
-              </a>{" "}
-              for more information.
-            </p>
+      <div className="project__description__container">
+        <img src="src/public/images/Banner-project-description.png" alt="banner" className="banner__image" />
+        <section className="description__section">
+          <div className="abstract__text">
+            <img src="src/public/images/project-description.png" alt="project-description" className="project__description__text" />
           </div>
-        </div>
-      </div>
+          <div className="list__container">
+            <div className="list__text">
+              <ul className="topics__list">
+                <li className="li__component">Spreading of arboviruses</li>
+                <li>Arboviruses and travelers</li>
+                <li>Current diagnostic tests</li>
+                <li>Our solution</li>
+              </ul>
+            </div>
+          </div>
+        </section>
 
-      <div className="row mt-4">
-        <div className="col-lg-8">
-          <h2>What Should this Page Contain?</h2>
-          <hr />
-          <ul>
-            <li>
-              Explain the problem your project addresses and its potential
-              impact.
-            </li>
-            <li>
-              Provide a clear and concise summary of your project's goals and
-              objectives.
-            </li>
-            <li>
-              Detail the specific reasons why your team chose this project.
-            </li>
-            <li>
-              Explain the inspiration behind your project, including any prior
-              research or real-world problems that motivated your team.
-            </li>
-            <li>
-              Use illustrations, diagrams, and other visual aids to enhance
-              understanding.
-            </li>
-            <li>
-              Include relevant scientific background, technical details, and
-              experimental approaches.
-            </li>
-          </ul>
-        </div>
-        <Inspirations inspirationLinkList={links} />
-      </div>
-
-      <div className="row mt-4">
-        <div className="col-lg-8">
-          <h2>Tips for Success</h2>
-          <hr />
-          <ul>
-            <li>
-              While providing detailed information, strive for clarity and
-              conciseness.
-            </li>
-            <li>Use summaries and subheadings to organize your content.</li>
-            <li>Utilize visuals to enhance understanding and engagement.</li>
-            <li>Document your research process and sources thoroughly.</li>
-          </ul>
-        </div>
-        <div className="col-lg-4">
-          <h2>References</h2>
-          <hr />
-          <p>
-            Cite all relevant research papers, scientific articles, and other
-            sources that informed your project.
+        <section className="spreading__container">
+          <h1 className="spreading__container__text">Spreading of arboviruses</h1>
+          <p className="spreading__container__paragraph">Global climate change is an undeniable modern reality,
+            profoundly impacting the environment and,
+            by extension, One Health—the interconnected health of people, animals, and our shared environment.
+            Increasingly frequent extreme weather events (floods, hurricanes, heatwaves) significantly influence societal well-being.
+            These environmental and social factors worsen infectious diseases by expanding vector-borne transmission areas. For instance,
+            positive thermal anomalies have intensified dengue incidence, even in historically low-risk areas, leading to epidemic waves as Aedes vectors and arboviruses (Dengue, Zika, Chikungunya) spread to susceptible, unexposed populations. This underscores that the issue is a global concern, not just a local one.
           </p>
-          <p>
-            Create a dedicated "References" section at the end of the page, and
-            use a consistent citation style.
-          </p>
-        </div>
+          <section className="spreading__container__image-section">
+            <img src="src/public/images/description-image.png" alt="description" className="image-description" />
+            <p className="font__text">Fig, 1.  Arbovirus transmissions and Symptoms </p>
+            <h1 className="spreading__container__text">Arboviruses and travelers</h1>
+            <p className="spreading__container__paragraph">According to the European Centre for Disease Prevention and Control (ECDC), there are typically several thousand imported dengue cases reported annually in the European Union and European Economic Area—most linked to travelers returning from endemic areas (e.g., Latin America or Southeast Asia) while Chikungunya and Zika are less frequently imported in comparison to dengue but still contribute notable numbers, particularly during outbreaks in the travelers regions of origin. We learnt that a famous virologist succumbed to a high fever and excruciating joint pain while working tirelessly on a research mission in the heart of the Amazon.</p>
+            <p className="spreading__container__paragraph">The initial diagnosis at the rudimentary mission infirmary was Dengue, a common verdict in the region. However, despite treatment, her condition didn't improve. Weeks later, back at home, exhausted and still with persistent symptoms, a deeper analysis was needed to discard Zika as it can cause serious problems to the baby, as she was pregnant. </p>
+            <p className="spreading__container__paragraph">The delayed diagnosis not only postponed her treatment but plunged her into profound anxiety and uncertainty regarding her baby's health, laying bare the tragic reality that diagnostic accuracy in scenarios of global climate change is a matter of life and death, where the expansion of arboviruses like Zika represents a growing and complex threat that transcends borders.</p>
+            <h1 className="spreading__container__text">Current diagnostic tests</h1>
+            <p className="spreading__container__paragraph">Currently, viral detection relies on molecular assays (for the acute phase) that detect the viral RNA in the bloodstream and serological assays (for the convalescent phase) that recognize anti-viral IgM antibodies, which are the first to be produced during infection. In primary orthoflavivirus infections, IgM can typically be detected 3 to 6 days after symptom onset (WHO, 2012), while as the immune response progresses, IgG antibodies are produced and begin to predominate in the plasma between 5 to 10 days after infection onset. </p>
+            <p className="spreading__container__paragraph">However, diagnosis is challenging due to the genetic similarity among Zika (ZIKV), Dengue (DENV), and Chikungunya (CHKV), which causes similar symptoms (fever, muscle pain) and leads to non-specific test results.</p>
+            <img src="src/public/images/table-one.png" alt="table" />
+             <p className="font__text__last">Table 1. Types of Diagnostic Tests</p>
+            <h1 className="spreading__container__text">Our solution</h1>
+            <p className="spreading__container__paragraph">With the aim of reducing cross-reactivity in serological tests and achieving more reliable results, a first <strong>DiagSyn</strong> test was developed in the 2021 iGEM by our team, Rio_UFRJ_Brazil. In this test, a Dengue multiepitope protein was built, called Ammit, which is able to recognize human antibodies exclusively against dengue. To build this protein, we took advantage of a characteristic of B cells, which is their ability to recognize specific viral sequences called epitopes, in order to produce antibodies against them. </p>
+            <p className="spreading__container__paragraph">Particularly, we used linear epitopes from NS1 and envelope proteins which are more antigenic. Through a DBTL cycle, which included a) design of the proteins, b) its expression and c) assay of the specificity and selectivity testing with Dengue infected sera, we realized that we could build a better protein with enhanced selectivity. In our new approach, we have incorporated the selection of epitopes using bioinformatic tools, by analyzing the length, homology to other flaviviruses and the gravy index, which can indicate the propensity to be immunogenic. We have also compared their homology to SARS-CoV-2, as this virus shares several epitopes to DENV. After selecting the most promising epitopes, we have sorted them arbitrarily to build a multiepitope protein using an array of different linkers. </p>
+            <p className="spreading__container__paragraph">The derived proteins with the best physicochemical properties, structure, and molecular dynamics have been selected. Two Dengue proteins (DEMA.4 and DEMB.4) were selected. We have also increased the number of viruses to ZIKV and CHIKV. As a control, we have included a panflavivirus test which recognizes both ZIKA and DENGUE. This novel strategy enables the accurate detection of antibodies in infected patients, with high specificity, avoiding false positives caused by shared epitopes among these arboviruses. In this project, we have brought DiagSyn to a next level, <strong>DiagSyn2.0!.</strong></p>
+            <p className="spreading__container__paragraph">The tool we have created can be used by any iGEM team to build novel synthetic proteins to be used for diagnostic tests.</p>
+            <p className="spreading__container__paragraph">We also successfully developed a board game and a opsonization game as educational tools to raise dengue fever awareness, between adults and children. Being aware of the burden of arboviral infections on health, we also wrote a recipe book, relating the major symptoms with nutrients that can alleviate and help prevent major symptoms, which will help patients to recover successfully.</p>
+            <img src="src/public/images/last.png" alt="last" />
+             <p className="font__text__last">Fig, 2. “Diagsyn arboviroses Brazil” bord game and “Antigen vs. Antibody” game </p>
+            <a href="#"><img src="src/public/images/button.png" alt="button" className="button__image" /></a>
+            <h1 className="spreading__container__text">References</h1>
+          </section>
+            <section>
+              <p className="spreading__container__paragraph">TAY, Matthew Zirui; WIEHE, Kevin; POLLARA, Justin. Antibody-dependent cellular phagocytosis in antiviral immune responses. <strong>Frontiers in immunology</strong>, v. 10, p. 332, 2019.</p>
+            <p className="spreading__container__paragraph"><strong>World Health Organization</strong>. Handbook for clinical management of dengue. Geneva: WHO; 2012.
+              YE, Jing et al. Immune evasion strategies of flaviviruses. Vaccine, v. 31, n. 3, p. 461-471, 2013.</p>
+            <p className="spreading__container__paragraph">ZHANG, Xingcui et al. Structure and function of capsid protein in flavivirus infection and its applications in the development of vaccines and therapeutics. <strong>Veterinary research</strong>, v. 52, p. 1-14, 2021.</p>
+            </section>
+        </section>
       </div>
     </>
   );

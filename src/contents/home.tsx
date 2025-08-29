@@ -1,13 +1,17 @@
 import First from "../section-home/first";
 import Second from "../section-home/second";
+import Terceiro from "../section-home/third";
 
 export function Home() {
 
 
   return (
     <>
-      <First />
-      <Second/>
+      <section>
+        <First />
+        <Second />
+        <Terceiro/>
+      </section>
     </>
   );
 }

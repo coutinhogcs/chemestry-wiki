@@ -37,9 +37,9 @@ const App = () => {
               element={
                 <>
                   <Header />
-                  <div >
+                  {/* <div > */}
                     <Component />
-                  </div>
+                  {/* </div> */}
                 </>
               }
             />

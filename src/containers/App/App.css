@@ -9,58 +9,74 @@
   --first-family: 'Urbanist', sans-serif;
   --second-family: 'Anton SC', sans-serif;
 }
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
 
-
-html,
-body {
+html, body {
   margin: 0;
   padding: 0;
-  height: 100vh;
-  width: 100vw;
+  width: 100%;
+  height: 100%;
 }
 
-
-.home-section {
-  background-image: url('src/public/images/home.png');
-  background-color: var(--primary-color);
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  width: 300vw;
+.main__home{
+  width: 100%;
   height: 100vh;
+}
+.container-home{
   display: flex;
-
+  flex-direction: column;
 }
-
-.logo {
-  min-width: 5vw;
-  width: 8vw;
-  height: 8vw;
-}
-
-.mosquito {
-  width: 80vw;
-  height: auto;
-  position: absolute;
-  top: 47.5%;
-  left: 18%;
+.image__home{
+  width: 100%;
 }
 
 .text-secao {
   font-family: 'montserrat', sans-serif;
-  position: absolute;
-  font-size: 36px;
-  top: 50%;
-  left: 14%;
+  font-size: 2.25rem;
   font-family: var(--first-family);
   color: #587e5a;
+  position: absolute;
+  top: 50%;
+  left: 14%;
+}
+.mosquito {
+  width: 80%;
+  position: absolute;
+  top: 59.5%;
+  left: 18%;
+}
+.midleAllign {
+    justify-content: center;
+}
+
+@media(max-width: 768px) {
+  .text-secao {
+    font-size: 0.9rem;
+    top: 37%;
+    left: 14%;
+  }
+
+  .mosquito {
+  width: 80%;
+  position: absolute;
+  top: 40%;
+  left: 18%;
+}
+
+}
+.logo {
+  width: 50%;
+  height: 8vw;
 }
 
 
 .left-aligned {
   margin-left: auto;
-  padding-right: 2vh;
-  font-size: 20px;
+  padding-right: 10%;
+  font-size: 1.25rem;
   font-family: 'Urbanist', sans-serif;
 }
 
@@ -77,42 +93,27 @@ body {
   color: var(--secondary-color) !important;
 }
 
-.secao {
-  margin-top: 60px;
-  position: block;
-  display: inline-block;
-}
-
-
-.everything {
-  padding: 10px;
-  margin-top: 10px;
-  font-family: var(--first-family);
-
-}
-
 .line {
   background-color: var(--secondary-color);
   height: 10vh;
 }
 
-.div-bg {
-  background-color: #587e5a;
-  /* background-image: url('src/public/images/fundo.png'); */
-}
 /* PRIMEIRO COMPONENTE */
 .first__container{
+  /* background-image: url('src/public/images/fundo.png'); */
   display: flex;
   margin-left: 35%;
   width: 1174px;
   text-align: end;
 }
-
+.paragraph__container{
+  background-color: #587e5a;
+  width: 100%;
+  padding: 10%;
+}
 .first__text {
-  margin-top: 192px;
   font-family: 'Urbanist' sans-serif;
-  font-size: 64px;
-
+  font-size: 4rem;
   color: white;
 }
 
@@ -128,7 +129,7 @@ body {
 }
 
 .second__component__text{
-  font-size: 55px;
+  font-size: 3.4375rem;
   color: #F5F0E7;
 }
 
@@ -154,7 +155,7 @@ body {
 
 .texto-brasil {
   color: white;
-  font-size: 36px;
+  font-size: 2.25rem;
   font-weight: 400;
 }
 
@@ -171,7 +172,7 @@ body {
   top: 28%;
   left: 63%;
   text-align: end;
-  font-size: 80px;
+  font-size: 5rem;
   font-weight: 200;
 }
 
@@ -179,7 +180,7 @@ body {
   padding-left: 1%;
   padding-bottom: 2%;
   font-family: var(--second-family);
-  font-size: 128px;
+  font-size: 8rem;
   color: var(--primary-color);
   text-align: start;
 }

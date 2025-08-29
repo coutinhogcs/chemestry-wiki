@@ -1,7 +1,7 @@
 export function FourthComponent() {
     return (
         <div className="fourth__container">
-            <img src="src/public/images/info-grafico-arboviroses.png" alt="colecao" className="fourth__component__image" />
+            <img src="https://static.igem.wiki/teams/5813/home/dengue-image.webp" alt="colecao" className="fourth__component__image" />
         </div>
     );
 }

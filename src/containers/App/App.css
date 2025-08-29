@@ -276,19 +276,21 @@ body {
   justify-content: space-around;
   align-items: self-end;
   margin-top: 50px; 
+  margin-bottom: 30px;
 } 
 
 .molecula3{
-  width: 1000px;
+  width: 700px;
    transform: rotate(-15deg);
 }
 .molecula2{
-  width: 700px;
+  width: 690px;
    transform: rotate(15deg);
 }
 .molecula1{
   width: 1000px;
   padding-left: 15%;
+  margin-bottom: 50px;
 }
 
 .text__six__component{

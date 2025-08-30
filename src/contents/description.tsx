@@ -39,7 +39,7 @@ export function Description() {
             <p className="spreading__container__paragraph">Currently, viral detection relies on molecular assays (for the acute phase) that detect the viral RNA in the bloodstream and serological assays (for the convalescent phase) that recognize anti-viral IgM antibodies, which are the first to be produced during infection. In primary orthoflavivirus infections, IgM can typically be detected 3 to 6 days after symptom onset (WHO, 2012), while as the immune response progresses, IgG antibodies are produced and begin to predominate in the plasma between 5 to 10 days after infection onset. </p>
             <p className="spreading__container__paragraph">However, diagnosis is challenging due to the genetic similarity among Zika (ZIKV), Dengue (DENV), and Chikungunya (CHKV), which causes similar symptoms (fever, muscle pain) and leads to non-specific test results.</p>
             <img src="https://static.igem.wiki/teams/5813/projectdescription/table-one.webp" alt="table" />
-             <p className="font__text__last">Table 1. Types of Diagnostic Tests</p>
+            <p className="font__text__last">Table 1. Types of Diagnostic Tests</p>
             <h1 className="spreading__container__text">Our solution</h1>
             <p className="spreading__container__paragraph">With the aim of reducing cross-reactivity in serological tests and achieving more reliable results, a first <strong>DiagSyn</strong> test was developed in the 2021 iGEM by our team, Rio_UFRJ_Brazil. In this test, a Dengue multiepitope protein was built, called Ammit, which is able to recognize human antibodies exclusively against dengue. To build this protein, we took advantage of a characteristic of B cells, which is their ability to recognize specific viral sequences called epitopes, in order to produce antibodies against them. </p>
             <p className="spreading__container__paragraph">Particularly, we used linear epitopes from NS1 and envelope proteins which are more antigenic. Through a DBTL cycle, which included a) design of the proteins, b) its expression and c) assay of the specificity and selectivity testing with Dengue infected sera, we realized that we could build a better protein with enhanced selectivity. In our new approach, we have incorporated the selection of epitopes using bioinformatic tools, by analyzing the length, homology to other flaviviruses and the gravy index, which can indicate the propensity to be immunogenic. We have also compared their homology to SARS-CoV-2, as this virus shares several epitopes to DENV. After selecting the most promising epitopes, we have sorted them arbitrarily to build a multiepitope protein using an array of different linkers. </p>
@@ -47,16 +47,16 @@ export function Description() {
             <p className="spreading__container__paragraph">The tool we have created can be used by any iGEM team to build novel synthetic proteins to be used for diagnostic tests.</p>
             <p className="spreading__container__paragraph">We also successfully developed a board game and a opsonization game as educational tools to raise dengue fever awareness, between adults and children. Being aware of the burden of arboviral infections on health, we also wrote a recipe book, relating the major symptoms with nutrients that can alleviate and help prevent major symptoms, which will help patients to recover successfully.</p>
             <img src="https://static.igem.wiki/teams/5813/projectdescription/last.webp" alt="last" />
-             <p className="font__text__last">Fig, 2. “Diagsyn arboviroses Brazil” bord game and “Antigen vs. Antibody” game </p>
+            <p className="font__text__last">Fig, 2. “Diagsyn arboviroses Brazil” bord game and “Antigen vs. Antibody” game </p>
             <a href="#"><img src="https://static.igem.wiki/teams/5813/projectdescription/button.webp" alt="button" className="button__image" /></a>
             <h1 className="spreading__container__text">References</h1>
           </section>
-            <section>
-              <p className="spreading__container__paragraph">TAY, Matthew Zirui; WIEHE, Kevin; POLLARA, Justin. Antibody-dependent cellular phagocytosis in antiviral immune responses. <strong>Frontiers in immunology</strong>, v. 10, p. 332, 2019.</p>
+          <section>
+            <p className="spreading__container__paragraph">TAY, Matthew Zirui; WIEHE, Kevin; POLLARA, Justin. Antibody-dependent cellular phagocytosis in antiviral immune responses. <strong>Frontiers in immunology</strong>, v. 10, p. 332, 2019.</p>
             <p className="spreading__container__paragraph"><strong>World Health Organization</strong>. Handbook for clinical management of dengue. Geneva: WHO; 2012.
               YE, Jing et al. Immune evasion strategies of flaviviruses. Vaccine, v. 31, n. 3, p. 461-471, 2013.</p>
             <p className="spreading__container__paragraph">ZHANG, Xingcui et al. Structure and function of capsid protein in flavivirus infection and its applications in the development of vaccines and therapeutics. <strong>Veterinary research</strong>, v. 52, p. 1-14, 2021.</p>
-            </section>
+          </section>
         </section>
       </div>
     </>

@@ -1,48 +1,30 @@
-import { Inspirations, InspirationLink } from "../components/Inspirations";
-
 export function Members() {
-  const links: InspirationLink[] = [
-    { year: 2024, teamName: "Waseda-Tokyo", pageName: "members" },
-    { year: 2024, teamName: "Aachen", pageName: "team" },
-    { year: 2024, teamName: "Patras", pageName: "team" },
-    { year: 2024, teamName: "DTU-Denmark", pageName: "team" },
-    { year: 2024, teamName: "Fudan", pageName: "team" },
-  ];
-
   return (
     <>
-      <div className="row">
-        <div className="col-8">
-          <h2>What Should this Page Contain?</h2>
-          <hr />
-          <ul>
-            <li>
-              Include pictures of your teammates, don't forget instructors and
-              advisors!
-            </li>
-            <li>
-              You can add a small biography or a few words from each team
-              member, to tell us what you like, and what motivated you to
-              participate in iGEM.
-            </li>
-            <li>
-              Present your lab environment, your institution, and perhaps
-              glimpses of your city or region.
-            </li>
-            <li>
-              Showcase the expertise and guidance of your instructors and
-              advisors.
-            </li>
-          </ul>
-          <div className="bd-callout bd-callout-info">
-            <strong>Important:</strong> Remember that your wiki will be archived
-            and remain publicly accessible. Be mindful of the personal
-            information you share. Avoid posting sensitive details. Be sure
-            everyone shown in pictures agree to them being shown.
-          </div>
+      <header className="members__banner">
+        <img src="https://static.igem.wiki/teams/5813/team/team-members.webp" alt="team banner" className="teams__banner__image"/>
+      </header>
+
+      <section className="members__section">
+        <img src="https://static.igem.wiki/teams/5813/team/our-team.webp" alt="our team description"  className="teams__description__image"/>
+        <img src="https://static.igem.wiki/teams/5813/team/group-image.webp" alt="group image" className="teams__group__image"/>
+      </section>
+
+      <article className="members__container">
+        <div className="members__images__left">
+          <img src="https://static.igem.wiki/teams/5813/team/member-ana-goulart.webp" alt="member ana goulart" />
+          <img src="https://static.igem.wiki/teams/5813/team/member-ananda.webp" alt="member ananda" />
+          <img src="https://static.igem.wiki/teams/5813/team/member-clarissa-rodrigues.webp" alt="member clarissa rodrigues" />
+          <img src="https://static.igem.wiki/teams/5813/team/member-ana-souza.webp" alt="member ana souza" />
+          <img src="https://static.igem.wiki/teams/5813/team/member-ellen.webp" alt="member ellen" />
+          <img src="https://static.igem.wiki/teams/5813/team/member-gabriel.webp" alt="member gabriel" />
         </div>
-        <Inspirations inspirationLinkList={links} />
-      </div>
+        <div className="members__images__right">
+          <img src="https://static.igem.wiki/teams/5813/team/member-clarissa-chacon.webp" alt="member clarissa chacon" />
+          <img src="https://static.igem.wiki/teams/5813/team/member-anavitoria.webp" alt="member ana victoria" />
+          <img src="https://static.igem.wiki/teams/5813/team/member-marcele.webp" alt="member marcele" />
+        </div>
+      </article>
     </>
   );
 }

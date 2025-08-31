@@ -507,3 +507,52 @@ body {
   transform: scale(1.1);
   /* aumenta 10% */
 }
+
+.members__banner{
+  width: 100%;
+  height: auto;
+}
+.teams__banner__image{
+  width: 100%;
+  height: auto;
+}
+
+.members__section{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width:100%;
+  gap: 50px;
+}
+
+.teams__description__image{
+  width: 50%;
+}
+
+.teams__group__image{
+  width: 70%;
+}
+
+.members__container{
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 1%;
+}
+.members__images__left, 
+.members__images__right{
+ display: flex;
+ flex-direction: column;
+ gap: 10px; /* espaço entre as imagens */
+ width: 40%;
+}
+.members__images__right{
+  margin-top: 10%;
+  gap: 60px; 
+}
+.members__images__left{
+  gap: 60px;
+}

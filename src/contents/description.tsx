@@ -4,10 +4,7 @@ export function Description() {
       <div className="project__description__container">
         <img src="https://static.igem.wiki/teams/5813/projectdescription/banner-project-description.webp" alt="banner" className="banner__image" />
         <section className="description__section">
-          <div className="abstract__text">
             <img src="https://static.igem.wiki/teams/5813/projectdescription/project-description.webp" alt="project-description" className="project__description__text" />
-          </div>
-          <div className="list__container">
             <div className="list__text">
               <ul className="topics__list">
                 <li className="li__component">Spreading of arboviruses</li>
@@ -16,7 +13,6 @@ export function Description() {
                 <li>Our solution</li>
               </ul>
             </div>
-          </div>
         </section>
 
         <section className="spreading__container">
@@ -38,7 +34,7 @@ export function Description() {
             <h1 className="spreading__container__text">Current diagnostic tests</h1>
             <p className="spreading__container__paragraph">Currently, viral detection relies on molecular assays (for the acute phase) that detect the viral RNA in the bloodstream and serological assays (for the convalescent phase) that recognize anti-viral IgM antibodies, which are the first to be produced during infection. In primary orthoflavivirus infections, IgM can typically be detected 3 to 6 days after symptom onset (WHO, 2012), while as the immune response progresses, IgG antibodies are produced and begin to predominate in the plasma between 5 to 10 days after infection onset. </p>
             <p className="spreading__container__paragraph">However, diagnosis is challenging due to the genetic similarity among Zika (ZIKV), Dengue (DENV), and Chikungunya (CHKV), which causes similar symptoms (fever, muscle pain) and leads to non-specific test results.</p>
-            <img src="https://static.igem.wiki/teams/5813/projectdescription/table-one.webp" alt="table" />
+            <img src="https://static.igem.wiki/teams/5813/projectdescription/table-one.webp" alt="table" className="table__image" />
             <p className="font__text__last">Table 1. Types of Diagnostic Tests</p>
             <h1 className="spreading__container__text">Our solution</h1>
             <p className="spreading__container__paragraph">With the aim of reducing cross-reactivity in serological tests and achieving more reliable results, a first <strong>DiagSyn</strong> test was developed in the 2021 iGEM by our team, Rio_UFRJ_Brazil. In this test, a Dengue multiepitope protein was built, called Ammit, which is able to recognize human antibodies exclusively against dengue. To build this protein, we took advantage of a characteristic of B cells, which is their ability to recognize specific viral sequences called epitopes, in order to produce antibodies against them. </p>
@@ -46,9 +42,9 @@ export function Description() {
             <p className="spreading__container__paragraph">The derived proteins with the best physicochemical properties, structure, and molecular dynamics have been selected. Two Dengue proteins (DEMA.4 and DEMB.4) were selected. We have also increased the number of viruses to ZIKV and CHIKV. As a control, we have included a panflavivirus test which recognizes both ZIKA and DENGUE. This novel strategy enables the accurate detection of antibodies in infected patients, with high specificity, avoiding false positives caused by shared epitopes among these arboviruses. In this project, we have brought DiagSyn to a next level, <strong>DiagSyn2.0!.</strong></p>
             <p className="spreading__container__paragraph">The tool we have created can be used by any iGEM team to build novel synthetic proteins to be used for diagnostic tests.</p>
             <p className="spreading__container__paragraph">We also successfully developed a board game and a opsonization game as educational tools to raise dengue fever awareness, between adults and children. Being aware of the burden of arboviral infections on health, we also wrote a recipe book, relating the major symptoms with nutrients that can alleviate and help prevent major symptoms, which will help patients to recover successfully.</p>
-            <img src="https://static.igem.wiki/teams/5813/projectdescription/last.webp" alt="last" />
+            <img src="https://static.igem.wiki/teams/5813/projectdescription/last.webp" alt="last" className="last__image"/>
             <p className="font__text__last">Fig, 2. “Diagsyn arboviroses Brazil” bord game and “Antigen vs. Antibody” game </p>
-            <a href="#"><img src="https://static.igem.wiki/teams/5813/projectdescription/button.webp" alt="button" className="button__image" /></a>
+            <a href="/rio-ufrj-brazil/education"><img src="https://static.igem.wiki/teams/5813/projectdescription/button.webp" alt="button" className="button__image" /></a>
             <h1 className="spreading__container__text">References</h1>
           </section>
           <section>

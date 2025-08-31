@@ -1,48 +1,19 @@
-import { Inspirations, InspirationLink } from "../components/Inspirations";
-
 export function Education() {
-  const links: InspirationLink[] = [
-    { year: 2024, teamName: "CityU-HongKong", pageName: "education" },
-    { year: 2024, teamName: "CJUH-JLU-China", pageName: "education" },
-    { year: 2024, teamName: "Keystone", pageName: "education" },
-    { year: 2024, teamName: "Stanford", pageName: "education" },
-    { year: 2024, teamName: "GEMS-Taiwan", pageName: "education" },
-    { year: 2024, teamName: "Heidelberg", pageName: "education" },
-  ];
-
   return (
     <>
-      <div className="row mt-4">
-        <div className="col">
-          <div className="bd-callout bd-callout-info">
-            <h4>Best Education</h4>
-            <p>
-              Innovative educational tools and outreach activities have the
-              ability to establish a two-way dialogue with new communities by
-              discussing public values and the science behind synthetic biology.
-              How have you developed new opportunities to include more people in
-              shaping synthetic biology? Education activities do not have to be
-              directly related to your project but may look at wider issues of
-              iGEM or synthetic biology. Education activities must promote
-              scientific learning and avoid simply proselytizing or marketing
-              synthetic biology and/or iGEM. Document your approach, and what
-              was learned by everyone involved, to compete for this award.
-            </p>
-            <hr />
-            <p>
-              Visit the{" "}
-              <a href="https://competition.igem.org/judging/special-prizes">
-                Special Prizes page
-              </a>{" "}
-              for more information.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div className="row mt-4">
-        <Inspirations inspirationLinkList={links} />
-      </div>
+      <header className="header__education__container">
+        <h1 className="education__header__title">"Education is the most powerful weapon you can use to change the world"</h1>
+        <h2 className="education__header__subtitle">Nelson Mandela</h2>
+      </header>
+      <section className="education__container">
+        {/* <img src="https://static.igem.wiki/teams/5813/educacional/linhaondulada.svg" alt="abc" />
+        <img src="https://static.igem.wiki/teams/5813/educacional/macoteabc.svg" alt="mascote" /> */}
+      </section>
+      <section className="education__text__container">
+        <h1 className="education__title">Our goal</h1>
+        <p className="education__paragrath">Guided by this conviction, we use scientific education as our main tool to fight arboviruses and bring synthetic biology closer to society. With each workshop, game, or activity, we transform classrooms and public spaces into living laboratories for learning. We included a range of activities, that vary from a Memory Game and a recipe book, that teach about nutrition during a dengue infection,  to the Antigen vs. Antibody activity, that simulates the human body’s defense system. Our initiatives demonstrate that learning science can be fun, inclusive, and transformative. More than just informing, we aim to generate lasting social impact by empowering multipliers who can carry this knowledge beyond our activities.</p>
+        <p className="education__paragrath"> Our initiatives were designed to engage different audiences: children, youth, the general community, and professionals in science. Always in a creative, accessible, and transformative way.</p>
+      </section>
     </>
   );
 }

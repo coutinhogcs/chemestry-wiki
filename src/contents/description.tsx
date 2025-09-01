@@ -7,17 +7,17 @@ export function Description() {
             <img src="https://static.igem.wiki/teams/5813/projectdescription/project-description.webp" alt="project-description" className="project__description__text" />
             <div className="list__text">
               <ul className="topics__list">
-                <li className="li__component">Spreading of arboviruses</li>
-                <li>Arboviruses and travelers</li>
-                <li>Current diagnostic tests</li>
-                <li>Our solution</li>
+                <li><a href="#spreading__of__arboviruses" className="sumario">Spreading of arboviruses</a></li>
+                <li><a href="#arboviruses__and__travelers" className="sumario">Arboviruses and travelers</a></li>
+                <li><a href="#current__diagnostic__tests" className="sumario">Current diagnostic tests</a></li>
+                <li><a href="#our__solution" className="sumario">Our solution</a></li>
               </ul>
             </div>
         </section>
 
         <section className="spreading__container">
-          <h1 className="spreading__container__text">Spreading of arboviruses</h1>
-          <p className="spreading__container__paragraph">Global climate change is an undeniable modern reality,
+          <h1 className="spreading__container__text" id="spreading__of__arboviruses">Spreading of arboviruses</h1>
+          <p className="spreading__container__paragraph" >Global climate change is an undeniable modern reality,
             profoundly impacting the environment and,
             by extension, One Health—the interconnected health of people, animals, and our shared environment.
             Increasingly frequent extreme weather events (floods, hurricanes, heatwaves) significantly influence societal well-being.
@@ -27,16 +27,16 @@ export function Description() {
           <section className="spreading__container__image-section">
             <img src="https://static.igem.wiki/teams/5813/projectdescription/description-image.webp" alt="description" className="image-description" />
             <p className="font__text">Fig, 1.  Arbovirus transmissions and Symptoms </p>
-            <h1 className="spreading__container__text">Arboviruses and travelers</h1>
+            <h1 className="spreading__container__text" id="arboviruses__and__travelers">Arboviruses and travelers</h1>
             <p className="spreading__container__paragraph">According to the European Centre for Disease Prevention and Control (ECDC), there are typically several thousand imported dengue cases reported annually in the European Union and European Economic Area—most linked to travelers returning from endemic areas (e.g., Latin America or Southeast Asia) while Chikungunya and Zika are less frequently imported in comparison to dengue but still contribute notable numbers, particularly during outbreaks in the travelers regions of origin. We learnt that a famous virologist succumbed to a high fever and excruciating joint pain while working tirelessly on a research mission in the heart of the Amazon.</p>
             <p className="spreading__container__paragraph">The initial diagnosis at the rudimentary mission infirmary was Dengue, a common verdict in the region. However, despite treatment, her condition didn't improve. Weeks later, back at home, exhausted and still with persistent symptoms, a deeper analysis was needed to discard Zika as it can cause serious problems to the baby, as she was pregnant. </p>
             <p className="spreading__container__paragraph">The delayed diagnosis not only postponed her treatment but plunged her into profound anxiety and uncertainty regarding her baby's health, laying bare the tragic reality that diagnostic accuracy in scenarios of global climate change is a matter of life and death, where the expansion of arboviruses like Zika represents a growing and complex threat that transcends borders.</p>
-            <h1 className="spreading__container__text">Current diagnostic tests</h1>
+            <h1 className="spreading__container__text" id="current__diagnostic__tests">Current diagnostic tests</h1>
             <p className="spreading__container__paragraph">Currently, viral detection relies on molecular assays (for the acute phase) that detect the viral RNA in the bloodstream and serological assays (for the convalescent phase) that recognize anti-viral IgM antibodies, which are the first to be produced during infection. In primary orthoflavivirus infections, IgM can typically be detected 3 to 6 days after symptom onset (WHO, 2012), while as the immune response progresses, IgG antibodies are produced and begin to predominate in the plasma between 5 to 10 days after infection onset. </p>
             <p className="spreading__container__paragraph">However, diagnosis is challenging due to the genetic similarity among Zika (ZIKV), Dengue (DENV), and Chikungunya (CHKV), which causes similar symptoms (fever, muscle pain) and leads to non-specific test results.</p>
             <img src="https://static.igem.wiki/teams/5813/projectdescription/table-one.webp" alt="table" className="table__image" />
             <p className="font__text__last">Table 1. Types of Diagnostic Tests</p>
-            <h1 className="spreading__container__text">Our solution</h1>
+            <h1 className="spreading__container__text" id="our__solution">Our solution</h1>
             <p className="spreading__container__paragraph">With the aim of reducing cross-reactivity in serological tests and achieving more reliable results, a first <strong>DiagSyn</strong> test was developed in the 2021 iGEM by our team, Rio_UFRJ_Brazil. In this test, a Dengue multiepitope protein was built, called Ammit, which is able to recognize human antibodies exclusively against dengue. To build this protein, we took advantage of a characteristic of B cells, which is their ability to recognize specific viral sequences called epitopes, in order to produce antibodies against them. </p>
             <p className="spreading__container__paragraph">Particularly, we used linear epitopes from NS1 and envelope proteins which are more antigenic. Through a DBTL cycle, which included a) design of the proteins, b) its expression and c) assay of the specificity and selectivity testing with Dengue infected sera, we realized that we could build a better protein with enhanced selectivity. In our new approach, we have incorporated the selection of epitopes using bioinformatic tools, by analyzing the length, homology to other flaviviruses and the gravy index, which can indicate the propensity to be immunogenic. We have also compared their homology to SARS-CoV-2, as this virus shares several epitopes to DENV. After selecting the most promising epitopes, we have sorted them arbitrarily to build a multiepitope protein using an array of different linkers. </p>
             <p className="spreading__container__paragraph">The derived proteins with the best physicochemical properties, structure, and molecular dynamics have been selected. Two Dengue proteins (DEMA.4 and DEMB.4) were selected. We have also increased the number of viruses to ZIKV and CHIKV. As a control, we have included a panflavivirus test which recognizes both ZIKA and DENGUE. This novel strategy enables the accurate detection of antibodies in infected patients, with high specificity, avoiding false positives caused by shared epitopes among these arboviruses. In this project, we have brought DiagSyn to a next level, <strong>DiagSyn2.0!.</strong></p>

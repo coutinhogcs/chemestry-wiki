@@ -24,7 +24,7 @@ body {
   padding: 0;
   width: 100%;
   height: 100%;
-  
+
 }
 
 .main__home {
@@ -421,10 +421,11 @@ body {
 }
 
 
-.project__description__container{
+.project__description__container {
   width: 100%;
   background-color: var(--backgroundcolor);
 }
+
 .description__section {
   width: 100%;
   display: flex;
@@ -435,13 +436,16 @@ body {
   align-items: center;
   justify-content: center;
 }
+
 .project__description__text {
   width: 70%;
 }
+
 .banner__image {
   width: 70%;
   height: auto;
 }
+
 .list__text {
   width: 30%;
   padding: 2%;
@@ -453,6 +457,11 @@ body {
   font-weight: 700;
   margin-right: 7%;
   margin-bottom: 9%;
+}
+
+.sumario {
+  text-decoration: none;
+  color: var(--primary-color);
 }
 
 .spreading__container {
@@ -483,9 +492,11 @@ body {
   width: 60%;
   margin-left: 18%;
 }
-.table__image{
+
+.table__image {
   width: 100%;
 }
+
 .font__text {
   font-size: 1.5rem;
   color: #1F7559;
@@ -498,8 +509,9 @@ body {
   color: #1F7559;
   font-weight: 500;
 }
-.last__image{
- width: 70%; 
+
+.last__image {
+  width: 70%;
 }
 
 .button__image {
@@ -513,35 +525,36 @@ body {
   /* aumenta 10% */
 }
 
-.members__banner{
+.members__banner {
   background-color: var(--backgroundcolor);
   width: 100%;
   height: auto;
 }
-.teams__banner__image{
+
+.teams__banner__image {
   width: 100%;
   height: auto;
 }
 
-.members__section{
+.members__section {
   background-color: var(--backgroundcolor);
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  width:100%;
+  width: 100%;
   gap: 50px;
 }
 
-.teams__description__image{
+.teams__description__image {
   width: 50%;
 }
 
-.teams__group__image{
+.teams__group__image {
   width: 70%;
 }
 
-.members__container{
+.members__container {
   width: 100%;
   display: flex;
   flex-direction: row;
@@ -550,22 +563,31 @@ body {
   margin-top: 1%;
   background-color: var(--backgroundcolor);
 }
-.members__images__left, 
-.members__images__right{
- display: flex;
- flex-direction: column;
- gap: 10px; /* espaço entre as imagens */
- width: 40%;
+
+.members__images__left,
+.members__images__right {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  /* espaço entre as imagens */
+  width: 40%;
 }
-.members__images__right{
+
+.members__images__right {
   margin-top: 10%;
-  gap: 60px; 
-}
-.members__images__left{
   gap: 60px;
 }
 
-.header__education__container{
+.members__images__left {
+  gap: 60px;
+}
+
+
+.education__page {
+  background-color: var(--backgroundcolor);
+}
+
+.header__education__container {
   margin-top: 3%;
   width: 100%;
   display: flex;
@@ -575,7 +597,7 @@ body {
   gap: 45px;
 }
 
-.education__header__title{
+.education__header__title {
   width: 60%;
   font-size: 4rem;
   text-align: end;
@@ -584,15 +606,15 @@ body {
   color: #1F7559;
 }
 
-.education__header__subtitle{
+.education__header__subtitle {
   margin-left: 60%;
   color: #FFA600;
   font-size: 4rem;
   font-weight: 700;
-  font-family: var(--first-family) ;
+  font-family: var(--first-family);
 }
 
-.education__container{
+.education__container {
   width: 100%;
   display: flex;
   flex-direction: column-reverse;
@@ -600,32 +622,53 @@ body {
 }
 
 
-.education__text__container{
- width: 50%; 
- margin: 5%;
+.education__text__container {
+  width: 50%;
+  margin: 5%;
   display: flex;
   flex-direction: column;
   gap: 30px;
 }
 
-.education__title{
+.education__title {
   color: #FFA600;
   font-family: var(--first-family);
   font-size: 6rem;
   font-weight: 700;
 }
 
-.education__paragrath{
+.education__paragrath {
   color: #1F7559;
   font-family: var(--first-family);
   font-size: 2.25rem;
-  font-weight: 400;
+  font-weight: 700;
   text-align: justify;
 }
-.members__page{
+
+.members__page {
   background-color: var(--backgroundcolor);
 }
 
+.entrepreneurship__page{
+  background-color: var(--backgroundcolor);
+}
+.entrepreneurship__header__container{
+  width: 100%;
+}
+.entrepreneurship__banner{
+  width: 100%;
+}
+
+.human__practices__page{
+  background-color: var(--backgroundcolor);
+}
+
+.human__practices__header__container{
+  width: 100%;
+}
+.human__practices__banner{
+  width: 80%;
+}
 @media(max-width: 768px) {
   .component__header__text {
     font-size: 0.9rem;
@@ -670,34 +713,37 @@ body {
   .texto-sobreposto {
     top: 25%;
   }
-.description__section{
-  flex-direction: column;
-  margin-top: 50px;
-}
-.spreading__container__text{
-  font-size: 1.6rem;
-}
 
-  .spreading__container__paragraph{
+  .description__section {
+    flex-direction: column;
+    margin-top: 50px;
+  }
+
+  .spreading__container__text {
+    font-size: 1.6rem;
+  }
+
+  .spreading__container__paragraph {
     font-size: 0.9rem;
   }
 
-  .list__text{
+  .list__text {
     font-size: 1rem;
   }
 
-  .button__image{
+  .button__image {
     padding-left: 1%;
   }
 
-  .font__text{
-    font-size: 0.6rem;
-  }
-  .font__text__last{
+  .font__text {
     font-size: 0.6rem;
   }
 
-  .members__container{
+  .font__text__last {
+    font-size: 0.6rem;
+  }
+
+  .members__container {
     display: flex;
     flex-direction: column;
     justify-content: center;

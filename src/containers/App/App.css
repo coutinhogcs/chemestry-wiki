@@ -451,12 +451,16 @@ body {
   padding: 2%;
   border-radius: 30px;
   background-color: #557756;
-  font-size: 2.5rem;
+  font-size: 1.5rem;
   color: #FFFBD6;
   font-family: var(--first-family);
   font-weight: 700;
   margin-right: 7%;
   margin-bottom: 9%;
+}
+
+.article__description{
+  display: flex;
 }
 
 .sumario {

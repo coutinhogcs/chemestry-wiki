@@ -1,7 +1,8 @@
 export function Members() {
   return (
     <>
-      <header className="members__banner">
+     <div className="members__page">
+ <header className="members__banner">
         <img src="https://static.igem.wiki/teams/5813/team/team-members.webp" alt="team banner" className="teams__banner__image"/>
       </header>
 
@@ -25,6 +26,7 @@ export function Members() {
           <img src="https://static.igem.wiki/teams/5813/team/member-marcele.webp" alt="member marcele" />
         </div>
       </article>
+     </div>
     </>
   );
 }

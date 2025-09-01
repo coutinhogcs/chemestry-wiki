@@ -465,17 +465,17 @@ body {
 }
 
 .spreading__container {
-  width: 70%;
+  width: 50%;
   margin-left: 100px;
 }
 
 .spreading__container__text {
-  font-size: 4rem;
+  font-size: 3rem;
   color: #FFA600;
 }
 
 .spreading__container__paragraph {
-  font-size: 2.25rem;
+  font-size: 1.5rem;
   text-align: justify;
   color: #1F7559;
   font-family: var(--first-family);
@@ -547,15 +547,16 @@ body {
 }
 
 .teams__description__image {
-  width: 50%;
+  width: 40%;
 }
 
 .teams__group__image {
-  width: 70%;
+  width: 50%;
 }
 
 .members__container {
-  width: 100%;
+  margin-left: 10%;
+  width: 80%;
   display: flex;
   flex-direction: row;
   gap: 20px;

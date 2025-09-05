@@ -16,7 +16,7 @@ import {
   Inclusivity,
   Measurement,
   Model,
-  Plant,
+  Parts,
   Software,
   Sustainability,
 } from "./contents";
@@ -123,10 +123,10 @@ const Pages: (Page | Folder)[] = [
         lead: "Synthetic Biology needs great measurement approaches for characterizing parts, and efficient new methods for characterizing many parts at once. Describe your measurement approaches on this page.",
       },
       {
-        name: "Plant",
-        title: "Plant",
-        path: "/plant",
-        component: Plant,
+        name: "Parts",
+        title: "Parts",
+        path: "/Parts",
+        component: Parts,
         lead: "This award is designed to celebrate exemplary work done in plant synthetic biology.",
       },
       {

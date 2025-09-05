@@ -438,7 +438,7 @@ body {
 }
 
 .project__description__text {
-  width: 70%;
+  width: 50%;
 }
 
 .banner__image {
@@ -474,7 +474,7 @@ body {
 }
 
 .spreading__container__text {
-  font-size: 3rem;
+  font-size: 2.25rem;
   color: #FFA600;
 }
 
@@ -674,6 +674,43 @@ body {
 .human__practices__banner{
   width: 80%;
 }
+.container__parts{
+  height: 100vh;
+  background-color: var(--backgroundcolor);
+}
+.header__container__banner__parts{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 2.5em;
+}
+
+.banner__image__parts{
+  width: 70%;
+  height: auto;
+  margin-top: 5%;
+}
+
+.description__image__parts{
+  width: 55%;
+}
+.body__container__parts{
+  display: flex;
+  flex-direction: column;
+  margin: 5%;
+  gap: 2.5em;
+}
+
+.bloco__image__parts{
+  width: 82%;
+  margin-left: 7%;
+}
+.bloco__image__parts__b{
+  width: 80%;
+  margin-left: 10%;
+}
+
 @media(max-width: 768px) {
   .component__header__text {
     font-size: 0.9rem;

@@ -551,7 +551,7 @@ body {
 }
 
 .teams__description__image {
-  width: 40%;
+  width: 50%;
 }
 
 .teams__group__image {
@@ -575,7 +575,7 @@ body {
   flex-direction: column;
   gap: 10px;
   /* espaço entre as imagens */
-  width: 40%;
+  width: 55%;
 }
 
 .members__images__right {
@@ -586,8 +586,23 @@ body {
 .members__images__left {
   gap: 60px;
 }
+.adv__section{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1.5em;
+}
+.adv__image{
+  width: 70%;
+  margin-top: 5%;
+}
 
-
+.pls__image{
+  width: 70%;
+  margin-top: 5%;
+  margin-bottom: 5%;
+}
 .education__page {
   background-color: var(--backgroundcolor);
 }
@@ -600,22 +615,6 @@ body {
   background-repeat: no-repeat;
 }
 
-.education__header__title {
-  width: 60%;
-  font-size: 4rem;
-  text-align: end;
-  font-family: var(--first-family);
-  font-weight: 700;
-  color: #1F7559;
-}
-
-.education__header__subtitle {
-  margin-left: 60%;
-  color: #FFA600;
-  font-size: 4rem;
-  font-weight: 700;
-  font-family: var(--first-family);
-}
 
 .education__container {
   width: 100%;
@@ -647,7 +646,22 @@ body {
   font-weight: 700;
   text-align: justify;
 }
-
+.education__section{
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.palestra__image{
+  width: 100%;
+  margin-top: 5%;
+}
+.subtitle__text__educational{
+  
+  margin-left: 3%;
+  color: #1F7559;
+  font-family: var(--first-family);
+  font-size: 1.5rem;
+}
 .members__page {
   background-color: var(--backgroundcolor);
 }
@@ -709,6 +723,11 @@ body {
   margin-left: 10%;
 }
 
+.liners{
+  width: 100%;
+  height: 4em;
+  background-color: var(--secondary-color);
+}
 @media(max-width: 768px) {
   .component__header__text {
     font-size: 0.9rem;

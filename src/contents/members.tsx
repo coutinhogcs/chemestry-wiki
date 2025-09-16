@@ -18,12 +18,14 @@ export function Members() {
             <img src="https://static.igem.wiki/teams/5813/team/member-clarissa-rodrigues.webp" alt="member clarissa rodrigues" />
             <img src="https://static.igem.wiki/teams/5813/team/member-ana-souza.webp" alt="member ana souza" />
             <img src="https://static.igem.wiki/teams/5813/team/member-ellen.webp" alt="member ellen" />
-            <img src="https://static.igem.wiki/teams/5813/team/member-gabriel.webp" alt="member gabriel" />
+            
           </div>
           <div className="members__images__right">
             <img src="https://static.igem.wiki/teams/5813/team/member-clarissa-chacon.webp" alt="member clarissa chacon" />
             <img src="https://static.igem.wiki/teams/5813/team/member-anavitoria.webp" alt="member ana victoria" />
             <img src="https://static.igem.wiki/teams/5813/team/member-marcele.webp" alt="member marcele" />
+            <img src="https://static.igem.wiki/teams/5813/team/lucas.webp" alt="member lucas" />
+            <img src="https://static.igem.wiki/teams/5813/team/member-gabriel.webp" alt="member gabriel" />
           </div>
         </article>
         <section className="adv__section">

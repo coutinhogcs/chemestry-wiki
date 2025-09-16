@@ -15,6 +15,7 @@
 #root {
   min-height: 100vh;
   width: 100%;
+  background-color: var(--backgroundcolor);
 }
 
 html,
@@ -429,34 +430,30 @@ body {
 .description__section {
   width: 100%;
   display: flex;
-  justify-content: center;
-  align-items: center;
   margin-top: 200px;
   display: flex;
-  align-items: center;
-  justify-content: center;
 }
 
 .project__description__text {
-  width: 50%;
+  width: 60%;
 }
 
 .banner__image {
-  width: 70%;
+  width: 100%;
   height: auto;
 }
 
 .list__text {
-  width: 30%;
-  padding: 2%;
-  border-radius: 30px;
   background-color: #557756;
-  font-size: 1.5rem;
   color: #FFFBD6;
+  width: 15em;
+  height: 10em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1.875rem;
   font-family: var(--first-family);
   font-weight: 700;
-  margin-right: 7%;
-  margin-bottom: 9%;
 }
 
 .article__description{
@@ -469,7 +466,7 @@ body {
 }
 
 .spreading__container {
-  width: 50%;
+  width: 65%;
   margin-left: 100px;
 }
 
@@ -493,8 +490,7 @@ body {
 }
 
 .image-description {
-  width: 60%;
-  margin-left: 18%;
+  width: 100%;
 }
 
 .table__image {
@@ -505,7 +501,6 @@ body {
   font-size: 1.5rem;
   color: #1F7559;
   font-weight: 500;
-  margin-left: 20%;
 }
 
 .font__text__last {
@@ -551,7 +546,7 @@ body {
 }
 
 .teams__description__image {
-  width: 50%;
+  width: 70%;
 }
 
 .teams__group__image {
@@ -705,7 +700,7 @@ body {
 }
 
 .description__image__parts{
-  width: 55%;
+  width: 70%;
 }
 .body__container__parts{
   display: flex;
@@ -715,12 +710,10 @@ body {
 }
 
 .bloco__image__parts{
-  width: 82%;
-  margin-left: 7%;
+  width: 100%;
 }
 .bloco__image__parts__b{
-  width: 80%;
-  margin-left: 10%;
+  width: 100%;
 }
 
 .liners{
@@ -728,6 +721,38 @@ body {
   height: 4em;
   background-color: var(--secondary-color);
 }
+.contribution__container{
+  width: 100%;
+}
+.contribution__banner__container{
+  width: 90%;
+  padding-left: 5%;
+}
+.image__tag{
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 1%;
+}
+.image__contribution{
+  width: 30%;
+}
+.subtittle{
+  color: var(--secondary-color);
+  font-size: 2rem;
+  font-family: var(--first-family);
+  font-weight: 700;
+}
+.subparagrath{
+  font-family: var(--first-family);
+  font-weight: 700;
+  color: var(--third-color);
+  text-align: justify;
+  font-size: 1.5rem;
+}
+
+
 @media(max-width: 768px) {
   .component__header__text {
     font-size: 0.9rem;

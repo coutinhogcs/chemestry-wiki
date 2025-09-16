@@ -4,17 +4,16 @@ export function Description() {
       <div className="project__description__container">
         <img src="https://static.igem.wiki/teams/5813/projectdescription/banner-project-description.webp" alt="banner" className="banner__image" />
         <section className="description__section">
-            <img src="https://static.igem.wiki/teams/5813/projectdescription/project-description.webp" alt="project-description" className="project__description__text" />
-            <div className="list__text">
-              <ul className="topics__list">
-                <li><a href="#spreading__of__arboviruses" className="sumario">Spreading of arboviruses</a></li>
-                <li><a href="#arboviruses__and__travelers" className="sumario">Arboviruses and travelers</a></li>
-                <li><a href="#current__diagnostic__tests" className="sumario">Current diagnostic tests</a></li>
-                <li><a href="#our__solution" className="sumario">Our solution</a></li>
-              </ul>
-            </div>
+          <img src="https://static.igem.wiki/teams/5813/projectdescription/project-description.webp" alt="project-description" className="project__description__text" />
+          <div className="list__text">
+          <ul>
+            <li><a href="#spreading__of__arboviruses" className="sumario">Spreading of arboviruses</a></li>
+            <li><a href="#arboviruses__and__travelers" className="sumario">Arboviruses and travelers</a></li>
+            <li><a href="#current__diagnostic__tests" className="sumario">Current diagnostic tests</a></li>
+            <li><a href="#our__solution" className="sumario">Our solution</a></li>
+          </ul>
+        </div>
         </section>
-
         <section className="spreading__container">
           <h1 className="spreading__container__text" id="spreading__of__arboviruses">Spreading of arboviruses</h1>
           <p className="spreading__container__paragraph" >Global climate change is an undeniable modern reality,
@@ -42,7 +41,7 @@ export function Description() {
             <p className="spreading__container__paragraph">The derived proteins with the best physicochemical properties, structure, and molecular dynamics have been selected. Two Dengue proteins (DEMA.4 and DEMB.4) were selected. We have also increased the number of viruses to ZIKV and CHIKV. As a control, we have included a panflavivirus test which recognizes both ZIKA and DENGUE. This novel strategy enables the accurate detection of antibodies in infected patients, with high specificity, avoiding false positives caused by shared epitopes among these arboviruses. In this project, we have brought DiagSyn to a next level, <strong>DiagSyn2.0!.</strong></p>
             <p className="spreading__container__paragraph">The tool we have created can be used by any iGEM team to build novel synthetic proteins to be used for diagnostic tests.</p>
             <p className="spreading__container__paragraph">We also successfully developed a board game and a opsonization game as educational tools to raise dengue fever awareness, between adults and children. Being aware of the burden of arboviral infections on health, we also wrote a recipe book, relating the major symptoms with nutrients that can alleviate and help prevent major symptoms, which will help patients to recover successfully.</p>
-            <img src="https://static.igem.wiki/teams/5813/projectdescription/last.webp" alt="last" className="last__image"/>
+            <img src="https://static.igem.wiki/teams/5813/projectdescription/last.webp" alt="last" className="last__image" />
             <p className="font__text__last">Fig, 2. “Diagsyn arboviroses Brazil” bord game and “Antigen vs. Antibody” game </p>
             <a href="/rio-ufrj-brazil/education"><img src="https://static.igem.wiki/teams/5813/projectdescription/button.webp" alt="button" className="button__image" /></a>
             <h1 className="spreading__container__text">References</h1>
@@ -54,6 +53,8 @@ export function Description() {
             <p className="spreading__container__paragraph">ZHANG, Xingcui et al. Structure and function of capsid protein in flavivirus infection and its applications in the development of vaccines and therapeutics. <strong>Veterinary research</strong>, v. 52, p. 1-14, 2021.</p>
           </section>
         </section>
+      </div>
+      <div>
       </div>
     </>
   );

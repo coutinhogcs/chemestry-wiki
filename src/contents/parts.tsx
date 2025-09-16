@@ -17,7 +17,7 @@ export function Parts() {
       <h1 className="spreading__container__text">New parts</h1>
       <img src="https://static.igem.wiki/teams/5813/wetlab/parts/blocob-parts.webp" alt="bloco B" className="bloco__image__parts__b"/>
      </section>
-     <div className="line"></div>
+     <div className="liners"></div>
     </div>
     </>
   );

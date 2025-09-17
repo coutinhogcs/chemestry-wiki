@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
-// import { FiveComponent } from "../components_screens/five-component";
-// import { FourthComponent } from "../components_screens/fourth-component";
-// import { SevenComponent } from "../components_screens/seven-component";
-// import { SixComponent } from "../components_screens/six-component";
+import { FiveComponent } from "../components_screens/five-component";
+import { FourthComponent } from "../components_screens/fourth-component";
+import { SevenComponent } from "../components_screens/seven-component";
+import { SixComponent } from "../components_screens/six-component";
 
 export function Home() {
  const [count, setCount] = useState(0);
@@ -60,10 +60,10 @@ export function Home() {
             <h2 className="third__component__text__dinamic">{count.toLocaleString("pt-BR")}</h2>
         </section>
             <h1 className="among__text">Among then ...</h1>
-        {/* <FourthComponent />
+        <FourthComponent />
         <FiveComponent />
         <SixComponent />
-        <SevenComponent />  */}
+        <SevenComponent /> 
       <div className="line">
       </div>
 

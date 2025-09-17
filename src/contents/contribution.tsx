@@ -23,14 +23,14 @@ export function Contribution() {
 
         </div>
         <div className="image__tag">
-          <img src="https://static.igem.wiki/teams/5813/contribution/wet-lab.webp" alt="wetlab" className="image__contribution" />
+          <img src="https://static.igem.wiki/teams/5813/contribution/wet-lab.webp" alt="wetlab" className="image__contribution__wetlab" />
           <h3 className="subtittle">
             Protocols
           </h3>
           <p className="subparagrath">We share our library of standardized protocols which include essential methods, various assays, and other resources to guide and support future iGEMers in their work.</p>
         </div>
         <div className="image__tag">
-          <img src="https://static.igem.wiki/teams/5813/contribution/education.webp" alt="education" className="image__contribution" />
+          <img src="https://static.igem.wiki/teams/5813/contribution/education.webp" alt="education" className="image__contribution__education" />
           <p className="subparagrath">To align with our commitment to sustainability, we have carefully prepared all of our educational materials for broad public use. This includes scripts, presentations, solutions, and teaching sketches, all designed to be easily accessible and reusable by anyone. By making these resources freely available, we ensure that educators and students alike can benefit from high-quality, open-source content, fostering a more inclusive and widespread impact on education.</p>
           <h3 className="subtittle">Functional DNA</h3>
           <p className="subparagrath">To reinforce the concept of DNA replication, we revisited the topic of nitrogenous bases and designed an activity in which the children acted as real DNA polymerases. They replicated sequences and learned about nitrogenous bases while participating in a dynamic and playful activity full of movement. In our handbook, you can understand better how this activity works.</p>
@@ -42,6 +42,29 @@ export function Contribution() {
           <p className="subparagrath">
             This game shows how nutrition helps in the recovery from dengue in an educational and fun way. The cards are divided by colors, representing the stages of the disease: febrile, critical, and recovery. In each stage, the foods are associated with their functions in the body. The objective is to form pairs by linking foods to their functions. Thus, the player learns about nutrition while exercising their memory. The game is recommended for children, teenagers, and adults.
           </p>
+            <h3 className="subtittle">Cookbook: Nourishing through dengue</h3>
+        </div>
+        <div className="ebook__container">
+            <p className="subparagrath">Understanding the impact of nutrition on the recovery of patients with Dengue, we created a cookbook with simple and practical recipes for each phase of Dengue. Each one explains the  bioactive compounds and nutrients necessary for the proper recovery from the disease. In this way, recovery from Dengue can begin in a kitchen and be satisfactory for the patient.You can access our recipes at the link below.</p>
+            <img src="https://static.igem.wiki/teams/5813/contribution/ebook-osiris-contribuition.webp" alt="ebook image" className="ebook__image" />
+        </div>
+
+        <div className="image__tag">
+          <h3 className="subtittle">
+            Diagsyn game
+          </h3>
+          <p className="subparagrath">Diagsyn game is a thematic and educational adaptation of the classic cooperative board game Pandemic, where players work together to correctly diagnose three viral diseases transmitted by the Aedes aegypti mosquito: Zika, Dengue, and Chikungunya. Unlike the traditional version, the focus here is not on finding cures, but on correctly identifying the arboviruses based on molecular factors, epidemiological patterns, and character actions, before they spread uncontrollably.</p>
+        </div>
+        <div className="description__contribution__container">
+          <img src="https://static.igem.wiki/teams/5813/contribution/description-contribution-image.webp" alt="description contribution image" className="description__contribution__image" />
+          <p className="description__contribution__text">With this game, we can expand knowledge of arboviruses with a touch of fun, making synthetic biology reach more people.</p>
+        </div>
+
+        <div className="image__tag">
+          <h3 className="subtittle">
+            Summer Scholarship Material for high school and undergraduates
+          </h3>
+          <p className="subparagrath">This material introduces the world of synthetic biology in a simple and engaging way for undergraduate students.  It highlights plasmids as key tools in genetic engineering and shows how bioinformatics supports the design of sequences and experiments.  It also includes bench protocols, essential for turning ideas into concrete results. The material guides students step by step, combining theory, practice, and digital tools. Within the Diagsyn, these elements come together to foster creativity in science; more than a technical guide, it is an invitation to explore, test, and innovate.To access this material, click on the link below</p>
         </div>
       </section>
       <div className="liners"></div>

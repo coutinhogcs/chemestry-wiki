@@ -738,6 +738,12 @@ body {
 .image__contribution{
   width: 30%;
 }
+.image__contribution__wetlab{
+  width: 25%;
+}
+.image__contribution__education{
+  width: 20%;
+}
 .subtittle{
   color: var(--secondary-color);
   font-size: 2rem;
@@ -752,6 +758,36 @@ body {
   font-size: 1.5rem;
 }
 
+.ebook__container{
+  width:60%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-left: 1%;
+}
+
+.ebook__image{
+  width: 20%;
+}
+.description__contribution__container{
+  width: 50%;
+  display: flex;
+  gap: 20px;
+  margin-left: 1%;
+  justify-content: center;
+  align-items: center;
+}
+.description__contribution__image{
+  width: 50%;
+}
+.description__contribution__text{
+  font-family: var(--first-family);
+  font-weight: 700;
+  color: var(--third-color);
+  text-align: center;
+  font-size: 1.7rem;
+}
 
 @media(max-width: 768px) {
   .component__header__text {

@@ -6,7 +6,7 @@ export function Contribution() {
       </section>
       <section>
         <div className="image__tag">
-          <h1 className="spreading__container__text">OverView</h1>
+          <h1 className="spreading__container__text">Overview</h1>
         <p className="subparagrath">Our project was possible thanks to the support of researchers and iGEM teams who laid the groundwork before us. Their contributions, openly shared with the community, provided the foundation we could build upon. We believe that when resources and knowledge are accessible, they inspire collaboration across fields and open the door to significant progress.With this in mind, throughout our iGEM journey we aimed to create something of value for future teams and the broader synthetic biology community. Along the way, we celebrated meaningful achievements and embraced valuable lessons. We hope that what we share here will guide and encourage others in their own projects.</p>
         <p className="subparagrath">Our main contributions range from a software and ready-to-use workflow that streamlines the design and assembly of multiepitope proteins for use in diagnostics or vaccine development,  to educational games and even a cook-book to use during dengue disease.Here are our main contributions:</p>
         </div>

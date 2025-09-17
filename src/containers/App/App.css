@@ -789,6 +789,12 @@ body {
   font-size: 1.7rem;
 }
 
+.modeling__main__container{
+  width: 100%;
+}
+.modeling__banner__hearder{
+  width: 100%;
+}
 @media(max-width: 768px) {
   .component__header__text {
     font-size: 0.9rem;

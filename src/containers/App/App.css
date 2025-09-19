@@ -759,12 +759,13 @@ body {
 }
 
 .contribution__banner__container {
-  width: 90%;
-  padding-left: 5%;
+  width: 100%;
+}
+.contribution__banner__container__image{
+  width: 100%;
 }
 
 .image__tag {
-  width: 100%;
   display: flex;
   flex-direction: column;
   gap: 20px;
@@ -772,15 +773,19 @@ body {
 }
 
 .image__contribution {
-  width: 30%;
+  width: 50%;
 }
 
 .image__contribution__wetlab {
-  width: 25%;
+  width: 40%;
 }
 
 .image__contribution__education {
-  width: 20%;
+  width: 30%;
+}
+
+.image__contribution__activit{
+  width: 100%;
 }
 /* Grid principal */
 .content__grid {
@@ -855,7 +860,7 @@ body {
 }
 
 .ebook__container {
-  width: 60%;
+  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -868,7 +873,7 @@ body {
 }
 
 .description__contribution__container {
-  width: 50%;
+  width: 100%;
   display: flex;
   gap: 20px;
   margin-left: 1%;

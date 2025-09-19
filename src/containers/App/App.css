@@ -28,6 +28,17 @@ body {
 
 }
 
+.accordion__title {
+  padding: 15px;
+  cursor: pointer;
+  background-color: var(--third-color);
+  font-weight: 700;
+  border-radius: 20px;
+  font-family: var(--first-family);
+  font-size: 1.6rem;
+  color: #fff;
+}
+
 .main__home {
   width: 100%;
   height: 100vh;
@@ -304,7 +315,7 @@ body {
 }
 
 .five_container {
-  width:50%;
+  width: 50%;
   margin-left: 20%;
   display: flex;
   flex-direction: column;
@@ -435,7 +446,7 @@ body {
 }
 
 .project__description__text {
-  width: 60%;
+  width: 100%;
 }
 
 .banner__image {
@@ -456,7 +467,7 @@ body {
   font-weight: 700;
 }
 
-.article__description{
+.article__description {
   display: flex;
 }
 
@@ -581,33 +592,35 @@ body {
 .members__images__left {
   gap: 60px;
 }
-.adv__section{
+
+.adv__section {
   display: flex;
   justify-content: center;
   align-items: center;
   flex-direction: column;
   gap: 1.5em;
 }
-.adv__image{
+
+.adv__image {
   width: 70%;
   margin-top: 5%;
 }
 
-.pls__image{
+.pls__image {
   width: 70%;
   margin-top: 5%;
   margin-bottom: 5%;
 }
+
 .education__page {
   background-color: var(--backgroundcolor);
 }
 
 .header__education__container {
-  height: 100vh;
-  background-color: var(--backgroundcolor);
-  background-image: url('https://static.igem.wiki/teams/5813/educacional/capa-educacional-juntas.svg');
-  background-size: cover;
-  background-repeat: no-repeat;
+  width: 100%;
+}
+.education__banner{
+  width: 100%;
 }
 
 
@@ -641,51 +654,60 @@ body {
   font-weight: 700;
   text-align: justify;
 }
-.education__section{
+
+.education__section {
   display: flex;
   flex-direction: column;
   gap: 1.2rem;
 }
-.palestra__image{
+
+.palestra__image {
   width: 100%;
   margin-top: 5%;
 }
-.subtitle__text__educational{
-  
+
+.subtitle__text__educational {
+
   margin-left: 3%;
   color: #1F7559;
   font-family: var(--first-family);
   font-size: 1.5rem;
 }
+
 .members__page {
   background-color: var(--backgroundcolor);
 }
 
-.entrepreneurship__page{
-  background-color: var(--backgroundcolor);
-}
-.entrepreneurship__header__container{
-  width: 100%;
-}
-.entrepreneurship__banner{
-  width: 100%;
-}
-
-.human__practices__page{
+.entrepreneurship__page {
   background-color: var(--backgroundcolor);
 }
 
-.human__practices__header__container{
+.entrepreneurship__header__container {
   width: 100%;
 }
-.human__practices__banner{
+
+.entrepreneurship__banner {
+  width: 100%;
+}
+
+.human__practices__page {
+  background-color: var(--backgroundcolor);
+}
+
+.human__practices__header__container {
+  width: 100%;
+}
+
+.human__practices__banner {
   width: 80%;
 }
-.container__parts{
+
+.container__parts {
   height: 100vh;
   background-color: var(--backgroundcolor);
 }
-.header__container__banner__parts{
+
+.header__container__banner__parts {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -693,64 +715,130 @@ body {
   gap: 2.5em;
 }
 
-.banner__image__parts{
+.banner__image__parts {
   width: 70%;
   height: auto;
   margin-top: 5%;
 }
 
-.description__image__parts{
+.description__image__parts {
   width: 70%;
 }
-.body__container__parts{
+
+.body__container__parts {
   display: flex;
   flex-direction: column;
   margin: 5%;
   gap: 2.5em;
 }
 
-.bloco__image__parts{
-  width: 100%;
-}
-.bloco__image__parts__b{
+.bloco__image__parts {
   width: 100%;
 }
 
-.liners{
+.bloco__image__parts__b {
+  width: 100%;
+}
+
+.liners {
   width: 100%;
   height: 4em;
   background-color: var(--secondary-color);
 }
-.contribution__container{
+
+.contribution__container {
   width: 100%;
 }
-.contribution__banner__container{
+
+.contribution__banner__container {
   width: 90%;
   padding-left: 5%;
 }
-.image__tag{
-  width: 70%;
+
+.image__tag {
+  width: 100%;
   display: flex;
   flex-direction: column;
   gap: 20px;
   padding: 1%;
 }
-.image__contribution{
+
+.image__contribution {
   width: 30%;
 }
-.image__contribution__wetlab{
+
+.image__contribution__wetlab {
   width: 25%;
 }
-.image__contribution__education{
+
+.image__contribution__education {
   width: 20%;
 }
-.subtittle{
+/* Grid principal */
+.content__grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* 50% / 50% */
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+/* Sidebar (menu lateral) */
+.sidebar {
+  background: #557756; /* vermelho escuro */
+  color: var(--primary-color);
+  padding: 1rem;
+  border-radius: 8px;
+  position: sticky;
+  top: 20px; /* gruda no topo */
+  align-self: start; /* garante que não estique */
+  height: fit-content;
+  width: fit-content;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  margin-bottom: 1rem;
+}
+
+.sidebar a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.sidebar a:hover {
+  text-decoration: underline;
+}
+
+/* Texto */
+.content {
+  max-width: 90%;
+}
+
+.spreading__container__text {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.subparagrath {
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.subtittle {
   color: var(--secondary-color);
   font-size: 2rem;
   font-family: var(--first-family);
   font-weight: 700;
 }
-.subparagrath{
+
+.subparagrath {
   font-family: var(--first-family);
   font-weight: 700;
   color: var(--third-color);
@@ -758,8 +846,8 @@ body {
   font-size: 1.5rem;
 }
 
-.ebook__container{
-  width:60%;
+.ebook__container {
+  width: 60%;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -767,10 +855,11 @@ body {
   margin-left: 1%;
 }
 
-.ebook__image{
+.ebook__image {
   width: 20%;
 }
-.description__contribution__container{
+
+.description__contribution__container {
   width: 50%;
   display: flex;
   gap: 20px;
@@ -778,10 +867,12 @@ body {
   justify-content: center;
   align-items: center;
 }
-.description__contribution__image{
+
+.description__contribution__image {
   width: 50%;
 }
-.description__contribution__text{
+
+.description__contribution__text {
   font-family: var(--first-family);
   font-weight: 700;
   color: var(--third-color);
@@ -789,12 +880,14 @@ body {
   font-size: 1.7rem;
 }
 
-.modeling__main__container{
+.modeling__main__container {
   width: 100%;
 }
-.modeling__banner__hearder{
+
+.modeling__banner__hearder {
   width: 100%;
 }
+
 @media(max-width: 768px) {
   .component__header__text {
     font-size: 0.9rem;
@@ -810,7 +903,7 @@ body {
   }
 
   .content__container {
-    width: auto;
+    width: 100%;
   }
 
   .text__component__begin {

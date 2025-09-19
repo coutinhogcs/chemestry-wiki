@@ -2,28 +2,20 @@ export function Description() {
   return (
     <>
       <div className="project__description__container">
-        <img src="https://static.igem.wiki/teams/5813/projectdescription/banner-project-description.webp" alt="banner" className="banner__image" />
-        <section className="description__section">
-          <img src="https://static.igem.wiki/teams/5813/projectdescription/project-description.webp" alt="project-description" className="project__description__text" />
-          <div className="list__text">
-          <ul>
-            <li><a href="#spreading__of__arboviruses" className="sumario">Spreading of arboviruses</a></li>
-            <li><a href="#arboviruses__and__travelers" className="sumario">Arboviruses and travelers</a></li>
-            <li><a href="#current__diagnostic__tests" className="sumario">Current diagnostic tests</a></li>
-            <li><a href="#our__solution" className="sumario">Our solution</a></li>
-          </ul>
-        </div>
-        </section>
-        <section className="spreading__container">
-          <h1 className="spreading__container__text" id="spreading__of__arboviruses">Spreading of arboviruses</h1>
-          <p className="spreading__container__paragraph" >Global climate change is an undeniable modern reality,
-            profoundly impacting the environment and,
-            by extension, One Health—the interconnected health of people, animals, and our shared environment.
-            Increasingly frequent extreme weather events (floods, hurricanes, heatwaves) significantly influence societal well-being.
-            These environmental and social factors worsen infectious diseases by expanding vector-borne transmission areas. For instance,
-            positive thermal anomalies have intensified dengue incidence, even in historically low-risk areas, leading to epidemic waves as Aedes vectors and arboviruses (Dengue, Zika, Chikungunya) spread to susceptible, unexposed populations. This underscores that the issue is a global concern, not just a local one.
-          </p>
-          <section className="spreading__container__image-section">
+        <header>
+          <img src="https://static.igem.wiki/teams/5813/projectdescription/banner-project-description.webp" alt="banner" className="banner__image" />
+        </header>
+        <section className="content__grid">
+          <article className="content">
+            <img src="https://static.igem.wiki/teams/5813/projectdescription/project-description.webp" alt="project-description" className="project__description__text" />
+            <h1 className="spreading__container__text" id="spreading__of__arboviruses">Spreading of arboviruses</h1>
+            <p className="spreading__container__paragraph" >Global climate change is an undeniable modern reality,
+              profoundly impacting the environment and,
+              by extension, One Health—the interconnected health of people, animals, and our shared environment.
+              Increasingly frequent extreme weather events (floods, hurricanes, heatwaves) significantly influence societal well-being.
+              These environmental and social factors worsen infectious diseases by expanding vector-borne transmission areas. For instance,
+              positive thermal anomalies have intensified dengue incidence, even in historically low-risk areas, leading to epidemic waves as Aedes vectors and arboviruses (Dengue, Zika, Chikungunya) spread to susceptible, unexposed populations. This underscores that the issue is a global concern, not just a local one.
+            </p>
             <img src="https://static.igem.wiki/teams/5813/projectdescription/description-image.webp" alt="description" className="image-description" />
             <p className="font__text">Fig, 1.  Arbovirus transmissions and Symptoms </p>
             <h1 className="spreading__container__text" id="arboviruses__and__travelers">Arboviruses and travelers</h1>
@@ -45,14 +37,22 @@ export function Description() {
             <p className="font__text__last">Fig, 2. “Diagsyn arboviroses Brazil” bord game and “Antigen vs. Antibody” game </p>
             <a href="/rio-ufrj-brazil/education"><img src="https://static.igem.wiki/teams/5813/projectdescription/button.webp" alt="button" className="button__image" /></a>
             <h1 className="spreading__container__text">References</h1>
-          </section>
-          <section>
             <p className="spreading__container__paragraph">TAY, Matthew Zirui; WIEHE, Kevin; POLLARA, Justin. Antibody-dependent cellular phagocytosis in antiviral immune responses. <strong>Frontiers in immunology</strong>, v. 10, p. 332, 2019.</p>
             <p className="spreading__container__paragraph"><strong>World Health Organization</strong>. Handbook for clinical management of dengue. Geneva: WHO; 2012.
               YE, Jing et al. Immune evasion strategies of flaviviruses. Vaccine, v. 31, n. 3, p. 461-471, 2013.</p>
             <p className="spreading__container__paragraph">ZHANG, Xingcui et al. Structure and function of capsid protein in flavivirus infection and its applications in the development of vaccines and therapeutics. <strong>Veterinary research</strong>, v. 52, p. 1-14, 2021.</p>
-          </section>
+          </article>
+          <aside className="sidebar">
+            <ul>
+              <li><a href="#spreading__of__arboviruses" className="sumario">Spreading of arboviruses</a></li>
+              <li><a href="#arboviruses__and__travelers" className="sumario">Arboviruses and travelers</a></li>
+              <li><a href="#current__diagnostic__tests" className="sumario">Current diagnostic tests</a></li>
+              <li><a href="#our__solution" className="sumario">Our solution</a></li>
+            </ul>
+
+          </aside>
         </section>
+
       </div>
       <div>
       </div>

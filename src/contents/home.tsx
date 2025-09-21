@@ -1,8 +1,4 @@
 import { useEffect, useState } from "react";
-import { FiveComponent } from "../components_screens/five-component";
-import { FourthComponent } from "../components_screens/fourth-component";
-import { SevenComponent } from "../components_screens/seven-component";
-import { SixComponent } from "../components_screens/six-component";
 
 export function Home() {
   const [count, setCount] = useState(0);
@@ -51,20 +47,60 @@ export function Home() {
         </h2>
         <img src="https://static.igem.wiki/teams/5813/home/gif-do-mapa.webp" alt="gif brazil" className="image__component_brasil" />
       </section>
-
       <section className="third__content__container">
         <div className="texto-sobreposto">
-          <h2 className="third__component__text">In 2025, the number of Arboviroses <br />cases in</h2>
-          <img src="https://static.igem.wiki/teams/5813/home/gif-do-brasil-ezgif-com-gif-to-webp-converter.webp" alt="cases" className="gif-background" />
-          <h2 className="third__component__text__dinamic">{count.toLocaleString("pt-BR")}</h2>
+          <img
+            src="https://static.igem.wiki/teams/5813/home/gif-do-brasil-ezgif-com-gif-to-webp-converter.webp"
+            alt="cases"
+            className="gif-background"
+          />
+
+          <h2 className="third__component__text">
+            In 2025, the number of Arboviroses <br />cases in
+          </h2>
+
+          <h2 className="third__component__text__dinamic">
+            {count.toLocaleString("pt-BR")}
+          </h2>
         </div>
       </section>
-      
-      <h1 className="among__text">Among then ...</h1>
-      <FourthComponent />
-      <FiveComponent />
-      <SixComponent />
-      <SevenComponent />
+      <div className="among__container">
+        <h1 className="among__text">Among then ...</h1>
+      </div>
+      <div className="fourth__container">
+        <img src="https://static.igem.wiki/teams/5813/home/dengue-image.webp" alt="colecao" className="fourth__component__image" />
+      </div>
+      <div className="main_five_container">
+        <div className="five_container">
+          <h1 className="five__text__component">With more <b style={{ background: "var(--primary-color)", color: "var(--secondary-color)" }}>specific tests</b>, we help prevent outbreaks and better allocate public health resources.</h1>
+          <h1 className="five__text__component">That's where Diag<b style={{ fontWeight: "700", color: "var(--secondary-color)" }}>Syn</b> comes into play — a solution that combines both specificity and sensitivity into one powerful tool for diagnosing arboviral diseases.</h1>
+          <img src="src/public/images/terceiro-gif.gif" alt="molecula" className="terceiro-gif" />
+          <h1 className="five__text__component">The Rio_UFRJ_Brazil team designed three{" "}
+            <span className="underline">recombinant proteins</span>  to serve as specific biomarkers for the serological diagnosis of Dengue, Zika, and Chikungunya.</h1>
+        </div>
+
+      </div>
+      <div className="six_container">
+        <div className="moleculas">
+          <img src="https://static.igem.wiki/teams/5813/home/molecula3.webp" alt="ChickME card" className="molecula3" />
+          <img src="https://static.igem.wiki/teams/5813/home/molecula2.webp" alt="ZME card" className="molecula2" />
+        </div>
+        <div>
+          <img src="https://static.igem.wiki/teams/5813/home/molecula1.webp" alt="DME card" className="molecula1" />
+        </div>
+        <div className="text__six__component">
+          <h1 className="text__six">The tool we have created can be used by any iGEM team to build <b style={{ background: "var(--primary-color)", color: "var(--secondary-color)" }}> novel synthetic proteins</b> to be used for diagnostic tests.</h1>
+        </div>
+      </div>
+      <div className="seven_container">
+        <h1 className="seven__text">To learn more about our project... </h1>
+        <section className="cards__group">
+          <a href="/rio-ufrj-brazil/description"><img src="https://static.igem.wiki/teams/5813/home/botao-project-description.webp" alt="lampada" className="image__seven__component" /></a>
+          <a href="/rio-ufrj-brazil/results"><img src="https://static.igem.wiki/teams/5813/home/botao-results.webp" alt="lampada" className="image__seven__component" /></a>
+          <a href="/rio-ufrj-brazil/engineering"><img src="https://static.igem.wiki/teams/5813/home/botao-modeling.webp" alt="lampada" className="image__seven__component" /></a>
+          <a href="/rio-ufrj-brazil/contribution"><img src="https://static.igem.wiki/teams/5813/home/botao-education.webp" alt="lampada" className="image__seven__component" /></a>
+        </section>
+      </div>
       <div className="line">
       </div>
 

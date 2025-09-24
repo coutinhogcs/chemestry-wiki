@@ -13,12 +13,12 @@ import {
   Education,
   Entrepreneurship,
   Hardware,
-  Inclusivity,
+  // Inclusivity,
   Measurement,
   Model,
   Parts,
   Software,
-  Sustainability,
+  // Sustainability,
 } from "./contents";
 
 interface Base {
@@ -188,20 +188,20 @@ const Pages: (Page | Folder)[] = [
         component: Education,
         lead: "Innovative educational tools and outreach activities have the ability to establish a two-way dialogue with new communities by discussing public values and the science behind synthetic biology.",
       },
-      {
-        name: "Inclusivity",
-        title: "Diversity and Inclusion",
-        path: "/inclusivity",
-        component: Inclusivity,
-        lead: "Every individual, regardless of background or experience, should have an equal opportunity to engage with scientific knowledge and technological development.",
-      },
-      {
-        name: "Sustainability",
-        title: "Sustainability",
-        path: "/sustainability",
-        component: Sustainability,
-        lead: "Describe how you have evaluated your project ideas against one or more of the SDGs.",
-      },
+      // {
+      //   name: "Inclusivity",
+      //   title: "Diversity and Inclusion",
+      //   path: "/inclusivity",
+      //   component: Inclusivity,
+      //   lead: "Every individual, regardless of background or experience, should have an equal opportunity to engage with scientific knowledge and technological development.",
+      // },
+      // {
+      //   name: "Sustainability",
+      //   title: "Sustainability",
+      //   path: "/sustainability",
+      //   component: Sustainability,
+      //   lead: "Describe how you have evaluated your project ideas against one or more of the SDGs.",
+      // },
     ],
   },
 ];

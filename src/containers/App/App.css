@@ -1031,3 +1031,86 @@ body {
     gap: 10px;
   }
 }
+
+.table-container {
+  padding: 20px;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+thead {
+  background-color: #eeeeee;
+  color: white;
+}
+.target__table{
+  color: var(--third-color);
+  font-weight: 700;
+  text-decoration: none;
+}
+th, td {
+  padding: 15px;
+  border: 1px solid #ddd;
+  text-align: justify;
+  vertical-align: top;
+  word-wrap: break-word; /* Quebra o texto longo */
+
+}
+
+th{
+    color: var(--third-color);
+  font-family: var(--first-family);
+  font-weight: 700;
+  font-size: 2em;
+  text-align: center;
+}
+
+th:nth-child(1), td:nth-child(1) {
+  width: 120px; /* Part */
+}
+
+th:nth-child(2), td:nth-child(2) {
+  width: 180px; /* Name */
+}
+
+th:nth-child(3), td:nth-child(3) {
+  width: 120px; /* Type */
+}
+
+th:nth-child(4), td:nth-child(4) {
+  width: 200px; /* Description */
+}
+
+td{
+  font-size: 1.5rem;
+  font-family: var(--first-family);
+  font-weight: 700;
+  color: var(--third-color);
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+  background-color: #eee;
+}
+
+thead th {
+  text-align: center;
+  vertical-align: middle;
+}
+
+tbody td {
+  text-align: center;
+  vertical-align: middle;
+}
+.description__td {
+  text-align: justify;
+  font-size: 1rem;
+  padding: 10px;
+}

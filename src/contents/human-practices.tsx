@@ -241,9 +241,9 @@ export function HumanPractices() {
                       </ul>
                     </p>
                   </ol>
-                  <p className="description_text_suport">What did we hear?</p>
+                  <p className="description_text_suport">How did we reflect?</p>
                   <p className="text_suport">Dr. Adejanildo's experience in industrial biotechnology, rapid analytical methodologies, and the integration of biology with artificial intelligence brought a practical and applied perspective to our challenge: making the device more accessible, reliable, and simple to use. The conversation focused on technological alternatives for building the device, especially on the comparison between using Arduino and smartphone-based software for reading sample absorbance.</p>
-                   
+
                   <p className="description_text_suport">How did we change the project?</p>
                   <p className="text_suport">Based on Dr. Adejanildo's suggestions, we adapted the project as follows:</p>
                   <ul>
@@ -255,6 +255,105 @@ export function HumanPractices() {
                 </div>
               </div>
             </Accordion>
+            <Accordion title="MARKET OPPORTUNITIES">
+              <div className="step__container">
+                <div className="practices__banner">
+                  <img src="https://static.igem.wiki/teams/5813/humanpratice/image-14.webp" alt="image 14" className="image_14" />
+                  <p className="description_text_suport">Who was interviewed?</p>
+                  <p>Detechta Diagnósticos e Vacinas</p>
+                  <p className="text_suport">Leandro Gonzaga (co-founder) and Bruno Cassaro (R&D director) from Detechta, a Brazilian biotechnology startup specialized in R&D for vaccines and in vitro diagnostics, played a key role in validating the technical and commercial relevance of DiagSyn.</p>
+                  <p className="description_text_suport">What did we hear?</p>
+                  <ul>
+                    <li>The DiagSyn technology can be expanded beyond human diagnostics, also finding applications in veterinary diagnostics, a growing sector with increasing demand for fast and accessible solutions.</li>
+                    <li>The development of national products presents challenges but is considered highly strategic for strengthening the domestic market and reducing dependency on imports.</li>
+                    <li>It is essential to invest in intellectual property protection, such as patent filing, to ensure security and credibility in future negotiations with private companies.</li>
+                    <li>Dialogue between academia and companies is a promising path to increase the technological maturity of the idea and broaden its practical impact.</li>
+                  </ul>
+                  <p className="description_text_suport">How did we reflect?</p>
+                  <p className="text_suport">During the conversation, we realized that the project has great potential to solve a real and well-established problem in Brazil, given the strong interest shown by the startup in our project. They also highlighted the importance of developing national solutions in this strategic sector, reinforcing the role of strengthening biotechnology applied to diagnostics.</p>
+
+                  <p className="description_text_suport">How did we change the project?</p>
+                  <ul>
+                    <li>We began to consider adapting the device for other diseases, opening new possibilities for application and market expansion.</li>
+                    <li>We incorporated into the project planning the evaluation of intellectual property strategies (such as patents or shared ownership) to ensure future viability in partnerships and negotiations.</li>
+                    <li>We reinforced the importance of bringing the project closer to the academia-industry interface, recognizing collaborations with startups like Detechta not only as partners but also as potential pathways for technology transfer and commercialization.</li>
+
+                  </ul>
+                </div>
+              </div>
+            </Accordion>
+            <Accordion title="INNOVATION AND INTELLECTUAL PROPERTY">
+              <div className="step__container">
+                <div className="practices__banner">
+                  <img src="https://static.igem.wiki/teams/5813/humanpratice/image-15.webp" alt="image 15" className="image_15" />
+                  <p className="description_text_suport">Who was interviewed?</p>
+                  <p>Inova UFRJ</p>
+                  <p className="text_suport">We interviewed Eduarda Soares, representing the Advanced IP Strategy Center (NAVE-PI), and Paula Gobbis Patriarca, from the Technology Transfer Office at UFRJ, to understand the steps and strategies required for patenting the DiagSyn project.</p>
+                  <p className="description_text_suport">What did we hear?</p>
+                  <ul>
+                    <li>It is necessary to conduct a patent search to verify the degree of innovation of the project.</li>
+                    <li>There are several bureaucratic and documentary requirements (such as NDAs and confidentiality agreements) that must be fulfilled in order to release the prototype for testing by interested companies.</li>
+                    <li>The patenting process can begin even without all tests completed, through a provisional application, allowing additional information to be inserted later.</li>
+                    <li>Intellectual property strategies strengthen investor attraction, since a patent can be used as leverage in negotiations.</li>
+                    <li>InovaUFRJ can directly support the drafting and submission of the patent application, as well as provide strategic guidance in dealings with the private sector.</li>
+                  </ul>
+                  <p className="description_text_suport">How did we reflect?</p>
+                  <p className="text_suport">InovaUFRJ, the university's innovation hub, plays a central role in this process by assisting in the protection of generated knowledge, technology transfer, and building bridges with potential business partners. During the conversation, we realized that both the multiepitope proteins developed and the design of the detection device have characteristics that justify patent protection.</p>
+
+                  <p className="description_text_suport">How did we change the project?</p>
+                  <p>Based on this guidance, we adapted our implementation strategy to include:</p>
+                  <ul>
+                    <li>The start of drafting the provisional patent application, ensuring early protection of the technology.</li>
+                    <li>The structuring of formal documentation, such as confidentiality agreements, to facilitate interactions with partner companies.</li>
+                    <li>The definition of an innovation and technology transfer plan, considering intellectual property protection as an essential step for market viability.</li>
+                    <li>The incorporation of a broader vision of innovation and public-private partnerships, aligning the project not only with academic research but also with the biotechnology business ecosystem.</li>
+                  </ul>
+                </div>
+              </div>
+            </Accordion>
+          </div>
+          <div className="image__tag">
+            <h1 className="spreading__container__text" id="4">4. Ethical and Social Evaluation</h1>
+            <p className="subparagrath">The interview with Shana allowed us to carry out an assessment of the accessibility and equity of our project, taking into account ethical, social, and practical aspects to be considered in the development of DiagSyn:</p>
+            <p className="subtitle">Accessibility</p>
+            <p className="subparagrath">The reality described by Shana shows that the greatest barriers to diagnosing arboviruses in remote regions are not limited to the technology itself but to the lack of access to it. In this context, ensuring that the test is accessible is an ethical, social, and practical issue.</p>
+            <div className="accordion__list">
+              <ul>
+                <li>Ethical: <strong style={{ color: "var(--third-color)" }}>Making the test economically viable represents an act of social justice, since the most vulnerable populations—such as riverside communities, residents of small towns in Acre, or in the Amazon—are the most affected by dengue, Zika, and chikungunya. Developing a low-cost device acknowledges that health is a right, not a privilege</strong></li>
+                <li>Social: <strong style={{ color: "var(--third-color)" }}>If the diagnostic kit is simple to use and affordable, it can be applied in primary healthcare units and even in field campaigns, expanding access to diagnosis for communities that currently depend on long journeys or weeks of waiting for laboratory results. This democratizes access and strengthens epidemiological surveillance.</strong></li>
+                <li>Practical: <strong style={{ color: "var(--third-color)" }}>Strategies such as subsidized distribution, public supply programs, and partnerships with health departments can expand access in low-income communities. This model is already adopted in vaccination campaigns and the distribution of essential medicines, showing that public health logistics can be adapted to include innovative diagnostics.</strong></li>
+
+              </ul>
+            </div>
+            <p className="subtitle">Equity</p>
+            <p className="subparagrath">In addition to accessibility, it is essential to ensure that the implementation of the technology promotes equity—that is, that it reaches those who need it most first.</p>
+            <div className="accordion__list">
+              <ul>
+                <li>Ethical: <strong style={{ color: "var(--third-color)" }}>Populations in tropical countries and endemic regions must be prioritized, ensuring that the technology is not restricted to high-income markets. This ethical commitment combats the historical inequality in the distribution of medical innovations between developed and developing countries.</strong></li>
+                <li>Social: <strong style={{ color: "var(--third-color)" }}>Prioritizing these populations contributes to reducing inequalities in global health, strengthening public policies in regions that bear the greatest burden of arboviruses. In this way, in addition to directly benefiting local communities, the project contributes to global health, since outbreaks do not respect borders.</strong></li>
+                <li>Practical: <strong style={{ color: "var(--third-color)" }}>Implementation can take place through partnerships with public health systems, such as the SUS in Brazil, and NGOs already working in vulnerable communities. These actors have both outreach capacity and local trust, which facilitates the distribution and acceptance of new technologies. Joint initiatives with state governments, such as the support reported by the Acre State Health Department for research projects, may be a strategic pathway to make the adoption of the test feasible.</strong></li>
+
+              </ul>
+            </div>
+          </div>
+          <div className="image__tag">
+            <h1 className="spreading__container__text" id="5">5. Education and Public Engagement</h1>
+            <p className="subparagrath">The Rio Innovation Week is one of the largest innovation and technology events in Latin America. It brought together more than 2,200 startups, 3,000 speakers from 20 countries, and 430 exhibitions, exploring different areas related to science, innovation, and technology. Our team delivered a 10-minute pitch about DiagSyn and held a discussion circle with the audience to showcase the main points of innovation in our project, addressing some of the issues raised during the patient interviews. Our goal was to disseminate knowledge about diagnostics in Brazil in the context of arboviruses, taking science beyond the laboratory. With the presentation, we were able to promote debates on biotechnology and public health in Brazil, which were extremely important for raising public awareness of the problem and engaging them in thinking about solutions with us.</p>
+            <img src="https://static.igem.wiki/teams/5813/humanpratice/image-16.webp" alt="image 16" className="image_16" />
+            <p className="subparagrath">Since we would be speaking with people of different ages and knowledge backgrounds, we decided to create a game to promote this knowledge in a playful and informative way <a style={{color: "var(--secondary-color)", textDecoration: "none"}} href="/rio-ufrj-brazil/education" target="_blank">(see more in the Educational section)</a>. The game was named DiagSyn: Arboviruses Brazil. Inspired by the board game Pandemic, in this version participants play together to develop three diagnostic tests for the main arboviruses in Brazil (dengue, zika, and chikungunya), capable of detecting epidemic hotspots and curbing the spread of the virus. The game captured the audience's attention and stimulated interaction among participants, fostering discussions on the topic.</p>
+            <p className="subparagrath">During the event, we received excellent feedback on our work. Our project was also featured in iG Saúde: “UFRJ develops innovative test for dengue diagnosis” <a href="https://saude.ig.com.br/2025-08-20/ufrj-desenvolve-teste-inovador-para-diagnostico-de-dengue.html" target="_blank" style={{color: "var(--secondary-color)", textDecoration: "none"}}>(Access here)</a>. Following this article, the biomedical startup Detechta reached out to us, expressing interest in commercializing our DiagSyn kit. In addition, we were invited to participate in an episode of the program Conexão UFRJ on Rádio UFRJ. In the interview, we discussed our projects at iGEM and our participation in the competition, also helping to promote synthetic biology <a href="https://open.spotify.com/show/4vqh11KGJBHQa1ONZWvvJ1" target="_blank" style={{color: "var(--secondary-color)", textDecoration: "none"}}>(Listen here)</a>.</p>
+          </div>
+           <div className="image__tag">
+            <h1 className="spreading__container__text" id="6">6. Connection with the United Nations Sustainable Development Goals (SDGs)</h1>
+            <p className="subparagrath">The development of our bio-input for diagnostics was guided by design decisions and implementation strategies directly aligned with Sustainable Development Goals (SDGs) 3, 9, 10, 12, and 17. The project seeks not only to improve the accuracy and accessibility of arbovirus diagnostics but also to foster national innovation, reduce inequalities in access to healthcare, strengthen sustainable production chains, and stimulate partnerships between academia, industry, and society—thus making a concrete contribution to global health and development targets.</p>
+            <img src="https://static.igem.wiki/teams/5813/humanpratice/image-17.webp" alt="imagem 17" className="image_17"/>
+          </div>
+            <div className="image__tag">
+            <h1 className="spreading__container__text" id="7">7.  Conclusion</h1>
+            <p className="subparagrath">The development of DiagSyn was guided by design decisions and implementation strategies that directly address the social, technical, and scientific demands identified throughout the Human Practices process. Each project choice sought to combine scientific rigor with real-world applicability, ensuring that the device is accessible, accurate, validated, and socially accepted. Thus, the focus on accessibility and social justice guided the creation of a portable, low-cost, and easy-to-use device, designed to reach communities with limited laboratory infrastructure. The speed and accuracy of diagnosis, guaranteed by choosing Arduino over smartphone cameras, respond to a direct demand from patients, who reported delays as the main current obstacle.</p>
+            <p className="subparagrath">Scientific and technical validation, through tools such as Tinkercad, reinforces the credibility and feasibility of the product, while its applicability in different contexts—such as veterinary diagnostics suggested by Detechta—broadens its potential for innovation and market expansion. In addition, integration with public policies and collective health, through partnerships with the SUS, NGOs, and startups, ensures that the device can serve high-demand scenarios such as medical missions. Finally, the emphasis on social and cultural acceptance, with a focus on “from the community, for the community” solutions, strengthens public trust and adherence to a national technology.</p>
+            <p className="subparagrath">At the same time, it is important to recognize that education in Brazil, marked by structural flaws and unequal access, directly impacts the population's level of knowledge about public health issues such as arboviruses. The lack of solid science education and effective awareness programs often leads to misinformation, low adherence to preventive measures, and delays in seeking proper medical care. In this context, universities play a fundamental role: beyond training qualified professionals, they act as agents of social transformation through outreach projects, educational campaigns, the development of accessible technologies, and the production of scientific knowledge tailored to local realities. By bridging these educational gaps, universities not only expand access to reliable information but also empower communities to engage in prevention and disease control.</p>
+            <p className="subparagrath">This set of choices demonstrates that DiagSyn is not merely a biomedical innovation, but rather a participatory and sustainable solution capable of transforming arbovirus diagnostics in Brazil and other tropical countries—strengthened by the essential role of education and academia in translating scientific knowledge into tangible social impact.</p>
 
           </div>
         </article>

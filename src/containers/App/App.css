@@ -714,7 +714,7 @@ body {
 }
 
 .human__practices__banner {
-  width: 80%;
+  width: 100%;
 }
 
 .container__parts {
@@ -1208,4 +1208,24 @@ li{
 .image_13{
   width: 100%;
   border-radius: 1em;
+}
+.image_14{
+  width: 100%;
+}
+
+.image_15{
+  width: 100%;
+  border-radius: 1em;
+}
+
+.image_16{
+  width: 80%;
+  border-radius: 1em;
+  align-self: center;
+}
+
+.image_17{
+  width: 90%;
+  border-radius: 1em;
+  align-self: center;
 }

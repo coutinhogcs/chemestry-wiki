@@ -245,7 +245,7 @@ export function HumanPractices() {
                   <p className="text_suport">Dr. Adejanildo's experience in industrial biotechnology, rapid analytical methodologies, and the integration of biology with artificial intelligence brought a practical and applied perspective to our challenge: making the device more accessible, reliable, and simple to use. The conversation focused on technological alternatives for building the device, especially on the comparison between using Arduino and smartphone-based software for reading sample absorbance.</p>
                    
                   <p className="description_text_suport">How did we change the project?</p>
-                  <p className="text_suport">Based on Dr. Adejanildo’s suggestions, we adapted the project as follows:</p>
+                  <p className="text_suport">Based on Dr. Adejanildo's suggestions, we adapted the project as follows:</p>
                   <ul>
                     <li>We chose Arduino as the foundation for the development of DiagSyn, abandoning the smartphone camera-based alternative.</li>
                     <li>We started using Tinkercad to prototype the system electronically, allowing design adjustments without additional material costs.</li>

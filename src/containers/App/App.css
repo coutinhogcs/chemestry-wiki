@@ -1146,6 +1146,9 @@ tbody td {
   width: 35%;
   align-self: center;
 }
+.image_7{
+  border-radius: 1em;
+}
 
 .accordion__list{
    width: 100%;
@@ -1192,6 +1195,7 @@ tbody td {
 }
 .image_12{
   width: 100%;
+  border-radius: 1em;
 }
 .description_text_suport{
    color: #000;

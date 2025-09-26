@@ -1,3 +1,5 @@
+import TableContribution from "../components_screens/TableContribution";
+
 export function Contribution() {
   return (
     <>
@@ -7,12 +9,12 @@ export function Contribution() {
       <section className="content__grid">
         <article className="content">
           <div className="image__tag">
-            <h1 className="spreading__container__text">Overview</h1>
+            <h1 className="spreading__container__text" id="overview">Overview</h1>
             <p className="subparagrath">Our project was possible thanks to the support of researchers and iGEM teams who laid the groundwork before us. Their contributions, openly shared with the community, provided the foundation we could build upon. We believe that when resources and knowledge are accessible, they inspire collaboration across fields and open the door to significant progress.With this in mind, throughout our iGEM journey we aimed to create something of value for future teams and the broader synthetic biology community. Along the way, we celebrated meaningful achievements and embraced valuable lessons. We hope that what we share here will guide and encourage others in their own projects.</p>
             <p className="subparagrath">Our main contributions range from a software and ready-to-use workflow that streamlines the design and assembly of multiepitope proteins for use in diagnostics or vaccine development,  to educational games and even a cook-book to use during dengue disease.Here are our main contributions:</p>
           </div>
            <div className="image__tag">
-            <img src="https://static.igem.wiki/teams/5813/contribution/dry-lab.webp" alt="drylab" className="image__contribution" />
+            <img src="https://static.igem.wiki/teams/5813/contribution/dry-lab.webp" alt="drylab" className="image__contribution" id="drylab"/>
             <h3 className="subtittle">
               Plug & Play Multiepitope Proteins workflow
             </h3>
@@ -21,17 +23,17 @@ export function Contribution() {
             <p className="subparagrath">We designed a software where the total weight of antigens can be measured mathematically based on the epitopes r VaxyGen score, gravy index and length. With these streamline the scattered epitopes can be linked into cohesive multiepitope proteins in a fast and accessible workflow.</p>
             <h3 className="subtittle">Parts</h3>
             <p className="subparagrath">In this project, four new parts were constructed and six previously existing parts were utilized. Below, we provide a list and short description of the newly developed parts that were submitted to the iGetails, please visit the respective pages by entering their code. Our parts have been largely studied, using computational models. From these the ZME multiepitope protein, which was indicated for the best part prize, has also been tested against zika antibodies both computationally and in ELISA experiments. The other parts are ready to use and can be further tested by iGEMEr's who want to design a fast diagnosis for arboviruses in their own countries.</p>
-
+            <TableContribution />
           </div>
           <div className="image__tag">
-            <img src="https://static.igem.wiki/teams/5813/contribution/wet-lab.webp" alt="wetlab" className="image__contribution__wetlab" />
+            <img src="https://static.igem.wiki/teams/5813/contribution/wet-lab.webp" alt="wetlab" className="image__contribution__wetlab" id="wetlab" />
             <h3 className="subtittle">
               Protocols
             </h3>
             <p className="subparagrath">We share our library of standardized protocols which include essential methods, various assays, and other resources to guide and support future iGEMers in their work.</p>
           </div>
           <div className="image__tag">
-            <img src="https://static.igem.wiki/teams/5813/contribution/education.webp" alt="education" className="image__contribution__education" />
+            <img src="https://static.igem.wiki/teams/5813/contribution/education.webp" alt="education" className="image__contribution__education" id="educational"/>
             <p className="subparagrath">To align with our commitment to sustainability, we have carefully prepared all of our educational materials for broad public use. This includes scripts, presentations, solutions, and teaching sketches, all designed to be easily accessible and reusable by anyone. By making these resources freely available, we ensure that educators and students alike can benefit from high-quality, open-source content, fostering a more inclusive and widespread impact on education.</p>
             <h3 className="subtittle">Functional DNA</h3>
             <p className="subparagrath">To reinforce the concept of DNA replication, we revisited the topic of nitrogenous bases and designed an activity in which the children acted as real DNA polymerases. They replicated sequences and learned about nitrogenous bases while participating in a dynamic and playful activity full of movement. In our handbook, you can understand better how this activity works.</p>
@@ -71,11 +73,10 @@ export function Contribution() {
         </article>
         <aside className="sidebar">
           <ul>
-            <li><a href="#ourgoal" className="sumario">Our Goal</a></li>
-            <li><a href="#children" className="sumario">Children</a></li>
-            <li><a href="#youth" className="sumario"> Youth and University Students</a></li>
-            <li><a href="#current__diagnostic__tests" className="sumario">Community and General Public</a></li>
-            <li><a href="#our__solution" className="sumario">Scientific and professional events</a></li>
+            <li><a href="#overview" className="sumario">Overview</a></li>
+            <li><a href="#drylab" className="sumario">Dry Lab Contribution</a></li>
+            <li><a href="#wetlab" className="sumario">WetLab Contribution</a></li>
+            <li><a href="#educational" className="sumario">Educational</a></li>
           </ul>
 
         </aside>

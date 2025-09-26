@@ -1,4 +1,4 @@
-import GeneticPartsTable from "../components/Table";
+import GeneticPartsTable from "../components_screens/Table";
 
 export function Parts() {
   return (

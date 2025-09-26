@@ -482,6 +482,8 @@ body {
 .sumario {
   text-decoration: none;
   color: var(--primary-color);
+  font-family: var(--first-family);
+  font-size: 1.5rem;
 }
 
 .spreading__container {
@@ -706,9 +708,6 @@ body {
   width: 100%;
 }
 
-.human__practices__page {
-  background-color: var(--backgroundcolor);
-}
 
 .human__practices__header__container {
   width: 100%;
@@ -801,6 +800,7 @@ body {
   grid-template-columns: 2fr 1fr; /* 50% / 50% */
   gap: 2rem;
   margin-top: 2rem;
+  padding-left: 2%;
 }
 
 /* Sidebar (menu lateral) */
@@ -813,7 +813,8 @@ body {
   top: 20px; /* gruda no topo */
   align-self: start; /* garante que não estique */
   height: fit-content;
-  width: fit-content;
+  width: 30em;
+  padding-left: 5%;
 }
 
 .sidebar ul {
@@ -833,7 +834,8 @@ body {
 }
 
 .sidebar a:hover {
-  text-decoration: underline;
+  text-decoration: none;
+  
 }
 
 /* Texto */
@@ -1113,4 +1115,46 @@ tbody td {
   text-align: justify;
   font-size: 1rem;
   padding: 10px;
+}
+
+
+.practices__list{
+  width: 100%;
+  background-color: #F9E4AF;
+  padding: 3% 2%;
+  border-radius: 15px;
+  list-style-type: disc;
+  font-family: var(--first-family);
+  font-size: 1.5rem;
+  color: var(--third-color);
+  font-weight: 700;
+  margin-bottom: 3%;
+}
+
+.practices__list li{
+  margin-bottom: 3%;
+}
+.step__container{
+  display: flex;
+  flex-direction: column;
+  gap: 1.5em;
+}
+.image_1{
+  width: 100%;
+}
+.image__2{
+  width: 35%;
+  align-self: center;
+}
+
+.accordion__list{
+   width: 100%;
+  font-family: var(--first-family);
+  font-size: 1.5rem;
+  color: var(--secondary-color);
+  font-weight: 700;
+}
+
+.accordion__list li{
+  margin-bottom: 3%;
 }

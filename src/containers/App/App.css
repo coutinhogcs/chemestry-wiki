@@ -1158,3 +1158,50 @@ tbody td {
 .accordion__list li{
   margin-bottom: 3%;
 }
+
+
+.practices__banner{
+   width: 100%;
+  background-color: #F9E4AF;
+  padding: 3% 5%;
+  border-radius: 15px;
+  list-style-type: disc;
+  font-family: var(--first-family);
+  font-size: 1.5rem;
+  color: var(--third-color);
+  font-weight: 700;
+  margin-bottom: 3%;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+.description_text{
+  color: #000;
+  text-align: center;
+}
+.text_suport{
+  text-align: justify;
+}
+
+.subtitle{
+  color: #FFA600;
+  font-size: 1.5rem;
+  font-family: var(--first-family);
+  font-weight: 700;
+  margin-top: 2%;
+}
+.image_12{
+  width: 100%;
+}
+.description_text_suport{
+   color: #000;
+  text-align: start;
+}
+li{
+  margin-bottom: 1em;
+}
+
+.image_13{
+  width: 100%;
+  border-radius: 1em;
+}

@@ -1320,3 +1320,116 @@ li {
   width: 70%;
   align-self: center;
 }
+
+.rmsd_image{
+  width: 50%;
+  align-self: center;
+}
+
+.zme_fluxograma{
+  width: 90%;
+  align-self: center;
+}
+.container_model{
+  display: flex;
+  flex-direction: column;
+}
+
+.table_model_1{
+  width: 90%;
+  align-self: center;
+}
+
+.reference_text{
+  font-size: 1rem;
+  color: #1F7559;
+  font-weight: 500;
+  margin-top: 1em;
+  padding-left: 5%;
+}
+
+.esquema_image_2{
+  width: 90%;
+  align-self: center;
+}
+
+.esquema_image_3{
+  width: 90%;
+  align-self: center;
+}
+.table_2{
+  width: 90%;
+  align-self: center;
+}
+
+.esquema_image_4{
+  width: 90%;
+  align-self: center;
+}
+.esquema_image_5{
+  width: 90%;
+  align-self: center;
+}
+.esquema_image_6{
+  width: 100%;
+  align-self: center;
+  padding-left: 2%;
+}
+
+.esquema_image_7{
+  width: 90%;
+  align-self: center;
+}
+
+.dme_image_2{
+  width: 90%;
+  align-self: center;
+}
+.table_3{
+  width: 90%;
+  align-self: center;
+}
+.esquema_image_9{
+  width: 90%;
+  align-self: center;
+}
+.table_4{
+  width: 90%;
+  align-self: center;
+}
+.table_5{
+  width: 90%;
+  align-self: center;
+}
+.figure_3{
+  width: 90%;
+  align-self: center;
+}
+.figure_4{
+  width: 90%;
+  align-self: center;
+}
+.figure_5{
+  width: 90%;
+  align-self: center;
+}
+.figure_6{
+  width: 90%;
+  align-self: center;
+}
+
+.figure_9{
+  width: 90%;
+  align-self: center;
+}
+.figure_10{
+  width: 80%;
+  align-self: center;
+}
+.figure_11{
+  width: 70%;
+  align-self: center;
+}
+.figure_12{
+  width: 70%;
+}

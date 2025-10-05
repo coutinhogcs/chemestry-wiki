@@ -1433,3 +1433,21 @@ li {
 .figure_12{
   width: 70%;
 }
+
+.protocols_banner_container{
+  width: 100%;
+}
+.protocols_banner{
+  width: 100%;
+}
+
+.hardware_banner_container{
+  width: 100%;
+}
+.hardware_banner_image{
+  width: 100%;
+}
+.hardware_image_1{
+  width: 90%;
+  align-self: center;
+}

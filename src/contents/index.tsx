@@ -23,3 +23,4 @@ export * from "./human-practices.tsx";
 export * from "./education.tsx";
 export * from "./inclusivity.tsx";
 export * from "./sustainability.tsx";
+export * from "./protocols.tsx";

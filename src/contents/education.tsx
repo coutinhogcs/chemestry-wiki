@@ -1,5 +1,4 @@
 import { Accordion } from "../components_screens/accordion";
-import { Header } from "../components/Header";
 
 export function Education() {
   return (

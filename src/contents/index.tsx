@@ -1,7 +1,8 @@
 export * from "./home.tsx";
 // Team
 export * from "./members.tsx";
-export * from "./attributions.tsx";
+// export * from "./attributions.tsx";
+export { default as Attributions } from "./attributions.tsx";
 // Project
 export * from "./description.tsx";
 export * from "./engineering.tsx";

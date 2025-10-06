@@ -25,8 +25,15 @@ export function Home() {
   return (
     <main className="main__home">
       <div className="header__home">
-        <h1 className="component__header__text">Synthetic Biology <br />for Precision Diagnostics</h1>
-        <img src="https://static.igem.wiki/teams/5813/home/home.webp" alt="imagem home" className="image__home" />
+        <h1 className="component__header__text">
+          Synthetic Biology <br />
+          for Precision Diagnostics
+        </h1>
+        <img
+          src="https://static.igem.wiki/teams/5813/home/home.webp"
+          alt="imagem home"
+          className="image__home"
+        />
         <img
           src="https://static.igem.wiki/teams/5813/home/mosquito.webp"
           alt="Mosquito"
@@ -35,17 +42,24 @@ export function Home() {
       </div>
       <div className="line"></div>
       <section className="content__container">
-        <h2 className="text__component__begin">Dengue infects up to 400 million people every year,
-          according to the <strong style={{ color: "var(--secondary-color)" }}>World Health Organization (WHO)</strong>
+        <h2 className="text__component__begin">
+          Dengue infects up to 400 million people every year, according to the{" "}
+          <strong style={{ color: "var(--secondary-color)" }}>
+            World Health Organization (WHO)
+          </strong>
         </h2>
       </section>
       <section className="second__content__container">
         <h2 className="second__component__text">
-          Climate change and El Niño phenomenon expand the survival
-          of the Aedes aegypti mosquito,{" "}
+          Climate change and El Niño phenomenon expand the survival of the Aedes
+          aegypti mosquito,{" "}
           <span className="underline">accelerating the epidemic</span>
         </h2>
-        <img src="https://static.igem.wiki/teams/5813/home/gif-do-mapa.webp" alt="gif brazil" className="image__component_brasil" />
+        <img
+          src="https://static.igem.wiki/teams/5813/home/gif-do-mapa.webp"
+          alt="gif brazil"
+          className="image__component_brasil image__component_brasil--large"
+        />
       </section>
       <section className="third__content__container">
         <div className="texto-sobreposto">
@@ -56,7 +70,8 @@ export function Home() {
           />
 
           <h2 className="third__component__text">
-            In 2025, the number of Arboviroses <br />cases in
+            In 2025, the number of Arboviroses <br />
+            cases in
           </h2>
 
           <h2 className="third__component__text__dinamic">
@@ -64,49 +79,130 @@ export function Home() {
           </h2>
         </div>
       </section>
-      <div className="among__container">
+      <div className="among__container among__container--spaced">
         <h1 className="among__text">Among then ...</h1>
       </div>
       <div className="fourth__container">
-        <img src="https://static.igem.wiki/teams/5813/home/dengue-image.webp" alt="colecao" className="fourth__component__image" />
+        <img
+          src="https://static.igem.wiki/teams/5813/home/dengue-image.webp"
+          alt="colecao"
+          className="fourth__component__image"
+        />
       </div>
       <div className="main_five_container">
         <div className="five_container">
-          <h1 className="five__text__component">With more <b style={{ background: "var(--primary-color)", color: "var(--secondary-color)" }}>specific tests</b>, we help prevent outbreaks and better allocate public health resources.</h1>
-          <h1 className="five__text__component">That's where Diag<b style={{ fontWeight: "700", color: "var(--secondary-color)" }}>Syn</b> comes into play — a solution that combines both specificity and sensitivity into one powerful tool for diagnosing arboviral diseases.</h1>
-          <img src="src/molecula_gif-ezgif.com-gif-to-webp-converter-min.webp" alt="molecula" className="terceiro-gif" />
-          <h1 className="five__text__component">The Rio_UFRJ_Brazil team designed three{" "}
-            <span className="underline">recombinant proteins</span>  to serve as specific biomarkers for the serological diagnosis of Dengue, Zika, and Chikungunya.</h1>
+          <h1 className="five__text__component">
+            With more{" "}
+            <b
+              style={{
+                background: "var(--primary-color)",
+                color: "var(--secondary-color)",
+              }}
+            >
+              specific tests
+            </b>
+            , we help prevent outbreaks and better allocate public health
+            resources.
+          </h1>
+          <h1 className="five__text__component">
+            That's where Diag
+            <b style={{ fontWeight: "700", color: "var(--secondary-color)" }}>
+              Syn
+            </b>{" "}
+            comes into play — a solution that combines both specificity and
+            sensitivity into one powerful tool for diagnosing arboviral
+            diseases.
+          </h1>
+          <div className="moleculas-lado-a-lado">
+            <img
+              src="https://static.igem.wiki/teams/5813/home/multiepitope-protein-parte-1-1.webp"
+              alt="Multi-epitope protein part 1"
+              className="molecula-parte-1"
+            />
+            <img
+              src="https://static.igem.wiki/teams/5813/home/multiepitope-protein-parte-2.webp"
+              alt="Multi-epitope protein part 2"
+              className="molecula-parte-2"
+            />
+          </div>
+          <h1 className="five__text__component">
+            The Rio_UFRJ_Brazil team designed three{" "}
+            <span className="underline">recombinant proteins</span> to serve as
+            specific biomarkers for the serological diagnosis of Dengue, Zika,
+            and Chikungunya.
+          </h1>
         </div>
-
       </div>
       <div className="six_container">
         <div className="moleculas">
-          <img src="https://static.igem.wiki/teams/5813/home/molecula3.webp" alt="ChickME card" className="molecula3" />
-          <img src="https://static.igem.wiki/teams/5813/home/molecula2.webp" alt="ZME card" className="molecula2" />
+          <img
+            src="https://static.igem.wiki/teams/5813/home/molecula3.webp"
+            alt="ChickME card"
+            className="molecula3"
+          />
+          <img
+            src="https://static.igem.wiki/teams/5813/home/molecula2.webp"
+            alt="ZME card"
+            className="molecula2"
+          />
         </div>
         <div>
-          <img src="https://static.igem.wiki/teams/5813/home/molecula1.webp" alt="DME card" className="molecula1" />
+          <img
+            src="https://static.igem.wiki/teams/5813/home/molecula1.webp"
+            alt="DME card"
+            className="molecula1"
+          />
         </div>
         <div className="text__six__component">
-          <h1 className="text__six">The tool we have created can be used by any iGEM team to build <b style={{ background: "var(--primary-color)", color: "var(--secondary-color)" }}> novel synthetic proteins</b> to be used for diagnostic tests.</h1>
+          <h1 className="text__six">
+            The tool we have created can be used by any iGEM team to build{" "}
+            <b
+              style={{
+                background: "var(--primary-color)",
+                color: "var(--secondary-color)",
+              }}
+            >
+              {" "}
+              novel synthetic proteins
+            </b>{" "}
+            to be used for diagnostic tests.
+          </h1>
         </div>
       </div>
       <div className="seven_container">
         <h1 className="seven__text">To learn more about our project... </h1>
         <section className="cards__group">
-          <a href="/rio-ufrj-brazil/description"><img src="https://static.igem.wiki/teams/5813/home/botao-project-description.webp" alt="lampada" className="image__seven__component" /></a>
-          <a href="/rio-ufrj-brazil/results"><img src="https://static.igem.wiki/teams/5813/home/botao-results.webp" alt="lampada" className="image__seven__component" /></a>
-          <a href="/rio-ufrj-brazil/model"><img src="https://static.igem.wiki/teams/5813/home/botao-modeling.webp" alt="lampada" className="image__seven__component" /></a>
-          <a href="/rio-ufrj-brazil/education"><img src="https://static.igem.wiki/teams/5813/home/botao-education.webp" alt="lampada" className="image__seven__component" /></a>
+          <a href="/rio-ufrj-brazil/description">
+            <img
+              src="https://static.igem.wiki/teams/5813/home/botao-project-description.webp"
+              alt="lampada"
+              className="image__seven__component"
+            />
+          </a>
+          <a href="/rio-ufrj-brazil/results">
+            <img
+              src="https://static.igem.wiki/teams/5813/home/botao-results.webp"
+              alt="lampada"
+              className="image__seven__component"
+            />
+          </a>
+          <a href="/rio-ufrj-brazil/model">
+            <img
+              src="https://static.igem.wiki/teams/5813/home/botao-modeling.webp"
+              alt="lampada"
+              className="image__seven__component"
+            />
+          </a>
+          <a href="/rio-ufrj-brazil/education">
+            <img
+              src="https://static.igem.wiki/teams/5813/home/botao-education.webp"
+              alt="lampada"
+              className="image__seven__component"
+            />
+          </a>
         </section>
       </div>
-      <div className="line">
-      </div>
-
+      <div className="line"></div>
     </main>
   );
-
-
-
 }

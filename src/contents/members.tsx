@@ -16,7 +16,7 @@ export function Members() {
             <img src="https://static.igem.wiki/teams/5813/team/member-ana-goulart.webp" alt="member ana goulart" />
             <img src="https://static.igem.wiki/teams/5813/team/member-ananda.webp" alt="member ananda" />
             <img src="https://static.igem.wiki/teams/5813/team/member-clarissa-rodrigues.webp" alt="member clarissa rodrigues" />
-            <img src="https://static.igem.wiki/teams/5813/team/member-ana-souza.webp" alt="member ana souza" />
+            <img src="https://static.igem.wiki/teams/5813/team/ana-souza-corrigido.svg" alt="member ana souza" />
             <img src="https://static.igem.wiki/teams/5813/team/member-ellen.webp" alt="member ellen" />
             
           </div>

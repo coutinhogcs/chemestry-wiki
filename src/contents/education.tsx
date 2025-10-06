@@ -536,7 +536,10 @@ export function Education() {
             into your iGEM project:{" "}
             <a href="https://olimpiadadebiologiasintetica.org/">click here</a>
           </p>
-          <h2 className="spreading__container__text" id="youth">
+          <h2
+            className="spreading__container__text"
+            id="Communit_and_General_Public"
+          >
             3. Community and General Public
           </h2>
           <p className="spreading__container__paragraph">
@@ -677,8 +680,11 @@ export function Education() {
             alt="palestra"
             className="palestra__image"
           />
-          <h2 className="spreading__container__text" id="youth">
-            3. Scientific and professional events
+          <h2
+            className="spreading__container__text"
+            id="Scientific and professional events"
+          >
+            3. Scientific and Professional events
           </h2>
           <ul className="subtitle__text__educational">
             <li>Presentation at Brazilian Congress of Synthetic Biology</li>
@@ -749,7 +755,6 @@ export function Education() {
             </li>
             <li>
               <a href="#youth" className="sumario">
-                {" "}
                 Youth and University Students
               </a>
             </li>

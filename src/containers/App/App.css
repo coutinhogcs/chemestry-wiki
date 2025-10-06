@@ -1462,3 +1462,43 @@ li {
   width: 10%;
   align-self: center;
 }
+
+.results_banner_container{
+  width: 100%;
+}
+
+.results_banner{
+  width: 100%;
+}
+
+.notebook_banner{
+  width: 100%;
+}
+
+.notebook_banner_image{
+  width: 100%;
+}
+
+.safety_banner_container{
+  width: 100%;
+}
+
+.safety_banner{
+  width: 100%;
+}
+
+.implementation_container{
+  width: 100%;
+}
+
+.implementation_banner{
+  width: 100%;
+}
+
+.engineering_container{
+  width: 100%;
+}
+
+.engineering_banner{
+  width: 100%;
+}

@@ -17,7 +17,8 @@ import {
   Model,
   Parts,
   Software,
-  Protocols
+  Protocols,
+  Implementation,
   // Sustainability,
 } from "./contents";
 
@@ -136,6 +137,13 @@ const Pages: (Page | Folder)[] = [
         component: SafetyAndSecurity,
         lead: "Detail the safety and security considerations of your project, adressing potential risks and outlining the measures taken to mitigate them.",
       },
+      {
+        name: "Protocols",
+        title: "Protocols",
+        path: "/protocols",
+        component: Protocols,
+        lead: "Every individual, regardless of background or experience, should have an equal opportunity to engage with scientific knowledge and technological development.",
+      },
     ],
   },
   {
@@ -188,20 +196,14 @@ const Pages: (Page | Folder)[] = [
         component: Education,
         lead: "Innovative educational tools and outreach activities have the ability to establish a two-way dialogue with new communities by discussing public values and the science behind synthetic biology.",
       },
+      
       {
-        name: "Protocols",
-        title: "Protocols",
-        path: "/protocols",
-        component: Protocols,
-        lead: "Every individual, regardless of background or experience, should have an equal opportunity to engage with scientific knowledge and technological development.",
+        name: "Implementation",
+        title: "Implementation",
+        path: "/implementation",
+        component: Implementation,
+        lead: "Describe how you have evaluated your project ideas against one or more of the SDGs.",
       },
-      // {
-      //   name: "Sustainability",
-      //   title: "Sustainability",
-      //   path: "/sustainability",
-      //   component: Sustainability,
-      //   lead: "Describe how you have evaluated your project ideas against one or more of the SDGs.",
-      // },
     ],
   },
 ];

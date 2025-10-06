@@ -1457,3 +1457,8 @@ li {
 .attributions_banner{
   width:100%;
 }
+
+.play_image{
+  width: 10%;
+  align-self: center;
+}

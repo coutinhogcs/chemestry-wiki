@@ -79,12 +79,12 @@ export function Software() {
             </p>
           </div>
           <div className="image__tag">
-            <h1 className="spreading__container__text">How it works</h1>
+            <h1 className="spreading__container__text" id="how-it-works">How it works</h1>
             <p className="subparagrath">
               {" "}
               The software first performs the exponential of Gravy, transforming
               it into a non-linear penalty/reward factor. Then it normalizes all
-              epitope data values ​​(Gravy, VaxiJen and length) between values 1
+              epitope data values (Gravy, VaxiJen and length) between values 1
               and 2, avoiding null or negative values, and ensuring that all
               factors increase the final weight, but within well-defined limits,
               and have the same impact on the result, being on a comparable
@@ -115,8 +115,10 @@ export function Software() {
               table with the following values, to enter data into the program:
             </p>
           </div>
-          <img src="XXX" alt="equacao" className="equacao_software_1" />
-          <h1 className="spreading__container__text">
+          <div className="image__tag">
+          <img src="https://static.igem.wiki/teams/5813/software/software-2.webp" alt="equacao" className="equacao_software_1" />
+          </div>
+          <h1 className="spreading__container__text" id="how-to-install-and-run-step-by-step">
             How to install and run (step by step)
           </h1>
           <ul className="subparagrath">
@@ -126,14 +128,14 @@ export function Software() {
             </li>
             <li>After that, place the code in a code cell.</li>
           </ul>
-          <img src="XXX" alt="equacao" className="equacao_software_1" />
+          <div className="image__tag"><img src="https://static.igem.wiki/teams/5813/software/software-3.webp" alt="equacao" className="equacao_software_1" /></div>
           <ul className="subparagrath">
             <li>
               Then, enter your epitope data and assemble your proteins with the
               chosen epitopes.
             </li>
           </ul>
-          <img src="XXX" alt="equacao" className="equacao_software_1" />
+          <div className="image__tag"><img src="https://static.igem.wiki/teams/5813/software/software-4.webp" alt="equacao" className="equacao_software_1" /></div>
           <ul className="subparagrath">
             <li>Finally, run the code by pressing the button shown below.</li>
             <li>
@@ -146,7 +148,9 @@ export function Software() {
               "save as CSV" for each group.
             </li>
           </ul>
-          <img src="XXX" alt="equacao" className="equacao_software_1" />
+          <div className="image__tag">
+            <img src="https://static.igem.wiki/teams/5813/software/software-5.webp" alt="equacao" className="play_image" />
+          </div>
           <ul className="subparagrath">
             <li>Run the code.</li>
             <li>
@@ -155,20 +159,13 @@ export function Software() {
               and proteins will appear on the platform itself.
             </li>
           </ul>
-          <img src="XXX" alt="equacao" className="equacao_software_1" />
+          <div className="image__tag"><img src="https://static.igem.wiki/teams/5813/software/software-6.webp" alt="equacao" className="equacao_software_1" /></div>
           <p className="subparagrath">
             Now you are ready to calculate the antigenicity score of your
             epitopes and of your multiepitope protein.
           </p>
           <p className="subparagrath">
-            Access our code:
-            <a
-              href="https://gitlab.igem.org/2025/software-tools/rio-ufrj-brazil"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              https://gitlab.igem.org/2025/software-tools/rio-ufrj-brazil
-            </a>
+            Access our code: <a href="https://gitlab.igem.org/2025/software-tools/rio-ufrj-brazil" target="_blank" rel="noopener noreferrer" className="text_ancor"> https://gitlab.igem.org/2025/software-tools/rio-ufrj-brazil</a>
           </p>
         </article>
         {/* Menu lateral */}
@@ -180,13 +177,13 @@ export function Software() {
               </a>
             </li>
             <li>
-              <a href="#How it works" className="sumario">
+              <a href="#how-it-works" className="sumario">
                 How it works
               </a>
             </li>
             <li>
               <a
-                href="How to install and run (step by step)"
+                href="#how-to-install-and-run-step-by-step" 
                 className="sumario"
               >
                 How to install and run (step by step)

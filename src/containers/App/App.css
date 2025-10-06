@@ -930,6 +930,7 @@ body {
 
 .description_container {
   padding-left: 3%;
+  width: 100%;
 }
 
 .title__education {
@@ -1500,5 +1501,7 @@ li {
 }
 
 .engineering_banner{
+  width: 100%;
+}.engineering_image_1{
   width: 100%;
 }

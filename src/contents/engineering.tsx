@@ -15,7 +15,7 @@ export function Engineering() {
               <h1 className="title__education" id="Overview">
                 Overview
               </h1>
-              <p className="paragraph__education">
+              <p className="subparagrath">
                 Dengue and Zika are serious diseases that are spreading
                 worldwide. Diagnosis is challenging due to the genetic
                 similarity among these two viruses and to the similar symptoms
@@ -47,13 +47,13 @@ export function Engineering() {
                 antigenicity), Gravy index (related to hydrophobicity), identity
                 to Dengue, Zika, and SARS-Cov2, and the length of the epitopes.
               </p>
-              <p className="paragraph__education">
+              <p className="subparagrath">
                 The first protein that was modelled was ZME (that recognizes
                 antibodies against Zika). With the lessons learnt from this
                 protein, after analysis of results, another DME protein was
                 modelled, to recognize antibodies against Dengue.
               </p>
-              <p className="paragraph__education">
+              <p className="subparagrath">
                 Protein structure studies were performed to understand their
                 stability, folding, and epitope exposure, which are essential
                 for designing a reliable and specific diagnostic system. Also,
@@ -61,24 +61,28 @@ export function Engineering() {
                 generated important insights that guided improvements
                 implemented in each subsequent cycle.
               </p>
-              <h1 className="title__education" id="First_DBTL_cycle.">
-                Cycle 1 - Molecular Dynamics
-              </h1>
-              <h2 className="paragraph__education" id="Cycle 1.1 - ZME protein">
-                Cycle 1.1 - ZME protein
-              </h2>
-              <img src="https://static.igem.wiki/teams/5813/engineering/1.svg" />
-              <h2 className="paragraph__education" id="youth">
-                Cycle 1.2 - DME protein
-              </h2>
-              <img src="https://static.igem.wiki/teams/5813/engineering/2.svg" />
-              <h1 className="title__education" id="Cycle 2 - DME protein">
-                Cycle 2 - DME protein
-              </h1>
-              <h2 className="paragraph__education" id="youth">
-                Cycle 2.1 - High isoelectric point and Alpha Fold 3’s scores
-              </h2>
-              <img src="https://static.igem.wiki/teams/5813/engineering/3.svg" />
+              <div className="image__tag">
+                <h1 className="title__education" id="First_DBTL_cycle.">
+                  Cycle 1 - Molecular Dynamics
+                </h1>
+                <h2 className="paragraph__education" id="Cycle 1.1 - ZME protein">
+                  Cycle 1.1 - ZME protein
+                </h2>
+                <div className="image__tag">
+                  <img src="https://static.igem.wiki/teams/5813/engineering/1.svg" className="engineering_image_1" />
+                </div>
+                <h2 className="paragraph__education" id="youth">
+                  Cycle 1.2 - DME protein
+                </h2>
+                <img src="https://static.igem.wiki/teams/5813/engineering/2.svg" className="engineering_image_1" />
+                <h1 className="title__education" id="Cycle_2_-_DME_protein">
+                  Cycle 2 - DME protein
+                </h1>
+                <h2 className="paragraph__education" id="youth">
+                  Cycle 2.1 - High isoelectric point and Alpha Fold 3’s scores
+                </h2>
+                <img src="https://static.igem.wiki/teams/5813/engineering/3.svg" className="engineering_image_1" />
+              </div>
 
               <div className="notebook-button-container">
                 <a href="/rio-ufrj-brazil/notebook">
@@ -86,7 +90,7 @@ export function Engineering() {
                     src="https://static.igem.wiki/teams/5813/engineering/notebook-botao.svg"
                     alt="button"
                     className="button__image"
-                  />
+                    />
                 </a>
               </div>
 
@@ -94,35 +98,36 @@ export function Engineering() {
                 Cycle 2.2 - Improvement Modeling of Chimeric Proteins
               </h2>
 
-              <img src="https://static.igem.wiki/teams/5813/engineering/4.svg" />
+              <img src="https://static.igem.wiki/teams/5813/engineering/4.svg" className="engineering_image_1"/>
               <div className="notebook-button-container">
                 <a href="/rio-ufrj-brazil/model">
                   <img
                     src="https://static.igem.wiki/teams/5813/engineering/model-botao.svg"
                     alt="button"
                     className="button__image"
-                  />
+                    />
                 </a>
                 <h2 className="paragraph__education" id="youth">
                   Cycle 2.3: Optimized selection of epitopes.
                 </h2>
 
-                <img src="https://static.igem.wiki/teams/5813/engineering/5.svg" />
+                <img src="https://static.igem.wiki/teams/5813/engineering/5.svg" className="engineering_image_1"/>
               </div>
               <h2 className="paragraph__education" id="youth">
                 Cycle 2.4 - Optimized selection of epitopes.
               </h2>
 
-              <img src="https://static.igem.wiki/teams/5813/engineering/6.svg" />
+              <img src="https://static.igem.wiki/teams/5813/engineering/6.svg" className="engineering_image_1"/>
               <div className="notebook-button-container">
                 <a href="/rio-ufrj-brazil/software">
                   <img
                     src="https://static.igem.wiki/teams/5813/engineering/software-botao.svg"
                     alt="button"
                     className="button__image"
-                  />
+                    />
                 </a>
               </div>
+                     
             </div>
           </div>
         </article>

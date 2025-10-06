@@ -456,43 +456,6 @@ export function Results() {
       </div>
       <div>
         <Accordion title="Immunological Assays">
-          <p className="paragraph__education">
-            Finally, Enzyme-Linked Immunosorbent Assays (ELISAs) were performed
-            to evaluate the ability of the recombinant multiepitope protein ZME
-            to recognized by human and murine antibodies. In addition, this
-            assay assessed the binding affinity of antibodies to each protein,
-            an essential step to determine the specificity of the antigens and
-            to detect potential cross-reactivity between related arboviruses.
-            These analyses provide crucial validation for the use of these
-            proteins as reliable diagnostic tools, ensuring both sensitivity and
-            specificity in serological assays.
-          </p>
-          <p className="paragraph__education">
-            As an initial test, that may indicate that ZME can be a potential
-            diagnostic technology to perform epidemiologic mapping of ZIKV,
-            serum retrieved from ZIKV infected mice were used. Indirect ELISA
-            using murine anti‑ZIKV sera revealed an efficient discrimination
-            between infected and non‑infected samples. At 1:50 serum dilution,
-            IgG OD₄₅₀ values for positives increased from day 7 to day 14 and
-            started decreasing in day 21, whereas negatives remained &lt; 0.15
-            in general, with exception from 3 negative mice samples (figure 7A
-            and B). ROC analysis yielded an AUC of 0.98 (99% CI), indicating
-            high diagnostic accuracy (figure 7C) (41).
-          </p>
-          <img
-            src="fig13_zme_mouse_elisa"
-            alt="ZME IgG ELISA test against ZIKV infected mouse serum"
-            className="results__image"
-          />
-          <p className="font__text__last">
-            Figure 13 - Figure 13 - ZME igG ELISA test against ZIKV infected
-            mouse serum. (A) 1:50 Serum samples from ZIKV positive and negative
-            collected after seven, fourteen and twenty-one days after infection
-            and 1:10.000 histag antibody (control) indirect ELISA. (B), Agruped
-            values from A of total negative and positive samples. (C), ROC
-            (Receiver Operating Characteristic) curve of B data collection,
-            accuracy (AUC) is 98% in 99%CI analysis.
-          </p>
           <h1 className="spreading__container__text" id="plasmid">
             Antigenicity Software
           </h1>

@@ -1,3 +1,4 @@
+import { Accordion } from "../components_screens/accordion";
 export function Implementation() {
   return (
     <>
@@ -87,147 +88,151 @@ export function Implementation() {
             refrigerator. A plate washer can assist the process if many samples
             are to be developed per day.
           </p>
-
-          <h1 className="spreading__container__text" id="kit-use">
-            Kit and Its Use
-          </h1>
-
-          <h1 className="spreading__container__text" id="kit-composition">
-            Kit Composition
-          </h1>
-          <p className="subparagrath">The ELISA test kits contain:</p>
-          <ul className="subparagrath">
-            <li>
-              A 96-well plate with the multi-epitope antigens conjugated to the
-              plate.
-            </li>
-            <li>Enzyme-linked detection antibody IgG or IgM.</li>
-            <li>TBS-T buffer solution.</li>
-            <li>
-              p-nitrophenyl phosphate (pNPP) as the chromogenic substrate.
-            </li>
-            <li>sodium hydroxide (NaOH) stop solution.</li>
-            <li>standard antigen.</li>
-            <li>BSA diluent.</li>
-            <li>Wash solution.</li>
-            <li>instruction manual.</li>
-          </ul>
-
-          <h1 className="spreading__container__text" id="instructions-for-use">
-            Instructions for Use
-          </h1>
-          <ul className="subparagrath">
-            <li>
-              1. Blood Collection: The healthcare professional collects blood
-              into a tube with a buffer (EDTA), preparing the blood for
-              centrifugation.
-            </li>
-            <li>
-              2. Sample Centrifugation: The laboratory responsible for issuing
-              the diagnostic report separates the serum by centrifugation, which
-              is used for ELISA analysis, and the remaining biological material
-              is correctly discarded.
-            </li>
-            <li>
-              3. Plate Planning: Plan the plate layout, including the blank,
-              positive control, negative control, and the standard. Samples
-              should preferably be run in duplicates or triplicates to obtain
-              more statistically significant data.
-            </li>
-            <li>
-              4. Pipetting: Pipette 50 ul of a serum dilution (1:50), the blank,
-              and the controls.
-            </li>
-            <li>5. Incubation: Incubate the plate for one hour.</li>
-            <li>
-              6. Washing: After incubation, wash the plate with TBS-T. This
-              begins by discarding the well contents onto an absorbent paper,
-              adding the TBS-T, and waiting until unbound proteins are removed,
-              ensuring the plates do not dry out during the process. Next, tap
-              the plate again on absorbent paper, repeating the process 5 times.
-              This step can be performed manually or with a plate washer,
-              depending on the laboratory's infrastructure.
-            </li>
-            <li>
-              7. Secondary antibody: Add 50 µL of enzyme linked- anti IgG or
-              anti IgM secondary antibodies. Incubate for one hour and repeat
-              washing as in step 6.
-            </li>
-            <li>
-              8. Substrate addition: Add 200 µL of enzyme substrate and incubate
-              for 15 min.
-            </li>
-            <li>
-              9. Reading: After the enzymatic reaction time, take the plate to
-              the reader and read absorbance at 540 nm.
-            </li>
-            <li>
-              Result Interpretation: Read the results using the standard curve
-              derived from the added standard, leading to the final result.
-            </li>
-          </ul>
-
-          <h1 className="spreading__container__text" id="stability">
-            DiagSyn Stability
-          </h1>
-          <ul className="subparagrath">
-            <li>
-              1. Stability Tests
+          <div>
+            <Accordion title="Kit and Its Use">
+              <h1 className="spreading__container__text" id="kit-composition">
+                Kit Composition
+              </h1>
+              <p className="subparagrath">The ELISA test kits contain:</p>
               <ul className="subparagrath">
                 <li>
-                  Antibody Stability on the Plate: Periodic analyses are
-                  performed under different storage conditions, varying
-                  temperature and humidity over time. This evaluates whether the
-                  immobilized antibodies maintain their binding capacity to the
-                  antigen, measuring the binding response with standard samples
-                  and plates.
+                  A 96-well plate with the multi-epitope antigens conjugated to
+                  the plate.
                 </li>
+                <li>Enzyme-linked detection antibody IgG or IgM.</li>
+                <li>TBS-T buffer solution.</li>
                 <li>
-                  Conjugate Reagent Stability: This ensures that the
-                  enzyme-conjugated detection antibody remains stable and
-                  functional, preserving the enzyme's catalytic activity during
-                  storage and use.
+                  p-nitrophenyl phosphate (pNPP) as the chromogenic substrate.
                 </li>
-                <li>
-                  Real-Time and Accelerated Assays: ELISA plate samples are
-                  tested at different periods (days, weeks, months) and under
-                  various conditions (elevated temperature for accelerated
-                  testing) to monitor the degradation or loss of activity in the
-                  conjugation and antigen-antibody reaction.
-                </li>
+                <li>sodium hydroxide (NaOH) stop solution.</li>
+                <li>standard antigen.</li>
+                <li>BSA diluent.</li>
+                <li>Wash solution.</li>
+                <li>instruction manual.</li>
               </ul>
-            </li>
-            <li>
-              2. Detection Limit Tests
+
+              <h1
+                className="spreading__container__text"
+                id="instructions-for-use"
+              >
+                Instructions for Use
+              </h1>
               <ul className="subparagrath">
                 <li>
-                  Standard Curves (Limit of Quantitation): Serial dilutions of a
-                  known antigen are prepared to construct a calibration curve,
-                  allowing the determination of the lowest concentration that
-                  generates a signal statistically distinct from the blank.
+                  1. Blood Collection: The healthcare professional collects
+                  blood into a tube with a buffer (EDTA), preparing the blood
+                  for centrifugation.
                 </li>
                 <li>
-                  Blank and Negative Control: Absorbance is evaluated without
-                  the antigen, establishing the system's background. The LOD
-                  (Limit of Detection) is generally calculated as the average
-                  background plus 3 standard deviations.
+                  2. Sample Centrifugation: The laboratory responsible for
+                  issuing the diagnostic report separates the serum by
+                  centrifugation, which is used for ELISA analysis, and the
+                  remaining biological material is correctly discarded.
                 </li>
                 <li>
-                  Repeatability and Reproducibility (Precision): The Limit of
-                  Detection must be consistent across multiple replicates and
-                  independent experiments to validate the assay's sensitivity.
+                  3. Plate Planning: Plan the plate layout, including the blank,
+                  positive control, negative control, and the standard. Samples
+                  should preferably be run in duplicates or triplicates to
+                  obtain more statistically significant data.
+                </li>
+                <li>
+                  4. Pipetting: Pipette 50 ul of a serum dilution (1:50), the
+                  blank, and the controls.
+                </li>
+                <li>5. Incubation: Incubate the plate for one hour.</li>
+                <li>
+                  6. Washing: After incubation, wash the plate with TBS-T. This
+                  begins by discarding the well contents onto an absorbent
+                  paper, adding the TBS-T, and waiting until unbound proteins
+                  are removed, ensuring the plates do not dry out during the
+                  process. Next, tap the plate again on absorbent paper,
+                  repeating the process 5 times. This step can be performed
+                  manually or with a plate washer, depending on the laboratory's
+                  infrastructure.
+                </li>
+                <li>
+                  7. Secondary antibody: Add 50 µL of enzyme linked- anti IgG or
+                  anti IgM secondary antibodies. Incubate for one hour and
+                  repeat washing as in step 6.
+                </li>
+                <li>
+                  8. Substrate addition: Add 200 µL of enzyme substrate and
+                  incubate for 15 min.
+                </li>
+                <li>
+                  9. Reading: After the enzymatic reaction time, take the plate
+                  to the reader and read absorbance at 540 nm.
+                </li>
+                <li>
+                  Result Interpretation: Read the results using the standard
+                  curve derived from the added standard, leading to the final
+                  result.
                 </li>
               </ul>
-            </li>
-          </ul>
-          <p className="subparagrath">
-            These tests are regulated by the National Brazilian Health
-            Surveillance Agency (Anvisa), through RDC 166/2017, which will be
-            maintained in specialized and accredited centers by the agency, in
-            order to obtain greater reliability of results and ensure the safety
-            of patients and professionals who will manipulate the kit.
-          </p>
-
+            </Accordion>
+            <Accordion title="DiagSyn Stability">
+              <ul className="subparagrath">
+                <li>
+                  1. Stability Tests
+                  <ul className="subparagrath">
+                    <li>
+                      Antibody Stability on the Plate: Periodic analyses are
+                      performed under different storage conditions, varying
+                      temperature and humidity over time. This evaluates whether
+                      the immobilized antibodies maintain their binding capacity
+                      to the antigen, measuring the binding response with
+                      standard samples and plates.
+                    </li>
+                    <li>
+                      Conjugate Reagent Stability: This ensures that the
+                      enzyme-conjugated detection antibody remains stable and
+                      functional, preserving the enzyme's catalytic activity
+                      during storage and use.
+                    </li>
+                    <li>
+                      Real-Time and Accelerated Assays: ELISA plate samples are
+                      tested at different periods (days, weeks, months) and
+                      under various conditions (elevated temperature for
+                      accelerated testing) to monitor the degradation or loss of
+                      activity in the conjugation and antigen-antibody reaction.
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  2. Detection Limit Tests
+                  <ul className="subparagrath">
+                    <li>
+                      Standard Curves (Limit of Quantitation): Serial dilutions
+                      of a known antigen are prepared to construct a calibration
+                      curve, allowing the determination of the lowest
+                      concentration that generates a signal statistically
+                      distinct from the blank.
+                    </li>
+                    <li>
+                      Blank and Negative Control: Absorbance is evaluated
+                      without the antigen, establishing the system's background.
+                      The LOD (Limit of Detection) is generally calculated as
+                      the average background plus 3 standard deviations.
+                    </li>
+                    <li>
+                      Repeatability and Reproducibility (Precision): The Limit
+                      of Detection must be consistent across multiple replicates
+                      and independent experiments to validate the assay's
+                      sensitivity.
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+              <p className="subparagrath">
+                These tests are regulated by the National Brazilian Health
+                Surveillance Agency (Anvisa), through RDC 166/2017, which will
+                be maintained in specialized and accredited centers by the
+                agency, in order to obtain greater reliability of results and
+                ensure the safety of patients and professionals who will
+                manipulate the kit.
+              </p>
+            </Accordion>
+          </div>
           <h1 className="spreading__container__text" id="main-benefits">
             Main benefits of DiagSyn:
           </h1>

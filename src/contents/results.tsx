@@ -260,36 +260,51 @@ export function Results() {
           <p className="paragraph__education">
             We observed bands of approximately 15 kDa, which corresponds to the
             expected weight of Panflavi. However, we also observed a good amount
-            of protein in the pellet. The electrophoresis results show that the
-            proteins DME1 and PANFLAVI are predominantly located in the pellet
-            after cell lysis, with bands around their weights appearing much
-            more intense in the pellet lanes than in those corresponding to the
-            supernatant. This pattern indicates that, although these proteins
-            are being expressed, most of them are present in an insoluble form,
-            likely aggregated in inclusion bodies rather than dissolved in the
-            soluble fraction. Based on these results, the group intends to
-            adjust some expression conditions to increase protein solubility.
-            One strategy is to reduce the IPTG concentration from 1 mM to lower
-            values, such as 0.5 mM, which tends to decrease the rate of protein
-            synthesis and, consequently, reduce aggregate formation, thereby
-            increasing the soluble fraction. Additionally, lowering the
-            induction temperature from 37°C to 25 °C can significantly improve
-            solubility, as it slows down translation and provides more time for
-            proteins to properly fold during expression. Another approach under
-            consideration is the use of chaotropic agents, such as urea, applied
-            after cell lysis to solubilize the pellet by disrupting interactions
-            within aggregates and aiding in the recovery of functional protein
-            from inclusion bodies. In contrast to the behavior observed for DME1
-            and PANFLAVI, the proteins DME2 (~35 kDa) and ZME (~15 kDa) exhibits
-            a positive solubility profile: a strong band is present in the
-            supernatant, and no visible signal is detected in the pellet,
-            suggesting that this protein was expressed and folded correctly
-            under the same experimental conditions. This result serves as an
-            internal control, demonstrating that the applied protocol is capable
-            of producing soluble proteins when the target sequence is compatible
-            with the expression conditions.
+            of protein in the pellet.
           </p>
-          <img src="figura 8" alt="gel" className="results__image" />
+          <p className="paragraph__education">
+            The electrophoresis results show that the proteins DME1 and PANFLAVI
+            are predominantly located in the pellet after cell lysis, with bands
+            around their weights appearing much more intense in the pellet lanes
+            than in those corresponding to the supernatant. This pattern
+            indicates that, although these proteins are being expressed, most of
+            them are present in an insoluble form, likely aggregated in
+            inclusion bodies rather than dissolved in the soluble fraction.
+            Based on these results, the group intends to adjust some expression
+            conditions to increase protein solubility. One strategy is to reduce
+            the IPTG concentration from 1 mM to lower values, such as 0.5 mM,
+            which tends to decrease the rate of protein synthesis and,
+            consequently, reduce aggregate formation, thereby increasing the
+            soluble fraction. Additionally, lowering the induction temperature
+            from 37°C to 25 °C can significantly improve solubility, as it slows
+            down translation and provides more time for proteins to properly
+            fold during expression. Another approach under consideration is the
+            use of chaotropic agents, such as urea, applied after cell lysis to
+            solubilize the pellet by disrupting interactions within aggregates
+            and aiding in the recovery of functional protein from inclusion
+            bodies. In contrast to the behavior observed for DME1 and PANFLAVI,
+            the proteins DME2 (~35 kDa) and ZME (~15 kDa) exhibits a positive
+            solubility profile: a strong band is present in the supernatant, and
+            no visible signal is detected in the pellet, suggesting that this
+            protein was expressed and folded correctly under the same
+            experimental conditions. This result serves as an internal control,
+            demonstrating that the applied protocol is capable of producing
+            soluble proteins when the target sequence is compatible with the
+            expression conditions.
+          </p>
+          <img
+            src="https://static.igem.wiki/teams/5813/results/fotos-dos-g-is-com-legenda-3.svg"
+            alt="gel"
+            className="results__image"
+          />
+          <p className="font__text__last">
+            Figure 8: Electrophoresis gel after induction (4 h) with 1 mM IPTG.
+            NI (Not Induced); 2 h/4 h: Induction times with IPTG at 25°C; P
+            (Lysis pellet resuspended); S (Lysis supernatant); MW (Molecular
+            weight marker). 4 µL of molecular weight and 15 µL of samples + 6 µL
+            of loading buffer 3X + 1 µL of DTT were added to the other wells.
+            The arrow indicates the expected protein weight range.
+          </p>
           <p className="paragraph__education">
             Even reducing the temperature, a large part of the DME1 and Panflavi
             proteins remained in the pellet, however DME2 had a considerable
@@ -318,14 +333,21 @@ export function Results() {
             electrophoresis, immunoblotting, and immunoassays. Through this
             approach, we not only confirmed the successful expression of our
             proteins but also obtained them in sufficient quality and quantity
-            to validate their potential as diagnostic tools. During the process,
-            the chromatogram revealed elution peaks corresponding to unbound
-            proteins, impurities removed during washing steps, and the main peak
-            of the target protein. Final elution was achieved with increasing
-            concentrations of imidazole, which competes with histidine for
-            binding to nickel, thereby releasing the purified protein.
+            to validate their potential as diagnostic tools.
           </p>
-          <img src="fig9" alt="chromatogram" className="results__image" />
+          <p className="paragraph__education">
+            During the process, the chromatogram revealed elution peaks
+            corresponding to unbound proteins, impurities removed during washing
+            steps, and the main peak of the target protein. Final elution was
+            achieved with increasing concentrations of imidazole, which competes
+            with histidine for binding to nickel, thereby releasing the purified
+            protein.
+          </p>
+          <img
+            src="https://static.igem.wiki/teams/5813/results/fotos-dos-g-is-com-legenda-8.svg"
+            alt="chromatogram"
+            className="results__image"
+          />
           <p className="font__text__last">
             Figure 9: Chromatogram of the purification process. The graph
             illustrates the relationship between purification time, the
@@ -352,7 +374,7 @@ export function Results() {
             dilution.
           </p>
           <img
-            src="fig10"
+            src="https://static.igem.wiki/teams/5813/results/fotos-dos-g-is-com-legenda-4.svg"
             alt="SDS-PAGE and Western blot analysis"
             className="results__image"
           />
@@ -391,19 +413,17 @@ export function Results() {
             supernatant and then proceed with purification.
           </p>
           <img
-            src="fig11"
+            src="https://static.igem.wiki/teams/5813/results/fotos-dos-g-is-com-legenda-5.svg"
             alt="DME2 purification analysis"
             className="results__image"
           />
           <p className="font__text__last">
-            Figure 11: Purification analysis of DME2 protein.
-          </p>
-          <p className="paragraph__education">
-            With the aim of confirming the molecular weight of the purified
-            proteins, we performed SDS-PAGE gel electrophoresis.
+            Figure 11: Purification analysis of DME2 proteins with imidazole
+            elution gradient by 15% SDS-PAGE.400 mM imidazole, MW (molecular
+            weight). 4 µL of molecular weight and 15 µL of samples.
           </p>
           <img
-            src="fig12"
+            src="https://static.igem.wiki/teams/5813/results/fotos-dos-g-is-com-legenda-6.svg"
             alt="DME purification analysis with imidazole elution gradient"
             className="results__image"
           />
@@ -413,7 +433,9 @@ export function Results() {
             imidazole), E3 (400 mM imidazole), MW (molecular weight), TL (total
             lysate). 4 µL of molecular weight and 15 µL of samples + 4 µL of
             loading buffer 3X + 1 µL of DTT were added to the other wells. The
-            arrow indicates the expected protein weight range.
+            arrow indicates the expected protein weight range.With the aim of
+            confirming the molecular weight of the purified proteins, we
+            performed SDS-PAGE gel electrophoresis.
           </p>
           <p className="paragraph__education">
             For the DME1 protein, we observed that Eluate 2 matched the expected
@@ -427,7 +449,7 @@ export function Results() {
             during protein purification.
           </p>
           <img
-            src="fig13"
+            src="https://static.igem.wiki/teams/5813/results/fotos-dos-g-is-com-legenda-7.svg"
             alt="Panflavi purification analysis with imidazole elution gradient"
             className="results__image"
           />
@@ -459,16 +481,7 @@ export function Results() {
           <h1 className="spreading__container__text" id="plasmid">
             Antigenicity Software
           </h1>
-          <p className="paragraph__education">
-            The software calculates the antigenicity of individual epitopes and
-            of mutliepitope proteins. It is based on the use of the VaxiJen,
-            GRAVY, and length data, for each epitope. First, the individual
-            epitope antigenicity weight was calculate. Then the antigenicity
-            weight of the multiepitope protein is the sum of the weights of
-            individual epitope in a multi was calculated. This is all done to
-            estimate the best epitopes and their antigenicity levels, as well as
-            the antigenicity of the multi-epitope proteins created.
-          </p>
+
           <p className="paragraph__education">
             The software calculates the antigenicity of individual epitopes and
             of mutilepitope proteins. It is based on the use of the VaxiJen,
@@ -508,7 +521,7 @@ export function Results() {
             following tables.
           </p>
           <img
-            src="fig14"
+            src="https://static.igem.wiki/teams/5813/results/fig-14-tabela-geral.webp"
             alt="General results of the epitopes"
             className="results__image"
           />
@@ -527,19 +540,20 @@ export function Results() {
             In the following tables the epitopes were ranked by their Weight_Wi:
           </p>
           <img
-            src="fig15"
+            src="https://static.igem.wiki/teams/5813/results/fig-15-ranking-dme.webp"
             alt="Ranking DME epitopes"
             className="results__image"
           />
+
           <p className="font__text__last">Figure 15: Ranking DME epitopes</p>
           <img
-            src="fig16"
+            src="https://static.igem.wiki/teams/5813/results/fig-16-ranking-zme.webp"
             alt="Ranking ZME epitopes"
             className="results__image"
           />
           <p className="font__text__last">Figure 16: Ranking ZME epitopes</p>
           <img
-            src="fig17"
+            src="https://static.igem.wiki/teams/5813/results/fig-17-ranking-chikme.webp"
             alt="Ranking ChikME epitopes"
             className="results__image"
           />
@@ -551,7 +565,7 @@ export function Results() {
             epitopes and their respective Epitope ID for each group of proteins.
           </p>
           <img
-            src="fig18"
+            src="https://static.igem.wiki/teams/5813/results/fig-18-tabela-epitopos.webp"
             alt="Epitope sequences and IDs"
             className="results__image"
           />
@@ -563,7 +577,7 @@ export function Results() {
             19)
           </p>
           <img
-            src="fig19"
+            src="https://static.igem.wiki/teams/5813/results/fig-19-ranking-prote-nas.webp"
             alt="Protein weight and ranking"
             className="results__image"
           />
@@ -599,7 +613,7 @@ export function Results() {
             as an exponential of W (FIG. 21), doing an exponential regression.
           </p>
           <img
-            src="fig20"
+            src="https://static.igem.wiki/teams/5813/results/fig-20-tabela-zik.webp"
             alt="Tables for ZIK1, ZIK2, ZIK3, and ZME comparison"
             className="results__image"
           />
@@ -623,11 +637,17 @@ export function Results() {
             model below. Where the actual points refer to the W and ROC pairs of
             each protein in the literature, as shown in Figure 20C.
           </p>
+          <img
+            src="https://static.igem.wiki/teams/5813/results/eq.webp"
+            alt="Equation"
+            className="results__image"
+          />
           <p className="paragraph__education">
             The graph below was then obtained:
           </p>
+
           <img
-            src="fig21"
+            src="https://static.igem.wiki/teams/5813/results/gr-fico.webp"
             alt="Exponential ROC fit as a function of W"
             className="results__image"
           />

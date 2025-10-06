@@ -22,6 +22,6 @@ export * from "./hardware.tsx";
 export * from "./entrepreneurship.tsx";
 export * from "./human-practices.tsx";
 export * from "./education.tsx";
-export * from "./inclusivity.tsx";
 export * from "./sustainability.tsx";
+export * from "./implementation.tsx";
 export * from "./protocols.tsx";

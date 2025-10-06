@@ -74,9 +74,9 @@ export function Model() {
           <div className="image__tag">
             <h1 className="spreading__container__text">MOLECULAR DYNAMICS SIMULATIONS</h1>
             <p className="subparagrath">
-              Prior to the simulations, the protein models were analyzed with respect to their protonation states at pH 7 to ensure appropriate charge distributions at the PDB2PQR servitor. Molecular dynamics simulations were then performed using NAMD3 via the Linux Ubuntu terminal, with the simulation workflow including the following stages: minimization, annealing, NVT equilibration, NPT equilibration, and production, totaling 150 ns of simulation to DenV, ChikV and Panflavi multiepitope proteins, and following stages: minimization, annealing, NPT equilibration, and production, totaling 9.5 ns of simulation to ZikV multiepitope protein. Simulation input and output files were prepared and managed using VMD, while structural analyses were carried out using AmberTools24 or Python (for combined Rg vs. RMSD analysis) and visualized with GRACE (see protocols page). Analyses included RMSD, RMSF, SASA, and Rg, to monitor structural stability, residue-specific flexibility, epitope exposition, and overall protein compactness, respectively.
-              The simulations and analyses were conducted in collaboration with the Molecular Modeling and Dynamics Laboratory at the Institute of Biophysics, from UFRJ, under the supervision of Professor Dr. Pedro Pascutti.
+              Prior to the simulations, the protein models were analyzed with respect to their protonation states at pH 7 to ensure appropriate charge distributions at the PDB2PQR servitor. Molecular dynamics simulations were then performed using NAMD3 via the Linux Ubuntu terminal, with the simulation workflow including the following stages: minimization, annealing, NVT equilibration, NPT equilibration, and production, totaling 150 ns of simulation to DenV, ChikV and Panflavi multiepitope proteins, and following stages: minimization, annealing, NPT equilibration, and production, totaling 8.5 ns of simulation to ZikV multiepitope protein. Simulation input and output files were prepared and managed using VMD, while structural analyses were carried out using AmberTools24 and visualized with GRACE (see protocols page). Analyses included RMSD, RMSF, SASA, and Rg, to monitor structural stability, residue-specific flexibility, epitope exposition, and overall protein compactness, respectively.
             </p>
+            <p className="subparagrath">The simulations and analyses were conducted in collaboration with the Molecular Modeling and Dynamics Laboratory at the Institute of Biophysics, from UFRJ, under the supervision of Professor Dr. Pedro Pascutti.</p>
             <h1 className="subtittle">TOOLS</h1>
             <h4 className="h4_text">PBD2PQR</h4>
             <p className="subparagrath">
@@ -99,7 +99,7 @@ export function Model() {
             <p className="subparagrath">
               AmberTools24 is a suite for molecular dynamics (MD) simulation setup, parameterization, and analysis. It allows energy minimization, solvation, assignment of force fields, and trajectory analysis. Cpptraj, one of its key modules, computes descriptors such as root mean square deviation (RMSD), root mean square fluctuation (RMSF), radius of gyration (Rg), and solvent accessible surface area (SASA) (Roe & Cheatham, 2013).
             </p>
-            <h4 className="h4_text">NAMD</h4>
+            <h4 className="h4_text">GRACE</h4>
             <p className="subparagrath">
               Xmgrace is a graphical plotting tool widely used to visualize simulation data. It supports plotting of RMSD, RMSF, Rg, and SASA time series, enabling clear interpretation of dynamic behavior. By combining cpptraj outputs with Xmgrace, researchers can monitor folding patterns and surface exposure of epitopes, essential parameters in assessing immunogenic accessibility of a multi-epitope construct.
             </p>
@@ -117,7 +117,7 @@ export function Model() {
               SASA
             </h4>
             <p className="subparagrath">
-              The Solvent Accessible Surface Area (SASA) is the surface area of a molecule that is accessible to a solvent. SASA is a crucial metric in molecular simulations and structural biology as it provides insights into a protein's folding, stability, and its interaction with a surrounding solvent like water. It is typically measured in square angstroms (Å<sub>2</sub>  ).
+              The Solvent Accessible Surface Area (SASA) is the surface area of a molecule that is accessible to a solvent. SASA is a crucial metric in molecular simulations and structural biology as it provides insights into a protein's folding, stability, and its interaction with a surrounding solvent like water. It is typically measured in square angstroms (Å²).
             </p>
             <p className="subparagrath">SASA is calculated computationally using a geometric algorithm. The most common method, simulates a solvent molecule as a probe sphere, usually with a radius of 1.4 Å, approximating a water molecule, that is rolled along the van der Waals surface of the protein. The surface area traced out by the center of this probe sphere is the SASA.</p>
             <h4 className="h4_text">

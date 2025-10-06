@@ -11,8 +11,8 @@ export function SafetyAndSecurity() {
       <section className="content__grid">
         <article className="content">
           <div className="image__tag">
-            <h1 className="spreading__container__text" id="overview">
-              OVERVIEW
+            <h1 className="spreading__container__text" id="Overview">
+              Overview
             </h1>
             <p className="subparagrath">
               In this project, our goal is to design a serological test for
@@ -37,7 +37,7 @@ export function SafetyAndSecurity() {
               className="spreading__container__text"
               id="laboratory-safety-procedures"
             >
-              LABORATORY SAFETY PROCEDURES
+              Laboratory Safety Procedures
             </h1>
             <p className="subparagrath">
               Safety procedures are a crucial part of our project. Our team has
@@ -203,7 +203,7 @@ export function SafetyAndSecurity() {
               className="spreading__container__text"
               id="measures-implemented"
             >
-              Measures implemented to manage the identified risks:
+              Measures Implemented to Manage the Identified Risks
             </h1>
             <ul className="subparagrath">
               <li>
@@ -312,16 +312,19 @@ export function SafetyAndSecurity() {
         <aside className="sidebar">
           <ul>
             <li>
-              <a href="#overview" className="sumario">
-                OVERVIEW
+              <a href="#Overview" className="sumario">
+                Overview
               </a>
             </li>
+
             <li>
+              {/* Título Principal/Agrupador */}
               <a href="#laboratory-safety-procedures" className="sumario">
-                LABORATORY SAFETY PROCEDURES
+                Laboratory Safety Procedures
               </a>
-              {/* Subtítulos (opcional, mas comum para longas seções de segurança) */}
-              <ul>
+
+              {/* Subtítulos visuais (Itens de 2º nível) */}
+              <ul className="subitems-list">
                 <li>
                   <a href="#lab-configuration" className="sumario-subitem">
                     Lab configuration
@@ -354,11 +357,13 @@ export function SafetyAndSecurity() {
                 </li>
               </ul>
             </li>
+
             <li>
               <a href="#measures-implemented" className="sumario">
-                Measures implemented to manage the identified risks:
+                Measures Implemented to Manage the Identified Risks
               </a>
             </li>
+
             <li>
               <a href="#chemicals" className="sumario">
                 Chemicals

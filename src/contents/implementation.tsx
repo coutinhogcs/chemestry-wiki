@@ -50,6 +50,11 @@ export function Implementation() {
             this process. Furthermore, the production of these proteins for
             low-cost kits will allow them to be used by everybody.
           </p>
+          <img
+            src="https://static.igem.wiki/teams/5813/implementation/figura-1-2.webp"
+            alt="An integrated value chain fluxograma de produção"
+            className="equacao_software_1"
+          />
 
           <h1 className="spreading__container__text" id="application">
             Application
@@ -265,7 +270,7 @@ export function Implementation() {
 
           <div className="image__tag">
             <img
-              src="https://static.igem.wiki/teams/5813/implementation/implementation-production.webp"
+              src="https://static.igem.wiki/teams/5813/implementation/figura-2-2.webp"
               alt="An integrated value chain fluxograma de produção"
               className="equacao_software_1"
             />
@@ -417,7 +422,7 @@ export function Implementation() {
           </h1>
           <div className="image__tag">
             <img
-              src="https://static.igem.wiki/teams/5813/implementation/captura-de-tela-2025-10-07-112759.webp"
+              src="https://static.igem.wiki/teams/5813/implementation/figura-3-2.webp"
               alt="Regulatory Pathway fluxograma"
               className="equacao_software_1"
             />

@@ -20,7 +20,11 @@ export function Entrepreneurship() {
               inequalities, strengthening epidemiological surveillance, and
               fostering sustainable national innovation.
             </p>
-            <img src="image1" alt="3Ws" className="palestra__image" />
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/fig-1.svg"
+              alt="3Ws"
+              className="palestra__image"
+            />
             <h1 className="spreading__container__text" id="Unmet_needs">
               1. Unmet needs
             </h1>

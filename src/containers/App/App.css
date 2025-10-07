@@ -254,56 +254,6 @@ body {
 }
 
 
-
-@media(max-width: 768px) {
-  .component__header__text {
-    font-size: 0.9rem;
-    top: 37%;
-    left: 14%;
-  }
-
-  .mosquito {
-    width: 80%;
-    position: absolute;
-    top: 41.5%;
-    left: 18%;
-  }
-
-  .content__container {
-    width: auto;
-  }
-
-  .text__component__begin {
-    font-size: 1.6rem;
-    padding-top: 2%;
-  }
-
-  .second__content__container {
-    width: auto;
-  }
-
-  .second__component__text {
-    font-size: 1.375rem;
-  }
-
-  .third__component__text__dinamic {
-    font-size: 2rem;
-    top: 38%;
-  }
-
-  .third__component__text {
-    font-size: 0.9rem;
-
-  }
-
-  .texto-sobreposto {
-    top: 25%;
-  }
-
-
-  
-}
-
 .among__container {
   background-color: var(--third-color);
   width: 100%;
@@ -817,37 +767,34 @@ body {
   padding-left: 2%;
 }
 
-/* Sidebar (menu lateral) */
 .sidebar {
   background: #557756;
-  /* vermelho escuro */
   color: var(--primary-color);
-  padding: 1rem;
   border-radius: 8px;
   position: sticky;
   top: 20px;
-  /* gruda no topo */
   align-self: start;
-  /* garante que não estique */
   height: fit-content;
-  width: 30em;
-  padding-left: 5%;
+  width: 20em;
+  padding: 2rem;
 }
 
 .sidebar ul {
-  list-style: none;
+  list-style: disc;
   padding: 0;
   margin: 0;
 }
 
 .sidebar li {
   margin-bottom: 1rem;
+
 }
 
 .sidebar a {
   color: var(--primary-color);
   text-decoration: none;
   font-weight: bold;
+  font-size: 1.1em;
 }
 
 .sidebar a:hover {
@@ -857,7 +804,7 @@ body {
 
 /* Texto */
 .content {
-  max-width: 90%;
+  max-width: 80%;
 }
 
 .spreading__container__text {
@@ -972,18 +919,44 @@ body {
   text-decoration: none;
 }
 
+
 @media(max-width: 768px) {
+
+  .content__container {
+    width: auto;
+  }
+
+  .text__component__begin {
+    font-size: 1.6rem;
+    padding-top: 2%;
+  }
+
+  .second__content__container {
+    width: auto;
+  }
+
+  .second__component__text {
+    font-size: 1.375rem;
+  }
+
+  .third__component__text__dinamic {
+    font-size: 2rem;
+    top: 38%;
+  }
+
+  .third__component__text {
+    font-size: 0.9rem;
+
+  }
+
+  .texto-sobreposto {
+    top: 25%;
+  }
+
   .component__header__text {
     font-size: 0.9rem;
     top: 37%;
     left: 14%;
-  }
-
-  .mosquito {
-    width: 80%;
-    position: absolute;
-    top: 41.5%;
-    left: 18%;
   }
 
   .content__container {
@@ -1061,6 +1034,32 @@ body {
   .sidebar a {
    font-size: 0.8rem;
   }
+
+  .accordion__title{
+    font-size:0.9rem;
+  }
+
+  .accordion_body{
+    width: 50%;
+  }
+
+  .subparagrath{
+    font-size: 0.9em;
+  }
+
+  .container_model{
+    font-size: 1rem;
+  }
+
+  .container_model h1{
+    font-size: 1.2rem;
+  }
+
+ .container_model h5{
+   font-size: 0.7rem;
+ }
+  
+
 }
 
 .table-container {
@@ -1390,6 +1389,11 @@ li {
   width: 90%;
   align-self: center;
 }
+
+.esquema_image_8{
+  width: 90%;
+}
+
 .esquema_image_9{
   width: 90%;
   align-self: center;
@@ -1433,6 +1437,7 @@ li {
 }
 .figure_12{
   width: 70%;
+  align-self: center;
 }
 
 .protocols_banner_container{

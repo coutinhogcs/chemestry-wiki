@@ -1,50 +1,117 @@
-
 export function Hardware() {
-
   return (
     <>
       <div className="hardware_banner_container">
-        <img src="https://static.igem.wiki/teams/5813/hardware/hardware-baner.webp" alt="hardware banner" className="hardware_banner_image" />
+        <img
+          src="https://static.igem.wiki/teams/5813/hardware/hardware-baner.webp"
+          alt="hardware banner"
+          className="hardware_banner_image"
+        />
       </div>
       <section className="content__grid">
         <article className="content">
           <div className="container_model">
-            <h1 className="spreading__container__text" id="motivation">Motivation</h1>
-            <p className="subparagrath">From interviews with stakeholders (see more in Human Practices), we identified that environments like mobile hospitals and remote health centers in Brazil often don't have spectrophotometers to perform ELISA readings.</p>
-            <p className="subparagrath">To address this challenge, we designed an Arduino-based ELISA reader with three core principles:</p>
+            <h1 className="spreading__container__text" id="motivation">
+              Motivation
+            </h1>
+            <p className="subparagrath">
+              From interviews with stakeholders (see more in Human Practices),
+              we identified that environments like mobile hospitals and remote
+              health centers in Brazil often don't have spectrophotometers to
+              perform ELISA readings.
+            </p>
+            <p className="subparagrath">
+              To address this challenge, we designed an Arduino-based ELISA
+              reader with three core principles:
+            </p>
             <ul className="subparagrath">
-              <li>Affordable: Much more accessible than commercial spectrophotometers</li>
+              <li>
+                Affordable: Much more accessible than commercial
+                spectrophotometers
+              </li>
               <li>Portable: Easy to take anywhere</li>
               <li>Reliable: Accurate enough for real diagnostics</li>
             </ul>
-            <p className="subparagrath">This led us to DiagColor. Although the physical prototype wasn't completed during the competition, we performed detailed simulations and defined the entire system design. On this page, we document the concept, key design decisions, and implementation plan. We've documented everything so future iGEM teams can continue and bring DiagColor to its final version!</p>
+            <p className="subparagrath">
+              This led us to DiagColor. Although the physical prototype wasn't
+              completed during the competition, we performed detailed
+              simulations and defined the entire system design. On this page, we
+              document the concept, key design decisions, and implementation
+              plan. We've documented everything so future iGEM teams can
+              continue and bring DiagColor to its final version!
+            </p>
           </div>
           <div className="container_model">
-            <h1 className="spreading__container__text" id="design">The Design</h1>
-            <p className="subparagrath">Our goal is to combine precision with low cost. To achieve this, we adopted an optical module which combine LED and sensors, covering a typical wavelength used in colorimetric ELISA assays:</p>
-            <img src="https://static.igem.wiki/teams/5813/hardware/figure-1.webp" alt="image 1" className="hardware_image_1" />
+            <h1 className="spreading__container__text" id="design">
+              The Design
+            </h1>
+            <p className="subparagrath">
+              Our goal is to combine precision with low cost. To achieve this,
+              we adopted an optical module which combine LED and sensors,
+              covering a typical wavelength used in colorimetric ELISA assays:
+            </p>
+            <img
+              src="https://static.igem.wiki/teams/5813/hardware/figure-1.webp"
+              alt="image 1"
+              className="hardware_image_1"
+            />
           </div>
           <div className="image__tag">
-            <h1 className="spreading__container__text" id="leds">The LEDs</h1>
-            <p className="subparagrath">In our system, blue LEDs (≈450 nm) are employed, as they provide the wavelength most widely used in standard ELISA assays</p>
+            <h1 className="spreading__container__text" id="leds">
+              The LEDs
+            </h1>
+            <p className="subparagrath">
+              In our system, blue LEDs (≈450 nm) are employed, as they provide
+              the wavelength most widely used in standard ELISA assays
+            </p>
           </div>
           <div className="image__tag">
-            <h1 className="spreading__container__text" id="sensor">The Sensor</h1>
-            <p className="subparagrath">We position a photodiode immediately above the well being read. The operating principle is straightforward: the greater the light transmission through the sample (lower absorption, therefore less colored product formation), the higher the current generated by the photodiode. This current is electronically conditioned and converted by the Arduino, allowing calculation of absorbance values. In this case, we chose the BPW34 sensor as an option because it's affordable and has high sensitivity.</p>
+            <h1 className="spreading__container__text" id="sensor">
+              The Sensor
+            </h1>
+            <p className="subparagrath">
+              We position a photodiode immediately above the well being read.
+              The operating principle is straightforward: the greater the light
+              transmission through the sample (lower absorption, therefore less
+              colored product formation), the higher the current generated by
+              the photodiode. This current is electronically conditioned and
+              converted by the Arduino, allowing calculation of absorbance
+              values. In this case, we chose the BPW34 sensor as an option
+              because it's affordable and has high sensitivity.
+            </p>
           </div>
 
           <div className="image__tag">
-            <h1 className="spreading__container__text" id="system">Movement System</h1>
-            <p className="subparagrath">Considering that ELISA plates have 96 wells (8 rows x 12 columns), manual reading becomes impractical. We therefore propose a scanning system inspired by 3D printers:</p>
+            <h1 className="spreading__container__text" id="system">
+              Movement System
+            </h1>
+            <p className="subparagrath">
+              Considering that ELISA plates have 96 wells (8 rows x 12 columns),
+              manual reading becomes impractical. We therefore propose a
+              scanning system inspired by 3D printers:
+            </p>
             <ul className="subparagrath">
-              <li>The emitter-detector assembly (LED and photodiode) moves together over the plate using stepper motors</li>
-              <li>The mechanism traverses the wells sequentially, automatically performing all 96 readings</li>
-              <li>Essentially, it operates like a printer; however, instead of printing, it performs optical reading</li>
+              <li>
+                The emitter-detector assembly (LED and photodiode) moves
+                together over the plate using stepper motors
+              </li>
+              <li>
+                The mechanism traverses the wells sequentially, automatically
+                performing all 96 readings
+              </li>
+              <li>
+                Essentially, it operates like a printer; however, instead of
+                printing, it performs optical reading
+              </li>
             </ul>
           </div>
           <div className="container_model">
-            <h1 className="spreading__container__text" id="how-to-use">How to Use</h1>
-            <p className="subparagrath">We kept the interface objective-focused and intuitive:</p>
+            <h1 className="spreading__container__text" id="how-to-use">
+              How to Use
+            </h1>
+            <p className="subparagrath">
+              We kept the interface objective-focused and intuitive:
+            </p>
             <ul className="subparagrath">
               <li>"Blank" Button: triggers calibration on control wells</li>
               <li>"Measure" Button: starts automatic reading of all wells</li>
@@ -53,47 +120,116 @@ export function Hardware() {
             </ul>
           </div>
           <div className="container_model">
-            <h1 className="spreading__container__text" id="simulation">Simulation</h1>
+            <h1 className="spreading__container__text" id="simulation">
+              Simulation
+            </h1>
             <p className="subparagrath">
-              To validate the concept, we performed a simulation in Tinkercad using a simplified interface. In the circuit, we included:
+              To validate the concept, we performed a simulation in Tinkercad
+              using a simplified interface. In the circuit, we included:
             </p>
             <ul className="subparagrath">
               <li>A blue LED, with peak near 450 nm</li>
               <li>A photodiode as detection sensor</li>
               <li>A button for blank calibration</li>
               <li>A button to measure the sample</li>
-              <li>A microcontroller: Arduino Uno - data acquisition and processing</li>
+              <li>
+                A microcontroller: Arduino Uno - data acquisition and processing
+              </li>
             </ul>
-            <p className="subparagrath">We also implemented acquisition of 20 consecutive readings per measurement, calculating the average to reduce noise and increase stability of the signal detected by the sensor.</p>
+            <p className="subparagrath">
+              We also implemented acquisition of 20 consecutive readings per
+              measurement, calculating the average to reduce noise and increase
+              stability of the signal detected by the sensor.
+            </p>
             <img src="#" alt="imagem aqui!" />
           </div>
 
           <div className="image__tag">
             <p className="subparagrath">
-              The simplified prototype operates according to the Beer-Lambert Law, which describes the relationship between light absorption and the concentration of an analyte in solution. Absorbance (A) is calculated as the negative logarithm of transmittance (T), where transmittance is defined as the ratio between the transmitted light intensity (I) passing through the sample and the incident light intensity (I₀) measured with a blank reference. Mathematically, this is expressed as:
+              The simplified prototype operates according to the Beer-Lambert
+              Law, which describes the relationship between light absorption and
+              the concentration of an analyte in solution. Absorbance (A) is
+              calculated as the negative logarithm of transmittance (T), where
+              transmittance is defined as the ratio between the transmitted
+              light intensity (I) passing through the sample and the incident
+              light intensity (I₀) measured with a blank reference.
+              Mathematically, this is expressed as:
             </p>
-            <p className="subparagrath" style={{ alignSelf: "center" }}><em>A = -log<sub>10</sub>(T), with T = 1/1<sub>0</sub></em>.</p>
-            <p className="subparagrath">This principle allows for quantitative analysis of the sample based on the detected optical signal.</p>
+            <p className="subparagrath" style={{ alignSelf: "center" }}>
+              <em>
+                A = -log<sub>10</sub>(T), with T = 1/1<sub>0</sub>
+              </em>
+              .
+            </p>
+            <p className="subparagrath">
+              This principle allows for quantitative analysis of the sample
+              based on the detected optical signal.
+            </p>
           </div>
           <div className="container_model">
-            <h1 className="spreading__container__text" id="perspectives">Future Perspectives</h1>
-            <p className="subparagrath">Due to competition time constraints, we couldn't reach the physical prototype, but we established a foundation for a truly accessible ELISA reader. We believe this type of equipment can have great impact in contexts with limited infrastructure, where the need is high. In the future, we plan to:</p>
+            <h1 className="spreading__container__text" id="perspectives">
+              Future Perspectives
+            </h1>
+            <p className="subparagrath">
+              Due to competition time constraints, we couldn't reach the
+              physical prototype, but we established a foundation for a truly
+              accessible ELISA reader. We believe this type of equipment can
+              have great impact in contexts with limited infrastructure, where
+              the need is high. In the future, we plan to:
+            </p>
             <ul className="subparagrath">
-              <li>Integrate movement systems (e.g., automatic sample/well positioning) to standardize reading and reduce variability</li>
-              <li>Refine signal conditioning and acquisition electronics to expand sensitivity and reproducibility</li>
-              <li>Evolve from virtual prototype to physical prototype, maintaining focus on low cost and ease of assembly</li>
+              <li>
+                Integrate movement systems (e.g., automatic sample/well
+                positioning) to standardize reading and reduce variability
+              </li>
+              <li>
+                Refine signal conditioning and acquisition electronics to expand
+                sensitivity and reproducibility
+              </li>
+              <li>
+                Evolve from virtual prototype to physical prototype, maintaining
+                focus on low cost and ease of assembly
+              </li>
             </ul>
           </div>
         </article>
         <aside className="sidebar">
           <ul>
-            <li><a href="#motivation" className="sumario">Motivation</a></li>
-            <li><a href="#design" className="sumario">The Design</a></li>
-            <li><a href="#leds" className="sumario">The LEDs</a></li>
-            <li><a href="#sensor" className="sumario">The Sensor</a></li>
-            <li><a href="#system" className="sumario">Movement System</a></li>
-            <li><a href="#simulation" className="sumario">Simulation</a></li>
-            <li><a href="#perspectives" className="sumario">Future Perspectives</a></li>
+            <li>
+              <a href="#motivation" className="sumario">
+                Motivation
+              </a>
+            </li>
+            <li>
+              <a href="#design" className="sumario">
+                The Design
+              </a>
+            </li>
+            <li>
+              <a href="#leds" className="sumario">
+                The LEDs
+              </a>
+            </li>
+            <li>
+              <a href="#sensor" className="sumario">
+                The Sensor
+              </a>
+            </li>
+            <li>
+              <a href="#system" className="sumario">
+                Movement System
+              </a>
+            </li>
+            <li>
+              <a href="#simulation" className="sumario">
+                Simulation
+              </a>
+            </li>
+            <li>
+              <a href="#perspectives" className="sumario">
+                Future Perspectives
+              </a>
+            </li>
           </ul>
         </aside>
       </section>

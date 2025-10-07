@@ -42,24 +42,6 @@ const TableContribution = () => {
                         <td>Protein Domain</td>
                         <td className="description__td">gggdegg linker is a 7 amino acid used for joining protein domains. The presence of glutamic and aspartic acids at this linker conferred stability to the proteins’ isoelectric points near 7.</td>
                     </tr>
-                     <tr>
-                        <td><a href="#" className="target__table">BBa_Kxxxxx</a></td>
-                        <td>ChikME1</td>
-                        <td>Coding</td>
-                        <td className="description__td">ChikME1's gene encodes a multi-epitope protein containing specific epitopes from Chikungunya virus, developed for capturing anti-Chikungunya antibodies</td>
-                    </tr>
-                    <tr>
-                        <td><a href="#" className="target__table">BBa_Kxxxxx</a></td>
-                        <td>ChikME2</td>
-                        <td>Coding</td>
-                        <td className="description__td">ChikME2's gene encodes a recombinant protein containing specific epitopes from Chikungunya virus, developed to detect anti-Chikungunya antibodies produced by immune response.</td>
-                    </tr>
-                    <tr>
-                        <td><a href="#" className="target__table">BBa_Kxxxxx</a></td>
-                        <td>ChikME3</td>
-                        <td>Coding</td>
-                        <td className="description__td">ChikME3 is a gene that encodes a recombinant protein containing specific epitopes from CHIKV. This protein can detect specific antibodies produced by immune response against this virus.</td>
-                    </tr>
                 </tbody>
             </table>
         </div>

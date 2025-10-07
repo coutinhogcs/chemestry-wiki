@@ -1543,3 +1543,22 @@ li {
   align-self: center;
 }
 
+.entrepreneurship_big_image{
+  width: 200%;
+  align-self: left;
+  margin-left: -50%;
+}
+.entrepreneurship_big_image1{
+  width: 100%;
+  align-self: left;
+}
+.entrepreneurship_table{
+  width: 120%;
+  align-self: center;
+}
+.entrepreneurship_big_image_centro {
+  width: 200%;
+  align-self: center;
+  margin-top: 30px;
+  margin-bottom: 30px; 
+}

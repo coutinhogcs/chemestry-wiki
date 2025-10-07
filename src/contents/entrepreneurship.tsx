@@ -20,7 +20,11 @@ export function Entrepreneurship() {
               inequalities, strengthening epidemiological surveillance, and
               fostering sustainable national innovation.
             </p>
-            <img src="image1" alt="3Ws" className="palestra__image" />
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/fig-1.svg"
+              alt="3Ws"
+              className="palestra__image"
+            />
             <h1 className="spreading__container__text" id="Unmet_needs">
               1. Unmet needs
             </h1>
@@ -39,7 +43,11 @@ export function Entrepreneurship() {
               factors that obscure the true dynamics of dengue epidemics in
               Brazil (ARAUJO JR., 2017).
             </p>
-            <img src="image2" alt="3Ws" className="palestra__image" />
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/fig-6.svg"
+              alt="3Ws"
+              className="entrepreneurship_big_image1"
+            />
             <p className="subparagrath">
               Furthermore, the serological diagnostic methods currently in use
               have certain limitations. Flaviviruses such as dengue and Zika
@@ -80,7 +88,11 @@ export function Entrepreneurship() {
               insights from literature, institutional reports, and general
               knowledge of public health systems.
             </p>
-            <img src="image3" alt="3Ws" className="palestra__image" />
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/fig-3.svg"
+              alt="3Ws"
+              className="entrepreneurship_big_image1"
+            />
             <p className="subparagrath">
               We define our persona as Dr. Carlos Henrique, a 48-year-old public
               health physician and specialist in disease control, working within
@@ -235,7 +247,11 @@ export function Entrepreneurship() {
               portable, thereby expanding access to remote areas (Mordor
               Intelligence, 2025).
             </p>
-            <img src="image4" alt="3Ws" className="palestra__image" />
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/tabel-1.svg"
+              alt="3Ws"
+              className="entrepreneurship_table"
+            />
             <h1
               className="spreading__container__text"
               id="Bioinputs_Applied_to_Serological_Diagnosis_of_Arboviruses_in_Brazil
@@ -274,7 +290,11 @@ export function Entrepreneurship() {
             <h1 className="spreading__container__text" id="Beach_Head_Market ">
               Beach Head Market
             </h1>
-            <img src="image5" alt="3Ws" className="palestra__image" />
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/beachead-stratagy.svg"
+              alt="3Ws"
+              className="entrepreneurship_big_image1"
+            />
             <p className="subparagrath">
               The term “Beachhead Market” refers to the initial market segment
               that a company—especially a startup—chooses to enter and establish
@@ -469,7 +489,17 @@ export function Entrepreneurship() {
               DiagSyn is more than a biomedical innovation — it is a practical,
               accessible, and scientifically validated solution, capable of
               transforming the diagnostic landscape of arboviral diseases in
-              Brazil. (learn more)
+              Brazil.
+            </p>
+            <p className="ancor__education">
+              Please click the links below to learn more:{" "}
+              <a
+                href="https://2025.igem.wiki/rio-ufrj-brazil/implementation"
+                target="_blank"
+                className="ancor__education"
+              >
+                [link]
+              </a>
             </p>
             <h1 className="spreading__container__text" id="SWOT_Analysis ">
               6. SWOT Analysis
@@ -491,7 +521,11 @@ export function Entrepreneurship() {
               exploring unmet gaps and planning actions to enhance the product’s
               competitiveness and relevance.
             </p>
-            <img src="image6" alt="3Ws" className="palestra__image" />
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/fig-2.svg"
+              alt="3Ws"
+              className="entrepreneurship_table"
+            />
             <h1
               className="spreading__container__text"
               id="Canvas_value_proposition "
@@ -515,7 +549,11 @@ export function Entrepreneurship() {
               exploring unmet gaps and planning actions to enhance the product’s
               competitiveness and relevance.
             </p>
-            <img src="image7" alt="3Ws" className="palestra__image" />
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/fig-4.svg"
+              alt="3Ws"
+              className="entrepreneurship_big_image"
+            />
             <h1 className="spreading__container__text" id="Value_Chain ">
               8. Value Chain
             </h1>
@@ -533,6 +571,659 @@ export function Entrepreneurship() {
             <p className="subparagrath">
               Thus, the following table systematically presents how DiagSyn is
               consolidated as a comprehensive solution for arbovirus diagnosis.
+            </p>
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/table-2.svg"
+              alt="3Ws"
+              className="entrepreneurship_table"
+            />
+            <h1 className="spreading__container__text" id="Poterntial_Clients">
+              9. Potential Clients
+            </h1>
+            <p className="subparagrath">
+              DiagSyn presents broad potential for application in diagnostic
+              tests (such as ELISA and lateral flow), vaccine production, and
+              laboratory research. Its technical differentiation and national
+              origin make it highly attractive to various market segments.
+            </p>
+            <p className="subparagrath">
+              The main potential clients include biotechnology companies and
+              diagnostic kit manufacturers seeking specific and affordable
+              bioinputs; public institutions and research centers interested in
+              reliable solutions for R&D and scientific validation; government
+              agencies such as the SUS (Brazilian Unified Health System) and the
+              Ministry of Health, which require effective technologies for
+              epidemiological surveillance; hospitals and clinical laboratories
+              demanding higher precision in differential diagnostics; and
+              laboratory reagent suppliers that could incorporate it into their
+              commercial portfolios.
+            </p>
+            <p className="subparagrath">
+              With this profile, DiagSyn is strategically positioned as an
+              innovative and scalable solution, capable of meeting technical,
+              scientific, and institutional needs in both national and
+              international markets that are currently underserved in specific
+              inputs for arbovirus diagnostics.
+            </p>
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/table-3.svg"
+              alt="3Ws"
+              className="entrepreneurship_table"
+            />
+            <h1 className="spreading__container__text" id="PESTEL_Analysis ">
+              10. PESTEL Analysis
+            </h1>
+            <p className="subparagrath">
+              The PESTEL analysis is an important method used to evaluate the
+              factors that may affect the launch of a product, a company, or an
+              organization, as well as its consolidation and expansion in the
+              market. Therefore, it is essential to understand how the market
+              operates through the analysis of six key dimensions: Political
+              (P), Economic (E), Social (S), Technological (T), Environmental
+              (E), and Legal (L) — collectively known as PESTEL.
+            </p>
+            <ul className="subparagrath" style={{ color: "#1F7559" }}>
+              <li>
+                <span style={{ color: "#EBAC45", fontWeight: "bold" }}>
+                  POLITICAL
+                </span>
+                - Political dynamics can significantly influence the development
+                and market entry of bioinputs. Factors such as national
+                political instability, ideological oppositions leading to
+                regulatory barriers, and international uncertainties may hinder
+                technological advancements in this sector. However, the
+                introduction of Law No. 15,070/2024 in Brazil has been pivotal,
+                providing clear classifications for bioinputs, updating their
+                definitions, and establishing guidelines for production, use,
+                registration, inspection, and commercialization. This regulatory
+                framework fosters a secure and conducive environment for
+                innovation, investment, and the launch of new technologies in
+                the bioinput sector. The National Bioinputs Program, promotes
+                the adoption of bioinputs by supporting research, facilitating
+                investments, and providing training for professionals. This
+                program creates a favorable ecosystem for the development and
+                application of bioinput technologies. Additionally, the National
+                Bioinputs Observatory monitors market trends, production, and
+                consumption, promoting best practices in both public and private
+                sectors. These efforts reflect Brazil’s commitment to fostering
+                sustainable practices and encouraging the use of bioinputs to
+                enhance environmental sustainability.
+              </li>
+              <li>
+                <span style={{ color: "#EBAC45", fontWeight: "bold" }}>
+                  ECONOMIC
+                </span>
+                - Brazil's economic environment, shaped by growth trends,
+                inflation, exchange rates, and market conditions, impacts the
+                introduction of a multi-epitope protein as a bioinput. GDP
+                growth is projected to slow to 2.2% in 2025 from 3.4% in 2024,
+                potentially limiting investment in new technologies despite
+                rising demand for sustainable solutions. Inflation, at 5.35% in
+                June 2025 and forecast to hit 5.4% in July, increases production
+                costs and reduces rural producers' purchasing power,
+                necessitating competitive pricing. A weaker real (5.52 BRL/USD)
+                raises costs for imported inputs, but local production mitigates
+                this risk. The bioinput market, valued at R$5.6 billion in
+                2022/2023, is supported by policies like the National Bioinput
+                Program and Law No. 15,070/2024, fostering growth and
+                innovation. Leveraging domestic production and affordability can
+                position the multi-epitope protein to meet Brazil’s demand for
+                sustainable agriculture.
+              </li>
+              <li>
+                <span style={{ color: "#EBAC45", fontWeight: "bold" }}>
+                  SOCIAL
+                </span>
+                - The introduction of a multi-epitope protein for accurate
+                diagnosis of arboviruses, such as dengue, Zika, and chikungunya,
+                is shaped by Brazil’s social, cultural, and behavioral dynamics.
+                Rising awareness of arboviruses, fueled by public health
+                campaigns and community movements, drives demand for rapid,
+                accessible diagnostics, particularly in vulnerable populations.
+                Integration into the SUS aligns with trends toward sustainable,
+                equitable healthcare, enhancing adoption potential. However,
+                regional disparities, low health literacy, and cultural
+                resistance to technological innovations, especially in rural
+                areas, pose challenges. Culturally educational campaigns,
+                healthcare professional training, and partnerships with
+                community leaders are critical to overcoming barriers and
+                ensuring the success of this innovative diagnostic tool.
+              </li>
+              <li>
+                <span style={{ color: "#EBAC45", fontWeight: "bold" }}>
+                  TECHNOLOGICAL INNOVATION
+                </span>
+                - Brazil’s dynamic biotech ecosystem, fueled by public-private
+                partnerships, robust regulatory frameworks like the National
+                Bioinputs Program (Decree 10.375/2020), and strategic
+                investments such as the R$180 million from the Ministry of
+                Health and Embrapii in 2025 and the R$60 million High-Impact
+                Health Projects initiative, creates an ideal environment for
+                launching innovative biotechnological products. Our project
+                could leverages this landscape, building on the R&D leadership
+                of institutions like Fiocruz, IBMP, and Embrapii, whose
+                collaborations, such as IBMP-Fiocruz’s diagnostic kits, drive
+                innovation. Through partnerships with Fiocruz and integration
+                with the SUS and Brasil-Biotec program, supported by MCTI, CNPq,
+                and FINEP, addresses technological bottlenecks to streamline
+                production and scalability.
+              </li>
+              <li>
+                <span style={{ color: "#EBAC45", fontWeight: "bold" }}>
+                  ENVIRONMENTAL
+                </span>
+                - The environmental analysis assesses sustainability,
+                environmental legislation, climate change, and
+                socio-environmental responsibility in the process of launching a
+                product on the market. In this context, Law No. 15.070/2024
+                establishes guidelines for the sustainable production of
+                bioinputs, leading to a reduction in bureaucratic barriers for
+                the production and commercialization of environmentally
+                low-impact bioinputs. Programs that train small producers in
+                more sustainable production techniques, driven by the National
+                Bioinputs Observatory, generate green jobs. Greener production
+                processes with reduced environmental impacts have been well
+                received by private companies, encouraging more sustainable and
+                low-impact production practices. Furthermore, climate change has
+                led to an increase in arboviral infection cases, resulting in a
+                greater need for early and environmentally friendly diagnostic
+                methods. In addition to enabling faster and more effective
+                treatments, these efforts contribute to mitigating global
+                warming. Therefore, investments in initiatives such as “Eu
+                Reciclo”, which supports waste collectors and promotes
+                recycling, are essential for strengthening a green economy
+              </li>
+              <li>
+                <span style={{ color: "#EBAC45", fontWeight: "bold" }}>
+                  LEGAL
+                </span>
+                - The legal aspect of the PESTEL analysis relates to laws,
+                standards, and sector-specific regulations, as well as consumer
+                rights, intellectual property, and other legal considerations.
+                For instance, Law No. 15.070/2024, enacted in December 2024,
+                expands the definition of bioinputs to include biotechnological
+                processes such as multiepitope proteins. It provides legal
+                security and simplifies market access. The Ministry of
+                Agriculture and Livestock (MAPA) is primarily responsible for
+                product registration, while ANVISA oversees the evaluation of
+                products that may pose risks to human health, and IBAMA handles
+                environmental assessments. The legislation also provides tax and
+                financial incentives for research and development, particularly
+                for small enterprises and cooperatives, fostering innovation.
+                Additionally, the law promotes interinstitutional integration
+                among federal, state, and municipal levels and strengthens legal
+                certainty for companies, reducing bureaucracy and increasing the
+                competitiveness of the bioinput sector in Brazil.
+              </li>
+            </ul>
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/pestel-analyse.svg"
+              alt="3Ws"
+              className="entrepreneurship_big_image_centro"
+            />
+            <h1
+              className="spreading__container__text"
+              id="Competitor_Analysis "
+            >
+              11. Competitor Analysis
+            </h1>
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/table-4.svg"
+              alt="3Ws"
+              className="entrepreneurship_table"
+            />
+            <h1 className="subtitle" id="Value_Chain ">
+              Competitor Matrix
+            </h1>
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/artes-para-o-site-igem-2025-2.svg"
+              alt="3Ws"
+              className="entrepreneurship_table"
+            />
+            <h1 className="spreading__container__text" id="Risk_Matrix ">
+              12. Risk Matrix
+            </h1>
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/table-6.svg"
+              alt="3Ws"
+              className="entrepreneurship_table"
+            />
+            <h1
+              className="spreading__container__text"
+              id="Protection_Strategy "
+            >
+              13. Protection Strategy
+            </h1>
+            <h1 className="subtitle" id="What_is_Intellectual_Property ">
+              What is Intellectual Property?
+            </h1>
+            <p className="subparagrath">
+              Intellectual property refers to the set of legal mechanisms used
+              to guarantee authorship, usage, commercialization, and
+              exploitation rights over intellectual creations — including
+              inventions, trademarks, artistic works, software, and
+              technologies. In the case of innovative technologies such as
+              DiagSyn and diagnostic kits, the main form of protection is
+              industrial property, particularly through patents.
+            </p>
+            <p className="subparagrath">
+              Through a patent, it is possible to ensure exclusive rights for
+              use and commercial exploitation for a defined period (usually 20
+              years), preventing competitors from using the invention without
+              authorization. Moreover, it increases the market value of the
+              technology and facilitates partnerships and licensing
+              opportunities, which can generate revenue through royalties and
+              upfront payments.
+            </p>
+            <h1 className="subtitle" id="What_is_Protection_Strategy ">
+              What is our protection strategy?
+            </h1>
+            <p className="subparagrath">
+              To protect the developed technology, the team designed strategies
+              to secure the intellectual property of DiagSyn, both regarding its
+              development and final product. InovaUFRJ is the innovation hub of
+              the Federal University of Rio de Janeiro (UFRJ), responsible for
+              promoting innovation across the university. It also safeguards the
+              knowledge generated within UFRJ, enabling technology transfer,
+              licensing, and partnerships with companies.
+            </p>
+            <p className="subparagrath">
+              Two meetings were held with intellectual property specialists from
+              InovaUFRJ, during which bureaucratic aspects were clarified and
+              strategies were developed to protect the technology created within
+              the university. From these discussions, six key stages were
+              defined — from initial protection to patent filing:
+            </p>
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/intelectual-estrategy.svg"
+              alt="3Ws"
+              className="entrepreneurship_table
+              "
+            />
+            <p className="subparagrath">
+              Since the full development of the project has not yet been
+              completed, the patent draft will be based on the MVP obtained so
+              far. Data generated from future tests and experiments may later be
+              added to strengthen the patent application.
+            </p>
+            <h1 className="spreading__container__text" id="Finances ">
+              14. Finances
+            </h1>
+            <h1 className="subtitle" id="Valuation">
+              Valuation
+            </h1>
+            <p className="subparagrath">
+              The valuation of a product or technology is the process of
+              assigning an economic or strategic value to an innovation,
+              considering factors such as its market potential, stage of
+              development, competitive advantages, production costs, and the
+              impact it can generate. In other words, it is the estimation of
+              how much a technology is worth so that it can be licensed,
+              commercialized, negotiated, or attract investment.
+            </p>
+            <p className="subparagrath">
+              Above all, we understand that valuing our technology is extremely
+              important to:
+            </p>
+            <div>
+              <ul className="subparagrath" style={{ color: "#1F7559" }}>
+                <li>Define the price for licensing or commercialization</li>
+                <li>Attract investors or partners</li>
+                <li>Participate in funding programs and innovation calls</li>
+                <li>Negotiate with private companies or public institutions</li>
+                <li>Position our technology in comparison with competitors</li>
+              </ul>
+              <h1 className="subtitle" id="Valuation">
+                Do I want to sell my project — how much should I charge?
+              </h1>
+              <h1 className="subtitle" id="Valuation">
+                Do I have the opportunity to license the technology — what will
+                be its value?
+              </h1>
+              <p className="subparagrath">
+                The technology in question consists of an innovative bioinput
+                developed in Brazil, designed for the serological diagnosis of
+                arboviruses such as dengue, zika, and chikungunya. Based on
+                multiepitope protein engineering, this bioinput presents
+                significant competitive advantages compared to currently
+                available solutions, both in the national and international
+                markets.
+              </p>
+            </div>
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/table-7.svg"
+              alt="3Ws"
+              className="entrepreneurship_table
+              "
+            />
+            <p className="subparagrath">
+              Currently classified as TRL 4, the technology has already been
+              validated in the laboratory and is now undergoing optimization to
+              enhance its efficiency and scalability. It stands out for its high
+              diagnostic specificity among DENV, ZIKV, and CHIKV, which
+              significantly contributes to reducing false positives and
+              improving clinical accuracy. Unlike commercial tests that use
+              isolated proteins (such as NS1, E, or prM), this biological input
+              presents a lower risk of cross-reactivity, a key factor in endemic
+              regions where different arboviruses co-circulate.
+            </p>
+            <p className="subparagrath">
+              In addition, the production of the input is based on microorganism
+              cultivation in bioreactors, enabling large-scale manufacturing
+              with low cost and simplified logistics. The estimated production
+              cost for 96 reactions is R$ 120.39, while the estimated selling
+              price is R$ 480.80, representing up to 50% cost savings compared
+              to similar imported products.
+            </p>
+            <p className="subparagrath">
+              The technology is highly versatile and can be applied in various
+              diagnostic formats, such as ELISA tests, rapid tests (LFI), and,
+              in the future, as an input for vaccine formulations. This
+              flexibility expands its range of applications in both central
+              laboratories and field settings with limited infrastructure, such
+              as endemic areas of the Brazilian Legal Amazon.
+            </p>
+            <p className="subparagrath">
+              The global arbovirus diagnostics market is estimated at around US$
+              1.1 billion by 2025, with serological tests accounting for 53% of
+              this value (approximately US$ 530 million). Therefore, even with a
+              conservative market share of 1 to 3%, the potential annual revenue
+              could reach between R$ 26 and R$ 78 million, demonstrating a high
+              return on investment potential.
+            </p>
+            <h1 className="subtitle" id="Valuation">
+              Summary Financial Estimate
+            </h1>
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/table-8.svg"
+              alt="3Ws"
+              className="entrepreneurship_table
+              "
+            />
+            <h1 className="subtitle" id="Valuation">
+              Suggested Commercialization Models
+            </h1>
+            <p className="subparagrath">
+              Full Sale of the Technology: Suggested value: R$ 800,000 to R$ 2
+              million (at TRL 4), with potential appreciation to R$ 5–10 million
+              at more advanced TRL levels.
+            </p>
+
+            <p className="subparagrath"> Technology Licensing: </p>
+            <ul className="subparagrath" style={{ color: "#1F7559" }}>
+              <li>
+                <span style={{ color: "#EBAC45", fontWeight: "bold" }}>
+                  Upfront fee (exclusive license):
+                </span>
+                R$ 150,000 to R$ 300,000
+              </li>
+              <li>
+                <span style={{ color: "#EBAC45", fontWeight: "bold" }}>
+                  Royalties:
+                </span>
+                5% to 10% on gross revenue
+              </li>
+              <li>
+                <span style={{ color: "#EBAC45", fontWeight: "bold" }}>
+                  Upfront fee (non-exclusive license):
+                </span>
+                R$ 50,000 to R$ 100,000
+              </li>
+              <li>
+                <span style={{ color: "#EBAC45", fontWeight: "bold" }}>
+                  Royalties:
+                </span>
+                3% to 6% on gross revenue
+              </li>
+              <li>
+                <span style={{ color: "#EBAC45", fontWeight: "bold" }}>
+                  Royalties:
+                </span>
+                3% to 6% on gross revenue
+              </li>
+              <li>
+                <span style={{ color: "#EBAC45", fontWeight: "bold" }}>
+                  Milestone payments:
+                </span>
+                additional amounts for stages such as regulatory approval,
+                large-scale production, or international expansion.
+              </li>
+            </ul>
+            <p className="subparagrath">
+              The technology presents high market potential, based on a global
+              sector estimated at R$ 2.6 billion per year solely for arbovirus
+              serological tests. Considering a conservative market share of 1%
+              to 3%, the potential annual revenue ranges from R$ 26 to 78
+              million. Its valuation is strengthened by technical advantages
+              (such as higher specificity and lower cross-reactivity), high
+              profit margins (kits costing R$ 120 and sold for R$ 480), domestic
+              production, scalability, and social impact aligned with the SDGs
+              (Sustainable Development Goals). However, as it is still at TRL 4
+              and with the patent filing in progress, there are regulatory and
+              technical risks that reduce its current valuation. The estimated
+              value for full sale of the technology ranges between R$ 800,000
+              and R$ 2 million, potentially reaching up to R$ 10 million with
+              greater maturity (TRL 6–7). Alternatively, under a licensing
+              model, suggested terms include upfront payments between R$ 50,000
+              and R$ 300,000, royalties of 3% to 10%, and milestone payments
+              tied to regulatory achievements. For example, in a scenario of R$
+              5 million in annual revenue, a 6% royalty would yield R$ 300,000
+              per year to the technology holder.
+            </p>
+            <h1 className="subtitle" id="Valuation">
+              Strategic Summary
+            </h1>
+            <p className="subparagrath">
+              This nationally developed bioinput for serological diagnosis of
+              arboviruses is positioned as a high-specificity, cost-competitive
+              technology with significant social impact. With advantages in
+              scalability and applicability—and in the context of a growing
+              global market in need of more affordable solutions—the technology
+              demonstrates strong strategic valuation potential, likely to
+              attract interest from public laboratories, diagnostic companies,
+              and healthcare institutions.{" "}
+            </p>
+            <p className="subparagrath">
+              We understand that these are estimates based on our market entry
+              strategy and not actual values. However, as they represent
+              potential scenarios, it is advisable to complete and advance the
+              patent filing process before entering real negotiations, as well
+              as to consider forming a spin-off or startup to explore the
+              product in partnership with others. To that end, we have developed
+              an intellectual property protection strategy that begins with
+              seeking support from the NIT (Technology Innovation Center) and
+              technology transfer specialists to facilitate negotiations.
+            </p>
+            <h1 className="spreading__container__text" id="Marketing_Strategy ">
+              15. Marketing Strategy
+            </h1>
+            <h1 className="subtitle" id="Protection_Strategy ">
+              {" "}
+              Marketing Mix (4Ps)
+            </h1>
+            <p className="subparagrath">
+              The Marketing Mix – the 4Ps is one of the main concepts of
+              strategic marketing. It represents the four fundamental pillars
+              for positioning, promoting, and selling a product or service in
+              the market. Created by Jerome McCarthy in the 1960s, the model
+              helps structure actions that increase the perceived value for
+              consumers and maximize the chances of market success.
+            </p>
+            <ul className="subparagrath" style={{ color: "#1F7559" }}>
+              <li>
+                <span style={{ color: "#EBAC45", fontWeight: "bold" }}>
+                  Product:
+                </span>
+                features, benefits, packaging, differentiating factors.
+              </li>
+              <li>
+                <span style={{ color: "#EBAC45", fontWeight: "bold" }}>
+                  Price:
+                </span>
+                pricing strategies (penetration, perceived value, etc.).
+              </li>
+              <li>
+                <span style={{ color: "#EBAC45", fontWeight: "bold" }}>
+                  Place (Distribution):
+                </span>
+                where and how the product will be marketed (online, pharmacies,
+                distributors, hospitals,etc.).
+              </li>
+              <li>
+                <span style={{ color: "#EBAC45", fontWeight: "bold" }}>
+                  Promotion:
+                </span>
+                how the target audience will be reached (campaigns, content,
+                scientific advisory, social media, trade fairs, free samples,
+                etc.).
+              </li>
+            </ul>
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/table-9.svg"
+              alt="3Ws"
+              className="entrepreneurship_table
+              "
+            />
+            <h1 className="subtitle" id="Protection_Strategy ">
+              {" "}
+              Launch Strategy
+            </h1>
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/table-10.svg"
+              alt="3Ws"
+              className="entrepreneurship_table
+              "
+            />
+            <h1 className="subtitle" id="Protection_Strategy ">
+              {" "}
+              Market Consolidation
+            </h1>
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/table-11.svg"
+              alt="3Ws"
+              className="entrepreneurship_table
+              "
+            />
+            <h1
+              className="spreading__container__text"
+              id="Legal_and_Regulatory_Aspects "
+            >
+              16. Legal and Regulatory Aspects of DiagSyn
+            </h1>
+            <p className="subparagrath">
+              The legal framework for DiagSyn depends directly on how the
+              technology will be marketed and applied — either as an isolated
+              multiepitope protein or incorporated into an in vitro diagnostic
+              kit.
+            </p>
+            <p className="subparagrath">
+              In the case of the isolated multiepitope protein, although there
+              is no specific regulation governing the production and
+              commercialization of recombinant proteins, it is recommended to
+              comply with RDC 687/22, which addresses Good Manufacturing
+              Practices (GMP) for medical devices. This is because, when used by
+              companies in the development of diagnostic devices, the protein
+              becomes an essential component of a regulated product, requiring
+              that the company responsible for the diagnostic kit register the
+              device with ANVISA.
+            </p>
+            <p className="subparagrath">
+              When incorporated into a diagnostic kit, however, the technology
+              falls fully under RDC 830/23 and RDC 687/22, which establish
+              requirements for in vitro diagnostic medical devices (IVDs). Given
+              its application in detecting arboviruses such as dengue, zika, and
+              chikungunya — notifiable diseases associated with severe
+              complications, including death and embryonic impacts such as
+              microcephaly — the product is classified as a Class III Risk
+              Device.
+            </p>
+            <p className="subparagrath">
+              At this level, the regulatory process requires complete
+              registration with ANVISA, including the submission of
+              comprehensive technical documentation, such as:
+            </p>
+            <ul className="subparagrath" style={{ color: "#1F7559" }}>
+              <li>
+                Detailed technical dossier (product description, methodological
+                principle, target population, intended use environment,
+                composition, and commercial presentation).
+              </li>
+              <li>
+                Performance studies (sensitivity, specificity, accuracy, storage
+                and transport stability, and shelf-life evaluation based on at
+                least three production lots).
+              </li>
+              <li>
+                Risk management report (identification, analysis, and mitigation
+                measures).
+              </li>
+              <li>
+                Labeling and instructions for use, including product images or
+                diagrams.
+              </li>
+              <li>
+                Clinical evidence report, demonstrating diagnostic applicability
+                and effectiveness.
+              </li>
+              <li>
+                Certificate of Good Manufacturing Practices (GMP) issued by
+                ANVISA or proof of application for certification.
+              </li>
+            </ul>
+            <p className="subparagrath">
+              Additionally, the manufacturer must be registered as a legal
+              entity in Brazil (CNPJ) and comply with mandatory administrative
+              procedures, such as payment of the Health Surveillance Fee (TFVS),
+              submission of electronic petitions, and, when applicable,
+              participation in evaluations conducted by the National Public
+              Health Laboratory Network (Rede Nacional de Laboratórios de Saúde
+              Pública). Thus, the regulatory strategy for DiagSyn must consider
+              two fronts: (i) ensuring legal compliance for the production and
+              supply of the protein as a bioinput, and (ii) meeting the specific
+              requirements for the registration and commercialization of
+              diagnostic kits, according to the risk classification assigned by
+              ANVISA. Strict adherence to these regulations is essential to
+              enable the product’s market entry and to ensure its scientific,
+              clinical, and regulatory credibility.
+            </p>
+            <h1 className="spreading__container__text" id="Next_Steps ">
+              17. Next Steps
+            </h1>
+            <p className="subparagrath">
+              The Gantt chart presents the organization of the project into four
+              main phases over 18 months, detailing the key activities and
+              expected milestones at each stage. Initially, the prototype
+              optimization phase (M0–6) focuses on the expression and
+              purification of the multi-epitope protein, batch standardization,
+              and integration with the portable device, culminating in
+              bench-level proof of concept validation. Next, the technical
+              validation phase (M6–12) involves testing with clinical samples,
+              comparison with commercial kits, and preparation of an analytical
+              report, setting the stage for the technical dossier submission to
+              ANVISA and partners. The pilot production and scale-up phase
+              (M12–15) covers production in a bioreactor, quality control, and
+              batch testing, ensuring readiness for Good Manufacturing Practices
+              (GMP) and economic feasibility. Finally, the registration and
+              partnerships phase (M15–18) includes regulatory submission, pilots
+              in laboratories, and strategic agreements, aiming to complete the
+              registration process and consolidate the first commercial
+              partnerships.
+            </p>
+            <img
+              src="https://static.igem.wiki/teams/5813/entrepreneurship/fig-5.svg"
+              alt="3Ws"
+              className="entrepreneurship_table
+              "
+            />
+            <h1 className="spreading__container__text" id="Long-term_impact">
+              18. Long-term impact
+            </h1>
+            <p className="subparagrath">
+              Our project, Diagsyn, aims to develop an accessible and specific
+              diagnostic platform for arboviruses such as dengue, Zika, and
+              chikungunya. Beyond its immediate application, Diagsyn generates
+              long-term social and scientific impact by aligning with several
+              United Nations Sustainable Development Goals (SDGs):
             </p>
           </div>
         </article>
@@ -581,6 +1272,56 @@ export function Entrepreneurship() {
             <li>
               <a href="#Value_Chain" className="sumario">
                 8. Value Chain
+              </a>
+            </li>
+            <li>
+              <a href="#Poterntial_Clients" className="sumario">
+                9. Potential Clients
+              </a>
+            </li>
+            <li>
+              <a href="#PESTEL_Analysis" className="sumario">
+                10. PESTEL Analysis
+              </a>
+            </li>
+            <li>
+              <a href="#Competitor_Analysis" className="sumario">
+                11. Competitor Analysis
+              </a>
+            </li>
+            <li>
+              <a href="#Risk_Matrix" className="sumario">
+                12. Risk Matrix
+              </a>
+            </li>
+            <li>
+              <a href="#Protection_Strategy" className="sumario">
+                13. Protection Strategy
+              </a>
+            </li>
+            <li>
+              <a href="#Finances" className="sumario">
+                14. Finances
+              </a>
+            </li>
+            <li>
+              <a href="#Marketing_Strategy" className="sumario">
+                15. Marketing Strategy
+              </a>
+            </li>
+            <li>
+              <a href="#Legal_and_Regulatory_Aspects" className="sumario">
+                16. Legal and Regulatory Aspects
+              </a>
+            </li>
+            <li>
+              <a href="#Next_Steps" className="sumario">
+                17. Next Steps
+              </a>
+            </li>
+            <li>
+              <a href="#Long-term_impact" className="sumario">
+                18. Long-term impact
               </a>
             </li>
           </ul>

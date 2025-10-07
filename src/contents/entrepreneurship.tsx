@@ -1226,6 +1226,65 @@ export function Entrepreneurship() {
               United Nations Sustainable Development Goals (SDGs):
             </p>
           </div>
+
+          <div className="grid_container">
+            <div className="container_model">
+                <img src="https://static.igem.wiki/teams/5813/entrepreneurship/3.webp" alt="" className="image_grid"/>
+            </div>
+            <aside>
+              <h1 className="subtittle">
+                SDG 3 - Good Health and Well-Being
+              </h1>
+              <p className="subparagrath">
+                Diagsyn contributes to improving public health by enabling early and accurate detection of arboviral infections. Early diagnosis is crucial to prevent complications, reduce hospitalizations, and allow appropriate clinical management. It also enhances surveillance efforts, helping to prevent large-scale outbreaks.
+              </p>
+            </aside>
+            
+            <div className="container_model">
+                <img src="https://static.igem.wiki/teams/5813/entrepreneurship/4.webp" alt="" className="image_grid"/>
+            </div>
+            <aside>
+              <h1 className="subtittle">
+                SDG 4 - Quality Education
+              </h1>
+              <p className="subparagrath">
+                    Through Human Practices, we developed outreach strategies to communicate science and public health topics to schools and communities. This fosters scientific literacy, promotes health awareness, and encourages young people to pursue careers in science and biotechnology.
+              </p>
+            </aside>
+            <div className="container_model">
+                <img src="https://static.igem.wiki/teams/5813/entrepreneurship/9.webp" alt="" className="image_grid"/>
+            </div>
+            <aside>
+              <h1 className="subtittle">
+                SDG 9 - Industry, Innovation and Infrastructure
+              </h1>
+              <p className="subparagrath">
+                Our project harnesses synthetic biology to create an innovative, low-cost, and scalable diagnostic tool. By proposing a new biotechnological approach to viral detection, Diagsyn supports scientific advancement, local innovation, and sustainable infrastructure for diagnostics in low-resource settings.
+              </p>
+            </aside>
+            <div className="container_model">
+                <img src="https://static.igem.wiki/teams/5813/entrepreneurship/10.webp" alt="" className="image_grid"/>
+            </div>
+            <aside>
+              <h1 className="subtittle">
+                SDG 10 - Reduced Inequalities
+              </h1>
+              <p className="subparagrath">
+                By focusing on affordability and simplicity, Diagsyn addresses diagnostic disparities in underserved areas. Our platform has the potential to reduce inequities in access to healthcare technologies, especially in rural and low-income communities.
+              </p>
+            </aside>
+            <div className="container_model">
+                <img src="https://static.igem.wiki/teams/5813/entrepreneurship/17.webp" alt="" className="image_grid"/>
+            </div>
+            <aside>
+              <h1 className="subtittle">
+                SDG 17 - Partnerships for the Goals
+              </h1>
+              <p className="subparagrath">
+                     Our team is built upon collaboration among students, universities, research institutes, and the broader iGEM community. We actively engage with external partners to enhance our impact and contribute to a global network of scientific cooperation.
+              </p>
+            </aside>
+          </div>
         </article>
         <aside className="sidebar">
           <ul>

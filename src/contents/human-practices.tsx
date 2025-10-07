@@ -57,11 +57,13 @@ export function HumanPractices() {
               (SDGs) to address global health needs. We summarized the
               development methodology of our HP based on the image below:
             </p>
-            <img
-              src="https://static.igem.wiki/teams/5813/humanpratice/practice-1.webp"
-              alt="image 1"
-              className="image_1"
-            />
+            <div className="image__tag">
+              <img
+                src="https://static.igem.wiki/teams/5813/humanpratice/figura-1.webp"
+                alt="image 1"
+                className="image_1"
+              />
+            </div>
           </div>
 
           <div className="image__tag">
@@ -99,11 +101,13 @@ export function HumanPractices() {
                   on the processes of research, validation, and market
                   insertion.
                 </p>
-                <img
-                  src="https://static.igem.wiki/teams/5813/humanpratice/image2.webp"
-                  alt="image 2"
-                  className="image__2"
-                />
+                <div className="image__tag">
+                  <img
+                    src="https://static.igem.wiki/teams/5813/humanpratice/figura-2.svg"
+                    alt="image 2"
+                    className="image__2"
+                  />
+                </div>
                 <p className="subparagrath">
                   The first sphere refers to civil society. Here, we included
                   primary care physicians and nurses, who understand the real
@@ -173,11 +177,13 @@ export function HumanPractices() {
                   proliferation due to favorable climatic conditions such as
                   heavy rainfall and high temperatures.
                 </p>
-                <img
-                  src="https://static.igem.wiki/teams/5813/humanpratice/image-3.webp"
-                  alt="image 3"
-                  className="image__3"
-                />
+                <div className="image__tag">
+                  <img
+                    src="https://static.igem.wiki/teams/5813/humanpratice/figura-3.svg"
+                    alt="image 3"
+                    className="image__3"
+                  />
+                </div>
                 <p className="subparagrath">
                   In the diagnostic process, about 66.7% of professionals
                   reported the primary use of serological tests, while 33.3%
@@ -262,11 +268,14 @@ export function HumanPractices() {
                   linked to population density and environmental conditions that
                   favor the proliferation of Aedes aegypti
                 </p>
-                <img
-                  src="https://static.igem.wiki/teams/5813/humanpratice/image-4.webp"
-                  alt="image 4"
-                  className="image_4"
-                />
+                <div className="image__tag">
+                  <img
+                    src="https://static.igem.wiki/teams/5813/humanpratice/figura-4.svg"
+                    alt="image 4"
+                    className="image_4"
+                  />
+                </div>
+                <div className="image__tag">
                 <p className="subparagrath">
                   Regarding diagnosis, 53.3% of respondents reported having
                   faced difficulties, such as uncertainty in diagnosis or lack
@@ -276,11 +285,12 @@ export function HumanPractices() {
                   knew how to differentiate the symptoms of dengue, Zika, and
                   chikungunya, as also reported by healthcare professionals.
                 </p>
-                <img
-                  src="https://static.igem.wiki/teams/5813/humanpratice/image-5.webp"
-                  alt="image 5"
-                  className="image 5"
-                />
+                  <img
+                    src="https://static.igem.wiki/teams/5813/humanpratice/figura-5.svg"
+                    alt="image 5"
+                    className="grafico_imagem_5"
+                  />
+                </div>
                 <p className="subparagrath">
                   Another relevant point is access to treatment: 33.3% stated
                   that they waited 1 to 3 days to seek medical care after the
@@ -291,11 +301,13 @@ export function HumanPractices() {
                   arthritis and neurological alterations, highlighting the
                   long-term impact of arboviral diseases on public health.
                 </p>
-                <img
-                  src="https://static.igem.wiki/teams/5813/humanpratice/image-6.webp"
-                  alt="image 6"
-                  className="image_6"
-                />
+                <div className="image__tag">
+                  <img
+                    src="https://static.igem.wiki/teams/5813/humanpratice/figura-6.svg"
+                    alt="image 6"
+                    className="image_6"
+                  />
+                </div>
                 <p className="subparagrath">
                   When asked about prevention, 66.7% highlighted the importance
                   of using repellents, and 20% emphasized collective measures
@@ -391,7 +403,7 @@ export function HumanPractices() {
                 </h1>
                 <div className="practices__banner">
                   <img
-                    src="https://static.igem.wiki/teams/5813/humanpratice/image-7.webp"
+                    src="https://static.igem.wiki/teams/5813/humanpratice/figura-10.svg"
                     alt="image 7"
                     className="image_7"
                   />
@@ -1202,11 +1214,12 @@ export function HumanPractices() {
               raising public awareness of the problem and engaging them in
               thinking about solutions with us.
             </p>
-            <img
+            {/* <img
               src="https://static.igem.wiki/teams/5813/humanpratice/image-16.webp"
               alt="image 16"
               className="image_16"
-            />
+            /> */}
+            <iframe src="https://static.igem.wiki/teams/5813/humanpratice/riw-diagsyn-20250812-095526-0000-pptx.pdf" style={{border: "0", width:"100%", height:"800px"}} ></iframe>
             <p className="subparagrath">
               Since we would be speaking with people of different ages and
               knowledge backgrounds, we decided to create a game to promote this

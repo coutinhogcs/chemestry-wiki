@@ -804,7 +804,7 @@ body {
 
 /* Texto */
 .content {
-  max-width: 80%;
+  max-width: 90%;
 }
 
 .spreading__container__text {
@@ -1059,6 +1059,7 @@ body {
    font-size: 0.7rem;
  }
 
+
 }
 
 .table-container {
@@ -1184,10 +1185,25 @@ tbody td {
 .image_1 {
   width: 100%;
 }
-
 .image__2 {
-  width: 35%;
+  width: 100%;
   align-self: center;
+}
+.image__3{
+  width: 100%;
+}
+
+.image_4{
+  width: 100%;
+}
+
+.grafico_imagem_5{
+  width: 100%;
+  align-self: center;
+}
+
+.image_6{
+  width: 100%;
 }
 
 .image_7 {
@@ -1561,4 +1577,19 @@ li {
   align-self: center;
   margin-top: 30px;
   margin-bottom: 30px; 
+}
+
+
+.grid_container{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10%;
+}
+
+
+.image_grid{
+  width: 90%;
 }

@@ -291,7 +291,6 @@ export function Model() {
                     <img src="https://static.igem.wiki/teams/5813/modeling/esquema-image-8.webp" alt="esquema 8" className="esquema_image_8" />
                     <h5 className="reference_text">Figure 1: (A) BepiPredi 2.0 plot of antigenicity probability from QPTELRYSWKTWGKAKMLSTELH epitope. (B) I BepiPredi 2.0 plot of antigenicity probability from TELKYSWKAWGKAKMLSTELHNH epitope. (C ) BepiPredi 2.0 plot of antigenicity probability from VIGVLEQGKRTLTPQPMELKYSWKTWGKAKIVTAETQN epitope.</h5>
                     <p className="subparagrath">Furthermore, to ensure that the three elongated epitopes remained specific to dengue and not cross-reactive with other arboviruses, we first evaluated their sequence identity against ZIKV, YFV, and SARS-CoV-2. Using the Epitope Conservancy Analysis tool from IEDB, we confirmed that their maximum sequence identity did not exceed 50% for any of these viruses. This threshold was chosen to minimize the risk of cross-reactivity, ensuring that the epitopes are more likely to be recognized by dengue-specific antibodies. In parallel, we assessed their GRAVY index using the ProtParam tool from Expasy. All three elongated epitopes presented negative GRAVY values, confirming their hydrophilic character and supporting their potential solubility in human serum. As expected, elongation did not compromise either specificity or hydrophilicity, reinforcing the suitability of these epitopes for diagnostic applications.</p>
-                    <img src="" alt="some image" />
                   </div>
                   <div className="container_model">
                     <h1 className="subtittle">Adding other epitopes not found in iEDB</h1>
@@ -345,8 +344,8 @@ export function Model() {
                   </div>
                   <div className="container_model">
                     <h1 className="subtittle">Prediction of tertiary protein structure: AlphaFold 3.0</h1>
-                    <p className="subparagrath">We used AlphaFold 3 to predict the tertiary structures of 12 selected DME.A and DME.B protein constructs. Each protein sequence was submitted individually to AlphaFold 3, and the generated models were labeled according to their corresponding constructs. We enabled the "seed" option and individually selected the first six seeds. For each seed, AlphaFold 3 generated five predicted tertiary structures, numbered from 0 to 4, in .cif format. We analyzed AlphaFold's scores to select the most reliable models. Two models were chosen: one for DME.A (1) and one for DME.B (2). The DME.1 model is composed of 79.8% alpha-helices, 11.9% turns, and 6.7% coil structures. The DME.2 model, on the other hand, consists of 69.4% coils, 22.2% beta-strands, and 7.9% turns.</p>
-                    <img src="" alt="voltar aqui e adicionar imagem" />
+                    <p className="subparagrath">
+                      We used AlphaFold 3 to predict the tertiary structures of DME1 and DME2 protein constructs. Each protein sequence was submitted individually to AlphaFold 3, and the generated models were labeled according to their corresponding constructs. We enabled the "seed" option and individually selected the first six seeds. For each seed, AlphaFold 3 generated five predicted tertiary structures, numbered from 0 to 4, in .cif format. We analyzed AlphaFold's scores to select the most reliable models. Two models were chosen. The DME.1 model is composed of 79.8% alpha-helices, 11.9% turns, and 6.7% coil structures. The DME.2 model, on the other hand, consists of 69.4% coils, 22.2% beta-strands, and 7.9% turns.</p>
                   </div>
                   <div className="container_model">
                     <h1 className="subtittle">RAMACHANDRAN ANALYSIS AND REFINE OF PROTEIN MODELS</h1>
@@ -378,6 +377,15 @@ export function Model() {
               </div>
             </Accordion>
           </div>
+          <h1 className="subtittle">
+            PANFLAVI
+          </h1>
+          <h1 className="subtittle">
+            Overview
+          </h1>
+          <p className="subparagrath">
+            Developing a multiepitope protein model to detect DENV and ZIKV, we used different modeling softwares. First, epitopes of different lengths for each virus were selected and tested in silico, for antigenicity and sequence identity with other arboviruses. Then, the most promising epitopes were selected and integrated using linkers, forming multiple models for protein. The multiepitope protein was then analyzed for physicochemical parameters, hydrophobicity and tertiary structure, which was validated by assesses using the Ramachandran plot. Finally, the models with the best predictions were selected and submitted to a molecular dynamics simulation, when observed that the protein stayed stable, with some flexibility and accessibility for a potential antibody binding.
+          </p>
         </article>
         <aside className="sidebar">
           <ul>

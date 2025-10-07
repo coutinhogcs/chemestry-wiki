@@ -265,7 +265,7 @@ export function Implementation() {
 
           <div className="image__tag">
             <img
-              src="URL_DA_IMAGEM_FLUXOGRAMA_PAGE6"
+              src="https://static.igem.wiki/teams/5813/implementation/implementation-production.webp"
               alt="An integrated value chain fluxograma de produção"
               className="equacao_software_1"
             />
@@ -417,7 +417,7 @@ export function Implementation() {
           </h1>
           <div className="image__tag">
             <img
-              src="URL_DA_IMAGEM_FLUXOGRAMA_REGULATORY_PAGE10"
+              src="https://static.igem.wiki/teams/5813/implementation/captura-de-tela-2025-10-07-112759.webp"
               alt="Regulatory Pathway fluxograma"
               className="equacao_software_1"
             />
@@ -591,6 +591,39 @@ export function Implementation() {
           </p>
 
           <div className="image__tag"></div>
+          <h1 className="spreading__container__text">References</h1>
+          <p className="spreading__container__paragraph">
+            1. WANG, H. et al. Assessing the global dengue burden: Incidence,
+            mortality, and disability trends over three decades. PLoS Medicine,
+            2024. Available at:
+            https://pmc.ncbi.nlm.nih.gov/articles/PMC11925280/ . Accessed on: 07
+            Sept. 2025.
+          </p>
+          <p className="spreading__container__paragraph">
+            2. EUROPEAN CENTRE FOR DISEASE PREVENTION AND CONTROL (ECDC). Dengue
+            worldwide overview. Available at:
+            https://www.ecdc.europa.eu/en/dengue-monthly . Accessed on: 07 Sept.
+            2025.
+          </p>
+          <p className="spreading__container__paragraph">
+            3. MORDOR INTELLIGENCE. Tamanho do mercado de testes de arbovírus e
+            análise de participação – Relatório de pesquisa da indústria –
+            Tendências de crescimento. Available at:
+            https://www.mordorintelligence.com/pt/industry-reports/arbovirus-testing
+            . Accessed on: 07 Sept. 2025.
+          </p>
+          <p className="spreading__container__paragraph">
+            4. RESEARCH AND MARKETS. Arbovirus Testing – Global Strategic
+            Business Report. Available at:
+            https://www.researchandmarkets.com/reports/5139637/arbovirus-testing-global-strategic-business
+            . Accessed on: 07 Sept. 2025.
+          </p>
+          <p className="spreading__container__paragraph">
+            5. GRAND VIEW RESEARCH. Arbovirus Testing Market Size, Share |
+            Industry Report, 2030. Available at:
+            https://www.grandviewresearch.com/industry-analysis/arbovirus-testing-market-report
+            . Accessed on: 07 Sept. 2025.
+          </p>
         </article>
 
         {/* Menu lateral */}

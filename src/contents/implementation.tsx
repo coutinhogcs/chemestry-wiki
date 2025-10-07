@@ -649,32 +649,6 @@ export function Implementation() {
                     DiagSyn: Product Application and Market Access
                   </a>
                 </li>
-                <li>
-                  <a href="#kit-use" className="sumario-subitem">
-                    Kit and Its Use
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="#kit-composition"
-                    className="sumario-subitem subitem-level-3"
-                  >
-                    Kit Composition
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="#instructions-for-use"
-                    className="sumario-subitem subitem-level-3"
-                  >
-                    Instructions for Use
-                  </a>
-                </li>
-                <li>
-                  <a href="#stability" className="sumario-subitem">
-                    DiagSyn Stability
-                  </a>
-                </li>
               </ul>
             </li>
             <li>

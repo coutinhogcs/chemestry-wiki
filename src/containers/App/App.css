@@ -1502,6 +1502,40 @@ li {
 
 .engineering_banner{
   width: 100%;
-}.engineering_image_1{
+}
+.engineering_image_1{
   width: 100%;
 }
+.results__image{
+  width: 100%;
+}
+
+.results__image_1{
+  width: 50%;
+  padding-bottom: 2%
+}
+.results__image_2{width: 48.8%; padding-bottom: 2%;}
+.results__image_3{width: 50%;}
+.results__image_4{width: 46%;}
+.results__image_5{
+  width: 50%;
+  align-self: center;
+}
+.results__image_6{
+  width: 90%;
+  align-self: center;
+}
+.image{
+  margin-bottom: 10px;
+  
+}
+
+.big_images{
+  width: 70%;
+  align-self: center;
+}
+.big_images_1{
+  width: 50%;
+  align-self: center;
+}
+

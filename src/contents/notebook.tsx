@@ -31,6 +31,18 @@ export function Notebook() {
           ></iframe>
         </Accordion>
       </div>
+      <div className="image__tag">
+        <Accordion title="ELISA analysis of DME protein">
+          <iframe
+            src="https://static.igem.wiki/teams/5813/notebook/elisa-dme-notebook.pdf"
+            width="100%"
+            height="1000px"
+            style={{ border: "none" }}
+            title="ELISA analysis of DME protein"
+          ></iframe>
+        </Accordion>
+      </div>
+      <div className="liners"></div>
     </>
   );
 }

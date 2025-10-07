@@ -582,11 +582,11 @@ export function Education() {
           <p className="ancor__education">
             Please click the links below to download our handbook in the
             language version you need:{" "}
-            <a href="https://static.igem.wiki/teams/5813/educacional/dna-funcional-pt.pdf">
+            <a href="https://static.igem.wiki/teams/5813/educacional/pt-jogo-diagsyn-regras-1-compressed.pdf">
               [Portuguese]
             </a>{" "}
             <a
-              href="https://static.igem.wiki/teams/5813/educacional/functional-dna.pdf"
+              href="https://static.igem.wiki/teams/5813/educacional/en-jogo-diagsyn-regras-1-compressed.pdf"
               target="_blank"
               className="ancor__education"
             >
@@ -596,11 +596,11 @@ export function Education() {
           <p className="ancor__education">
             Please click the links below to download our cards in the language
             version you need:{" "}
-            <a href="https://static.igem.wiki/teams/5813/educacional/dna-funcional-pt.pdf">
+            <a href="https://static.igem.wiki/teams/5813/educacional/cartas-diagsyn-pt.pdf">
               [Portuguese]
             </a>{" "}
             <a
-              href="https://static.igem.wiki/teams/5813/educacional/functional-dna.pdf"
+              href="https://static.igem.wiki/teams/5813/educacional/cartas-jogo-en.pdf"
               target="_blank"
               className="ancor__education"
             >

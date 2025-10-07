@@ -775,7 +775,7 @@ body {
   top: 20px;
   align-self: start;
   height: fit-content;
-  width: fit-content;
+  width: 20em;
   padding: 2rem;
 }
 

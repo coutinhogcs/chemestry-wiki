@@ -12,263 +12,272 @@ export function Implementation() {
 
       <section className="content__grid">
         <article className="content">
-          <div className="image__tag"></div>
+          <div className="image__tag">
 
-          <h1 className="spreading__container__text" id="introduction">
-            Introduction
-          </h1>
-          <p className="subparagrath">
-            DiagSyn aims to serve the various layers of society, with rapid,
-            specific, and accessible detection of arboviroses. Our kit
-            identifies infections of Dengue and Zika, using multiepitope
-            proteins that can recognize antibodies raised against these viruses
-            by the ELISA method. Unlike other diagnostic kits, the use of
-            DiagSyn avoids diagnostic errors and prevents cross-reaction between
-            Dengue and Zika. Thanks to this, the patient can have a specific and
-            safe treatment. Here you will see how our synthetic multiepitope
-            proteins were constructed, how they will be applied, safety issues,
-            novel opportunities, and challenges.
-          </p>
+            <h1 className="spreading__container__text" id="introduction">
+              Introduction
+            </h1>
+            <p className="subparagrath">
+              DiagSyn aims to serve the various layers of society, with rapid,
+              specific, and accessible detection of arboviroses. Our kit
+              identifies infections of Dengue and Zika, using multiepitope
+              proteins that can recognize antibodies raised against these viruses
+              by the ELISA method. Unlike other diagnostic kits, the use of
+              DiagSyn avoids diagnostic errors and prevents cross-reaction between
+              Dengue and Zika. Thanks to this, the patient can have a specific and
+              safe treatment. Here you will see how our synthetic multiepitope
+              proteins were constructed, how they will be applied, safety issues,
+              novel opportunities, and challenges.
+            </p>
 
-          <h1 className="spreading__container__text" id="overview">
-            Overview
-          </h1>
-          <p className="subparagrath">
-            With global warming and a large mass of people moving between
-            countries, infections by arboviruses worldwide have increased. Cases
-            have been observed in Europe, such as Italy and France, while
-            previously, infections were only observed in tropical and
-            subtropical regions. Furthermore, in our country, Brazil, cases have
-            increased in the last years (1,2). Diagnosis is initiated by the
-            anamnesis conducted by a health professional, which can confuse the
-            symptoms between Dengue and Zika. Besides, the existing diagnostic
-            tests are neither sensitive nor specific enough, which generate
-            false positive results, leading to a wrong diagnosis. The production
-            of specific synthetic antigens that can recognize antibodies raised
-            against these viruses with high sensitivity is important for an
-            efficient treatment, assisting health professionals and patients in
-            this process. Furthermore, the production of these proteins for
-            low-cost kits will allow them to be used by everybody.
-          </p>
-          <img
-            src="https://static.igem.wiki/teams/5813/implementation/figura-1-2.webp"
-            alt="An integrated value chain fluxograma de produção"
-            className="equacao_software_1"
-          />
-
-          <h1 className="spreading__container__text" id="application">
-            Application
-          </h1>
-          <p className="subparagrath">
-            DiagSyn uses a synthetic multiepitope protein produced from specific
-            antigens of the Zika and Dengue 1 and 2 arboviruses, innovating the
-            diagnostic market with greater sensitivity than current kits. Its
-            commercialization allows the market to optimize its applications in
-            diagnostic technologies, such as ELISA and rapid tests. Being
-            low-cost, its application by the public health system is important,
-            allowing global use between different social classes.
-          </p>
-
-          <h1 className="spreading__container__text" id="product-market-access">
-            DiagSyn: Product Application and Market Access
-          </h1>
-          <p className="subparagrath">
-            DiagSyn will be supplied in 96-well plates pre-coated with our
-            high-specificity multi-epitope proteins. This ready-to-use
-            formulation was developed to optimize the ELISA test workflow,
-            ensuring rapid and sensitive results. To preserve diagnostic
-            integrity and accuracy, we recommend application by specialized
-            healthcare and research professionals who are proficient in
-            immunoenzymatic techniques, such as Biomedical scientists,
-            Biologists, Pharmacists, and Physicians. While standard tests cost
-            around US$27.80, the DiagSyn is priced at about 18% of the usual
-            test, costing US$10.59. This reduced cost broadens its application
-            across various layers of society. It can be utilized in specialized
-            centers like hospitals and healthcare clinics, effectively meeting
-            high demand, as well as in Polyclinics and Basic Health Units
-            (UBSs), reaching socially more vulnerable populations. The setting
-            where it would be used has to be equipped with basic equipment such
-            as a shaker incubator, automatic pipettes and tips, a microplate
-            reader (ELISA plates spectrophotometer), clinical centrifute and a
-            refrigerator. A plate washer can assist the process if many samples
-            are to be developed per day.
-          </p>
-          <div>
-            <Accordion title="Kit and Its Use">
-              <h1 className="spreading__container__text" id="kit-composition">
-                Kit Composition
-              </h1>
-              <p className="subparagrath">The ELISA test kits contain:</p>
-              <ul className="subparagrath">
-                <li>
-                  A 96-well plate with the multi-epitope antigens conjugated to
-                  the plate.
-                </li>
-                <li>Enzyme-linked detection antibody IgG or IgM.</li>
-                <li>TBS-T buffer solution.</li>
-                <li>
-                  p-nitrophenyl phosphate (pNPP) as the chromogenic substrate.
-                </li>
-                <li>sodium hydroxide (NaOH) stop solution.</li>
-                <li>standard antigen.</li>
-                <li>BSA diluent.</li>
-                <li>Wash solution.</li>
-                <li>instruction manual.</li>
-              </ul>
-
-              <h1
-                className="spreading__container__text"
-                id="instructions-for-use"
-              >
-                Instructions for Use
-              </h1>
-              <ul className="subparagrath">
-                <li>
-                  1. Blood Collection: The healthcare professional collects
-                  blood into a tube with a buffer (EDTA), preparing the blood
-                  for centrifugation.
-                </li>
-                <li>
-                  2. Sample Centrifugation: The laboratory responsible for
-                  issuing the diagnostic report separates the serum by
-                  centrifugation, which is used for ELISA analysis, and the
-                  remaining biological material is correctly discarded.
-                </li>
-                <li>
-                  3. Plate Planning: Plan the plate layout, including the blank,
-                  positive control, negative control, and the standard. Samples
-                  should preferably be run in duplicates or triplicates to
-                  obtain more statistically significant data.
-                </li>
-                <li>
-                  4. Pipetting: Pipette 50 ul of a serum dilution (1:50), the
-                  blank, and the controls.
-                </li>
-                <li>5. Incubation: Incubate the plate for one hour.</li>
-                <li>
-                  6. Washing: After incubation, wash the plate with TBS-T. This
-                  begins by discarding the well contents onto an absorbent
-                  paper, adding the TBS-T, and waiting until unbound proteins
-                  are removed, ensuring the plates do not dry out during the
-                  process. Next, tap the plate again on absorbent paper,
-                  repeating the process 5 times. This step can be performed
-                  manually or with a plate washer, depending on the laboratory's
-                  infrastructure.
-                </li>
-                <li>
-                  7. Secondary antibody: Add 50 µL of enzyme linked- anti IgG or
-                  anti IgM secondary antibodies. Incubate for one hour and
-                  repeat washing as in step 6.
-                </li>
-                <li>
-                  8. Substrate addition: Add 200 µL of enzyme substrate and
-                  incubate for 15 min.
-                </li>
-                <li>
-                  9. Reading: After the enzymatic reaction time, take the plate
-                  to the reader and read absorbance at 540 nm.
-                </li>
-                <li>
-                  Result Interpretation: Read the results using the standard
-                  curve derived from the added standard, leading to the final
-                  result.
-                </li>
-              </ul>
-            </Accordion>
-            <Accordion title="DiagSyn Stability">
-              <ul className="subparagrath">
-                <li>
-                  1. Stability Tests
-                  <ul className="subparagrath">
-                    <li>
-                      Antibody Stability on the Plate: Periodic analyses are
-                      performed under different storage conditions, varying
-                      temperature and humidity over time. This evaluates whether
-                      the immobilized antibodies maintain their binding capacity
-                      to the antigen, measuring the binding response with
-                      standard samples and plates.
-                    </li>
-                    <li>
-                      Conjugate Reagent Stability: This ensures that the
-                      enzyme-conjugated detection antibody remains stable and
-                      functional, preserving the enzyme's catalytic activity
-                      during storage and use.
-                    </li>
-                    <li>
-                      Real-Time and Accelerated Assays: ELISA plate samples are
-                      tested at different periods (days, weeks, months) and
-                      under various conditions (elevated temperature for
-                      accelerated testing) to monitor the degradation or loss of
-                      activity in the conjugation and antigen-antibody reaction.
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  2. Detection Limit Tests
-                  <ul className="subparagrath">
-                    <li>
-                      Standard Curves (Limit of Quantitation): Serial dilutions
-                      of a known antigen are prepared to construct a calibration
-                      curve, allowing the determination of the lowest
-                      concentration that generates a signal statistically
-                      distinct from the blank.
-                    </li>
-                    <li>
-                      Blank and Negative Control: Absorbance is evaluated
-                      without the antigen, establishing the system's background.
-                      The LOD (Limit of Detection) is generally calculated as
-                      the average background plus 3 standard deviations.
-                    </li>
-                    <li>
-                      Repeatability and Reproducibility (Precision): The Limit
-                      of Detection must be consistent across multiple replicates
-                      and independent experiments to validate the assay's
-                      sensitivity.
-                    </li>
-                  </ul>
-                </li>
-              </ul>
-              <p className="subparagrath">
-                These tests are regulated by the National Brazilian Health
-                Surveillance Agency (Anvisa), through RDC 166/2017, which will
-                be maintained in specialized and accredited centers by the
-                agency, in order to obtain greater reliability of results and
-                ensure the safety of patients and professionals who will
-                manipulate the kit.
-              </p>
-            </Accordion>
+            <h1 className="spreading__container__text" id="overview">
+              Overview
+            </h1>
+            <p className="subparagrath">
+              With global warming and a large mass of people moving between
+              countries, infections by arboviruses worldwide have increased. Cases
+              have been observed in Europe, such as Italy and France, while
+              previously, infections were only observed in tropical and
+              subtropical regions. Furthermore, in our country, Brazil, cases have
+              increased in the last years (1,2). Diagnosis is initiated by the
+              anamnesis conducted by a health professional, which can confuse the
+              symptoms between Dengue and Zika. Besides, the existing diagnostic
+              tests are neither sensitive nor specific enough, which generate
+              false positive results, leading to a wrong diagnosis. The production
+              of specific synthetic antigens that can recognize antibodies raised
+              against these viruses with high sensitivity is important for an
+              efficient treatment, assisting health professionals and patients in
+              this process. Furthermore, the production of these proteins for
+              low-cost kits will allow them to be used by everybody.
+            </p>
+            <img
+              src="https://static.igem.wiki/teams/5813/implementation/figura-1-2.webp"
+              alt="An integrated value chain fluxograma de produção"
+              className="equacao_software_1"
+            />
           </div>
-          <h1 className="spreading__container__text" id="main-benefits">
-            Main benefits of DiagSyn:
-          </h1>
-          <ul className="subparagrath">
-            <li>
-              Safety in treatment: having a high sensitivity and speed in
-              diagnosis, it allows health professionals to prioritize the time
-              of attention to patient treatment, avoiding possible medication
-              errors, increasing the chances of patient improvement;
-            </li>
-            <li>
-              Accessibility: our bioinput has a safe and low-cost production.
-              This allows our technology to be applied in the public health
-              system, increasing access for low-income people and more remote
-              places, situations that require greater attention from public
-              health.
-            </li>
-            <li>
-              Innovation in diagnosis: with its commercialization as a bioinput,
-              it increases access to various diagnostic markets, enabling
-              research in the field and innovating diagnostic techniques, such
-              as with greater speed, sensitivity, and reduction of costs in
-              diagnostics.
-            </li>
-          </ul>
 
-          <h1 className="spreading__container__text" id="production">
-            Production
-          </h1>
 
           <div className="image__tag">
+            <h1 className="spreading__container__text" id="application">
+              Application
+            </h1>
+            <p className="subparagrath">
+              DiagSyn uses a synthetic multiepitope protein produced from specific
+              antigens of the Zika and Dengue 1 and 2 arboviruses, innovating the
+              diagnostic market with greater sensitivity than current kits. Its
+              commercialization allows the market to optimize its applications in
+              diagnostic technologies, such as ELISA and rapid tests. Being
+              low-cost, its application by the public health system is important,
+              allowing global use between different social classes.
+            </p>
+          </div>
+
+          <div className="image__tag">
+            <h1 className="spreading__container__text" id="product-market-access">
+              DiagSyn: Product Application and Market Access
+            </h1>
+            <p className="subparagrath">
+              DiagSyn will be supplied in 96-well plates pre-coated with our
+              high-specificity multi-epitope proteins. This ready-to-use
+              formulation was developed to optimize the ELISA test workflow,
+              ensuring rapid and sensitive results. To preserve diagnostic
+              integrity and accuracy, we recommend application by specialized
+              healthcare and research professionals who are proficient in
+              immunoenzymatic techniques, such as Biomedical scientists,
+              Biologists, Pharmacists, and Physicians. While standard tests cost
+              around US$27.80, the DiagSyn is priced at about 18% of the usual
+              test, costing US$10.59. This reduced cost broadens its application
+              across various layers of society. It can be utilized in specialized
+              centers like hospitals and healthcare clinics, effectively meeting
+              high demand, as well as in Polyclinics and Basic Health Units
+              (UBSs), reaching socially more vulnerable populations. The setting
+              where it would be used has to be equipped with basic equipment such
+              as a shaker incubator, automatic pipettes and tips, a microplate
+              reader (ELISA plates spectrophotometer), clinical centrifute and a
+              refrigerator. A plate washer can assist the process if many samples
+              are to be developed per day.
+            </p>
+          </div>
+          <div>
+            <Accordion title="Kit and Its Use">
+              <div className="image__tag">
+                <h1 className="spreading__container__text" id="kit-composition">
+                  Kit Composition
+                </h1>
+                <p className="subparagrath">The ELISA test kits contain:</p>
+                <ul className="subparagrath">
+                  <li>
+                    A 96-well plate with the multi-epitope antigens conjugated to
+                    the plate.
+                  </li>
+                  <li>Enzyme-linked detection antibody IgG or IgM.</li>
+                  <li>TBS-T buffer solution.</li>
+                  <li>
+                    p-nitrophenyl phosphate (pNPP) as the chromogenic substrate.
+                  </li>
+                  <li>sodium hydroxide (NaOH) stop solution.</li>
+                  <li>standard antigen.</li>
+                  <li>BSA diluent.</li>
+                  <li>Wash solution.</li>
+                  <li>instruction manual.</li>
+                </ul>
+                <h1
+                  className="spreading__container__text"
+                  id="instructions-for-use"
+                >
+                  Instructions for Use
+                </h1>
+                <ul className="subparagrath">
+                  <li>
+                    1. Blood Collection: The healthcare professional collects
+                    blood into a tube with a buffer (EDTA), preparing the blood
+                    for centrifugation.
+                  </li>
+                  <li>
+                    2. Sample Centrifugation: The laboratory responsible for
+                    issuing the diagnostic report separates the serum by
+                    centrifugation, which is used for ELISA analysis, and the
+                    remaining biological material is correctly discarded.
+                  </li>
+                  <li>
+                    3. Plate Planning: Plan the plate layout, including the blank,
+                    positive control, negative control, and the standard. Samples
+                    should preferably be run in duplicates or triplicates to
+                    obtain more statistically significant data.
+                  </li>
+                  <li>
+                    4. Pipetting: Pipette 50 ul of a serum dilution (1:50), the
+                    blank, and the controls.
+                  </li>
+                  <li>5. Incubation: Incubate the plate for one hour.</li>
+                  <li>
+                    6. Washing: After incubation, wash the plate with TBS-T. This
+                    begins by discarding the well contents onto an absorbent
+                    paper, adding the TBS-T, and waiting until unbound proteins
+                    are removed, ensuring the plates do not dry out during the
+                    process. Next, tap the plate again on absorbent paper,
+                    repeating the process 5 times. This step can be performed
+                    manually or with a plate washer, depending on the laboratory's
+                    infrastructure.
+                  </li>
+                  <li>
+                    7. Secondary antibody: Add 50 µL of enzyme linked- anti IgG or
+                    anti IgM secondary antibodies. Incubate for one hour and
+                    repeat washing as in step 6.
+                  </li>
+                  <li>
+                    8. Substrate addition: Add 200 µL of enzyme substrate and
+                    incubate for 15 min.
+                  </li>
+                  <li>
+                    9. Reading: After the enzymatic reaction time, take the plate
+                    to the reader and read absorbance at 540 nm.
+                  </li>
+                  <li>
+                    Result Interpretation: Read the results using the standard
+                    curve derived from the added standard, leading to the final
+                    result.
+                  </li>
+                </ul>
+              </div>
+            </Accordion>
+            <Accordion title="DiagSyn Stability">
+              <div className="image__tag">
+                <ul className="subparagrath">
+                  <li>
+                    1. Stability Tests
+                    <ul className="subparagrath">
+                      <li>
+                        Antibody Stability on the Plate: Periodic analyses are
+                        performed under different storage conditions, varying
+                        temperature and humidity over time. This evaluates whether
+                        the immobilized antibodies maintain their binding capacity
+                        to the antigen, measuring the binding response with
+                        standard samples and plates.
+                      </li>
+                      <li>
+                        Conjugate Reagent Stability: This ensures that the
+                        enzyme-conjugated detection antibody remains stable and
+                        functional, preserving the enzyme's catalytic activity
+                        during storage and use.
+                      </li>
+                      <li>
+                        Real-Time and Accelerated Assays: ELISA plate samples are
+                        tested at different periods (days, weeks, months) and
+                        under various conditions (elevated temperature for
+                        accelerated testing) to monitor the degradation or loss of
+                        activity in the conjugation and antigen-antibody reaction.
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    2. Detection Limit Tests
+                    <ul className="subparagrath">
+                      <li>
+                        Standard Curves (Limit of Quantitation): Serial dilutions
+                        of a known antigen are prepared to construct a calibration
+                        curve, allowing the determination of the lowest
+                        concentration that generates a signal statistically
+                        distinct from the blank.
+                      </li>
+                      <li>
+                        Blank and Negative Control: Absorbance is evaluated
+                        without the antigen, establishing the system's background.
+                        The LOD (Limit of Detection) is generally calculated as
+                        the average background plus 3 standard deviations.
+                      </li>
+                      <li>
+                        Repeatability and Reproducibility (Precision): The Limit
+                        of Detection must be consistent across multiple replicates
+                        and independent experiments to validate the assay's
+                        sensitivity.
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+                <p className="subparagrath">
+                  These tests are regulated by the National Brazilian Health
+                  Surveillance Agency (Anvisa), through RDC 166/2017, which will
+                  be maintained in specialized and accredited centers by the
+                  agency, in order to obtain greater reliability of results and
+                  ensure the safety of patients and professionals who will
+                  manipulate the kit.
+                </p>
+              </div>
+            </Accordion>
+            <div className="image__tag">
+            </div>
+            <h1 className="spreading__container__text" id="main-benefits">
+              Main benefits of DiagSyn:
+            </h1>
+            <ul className="subparagrath">
+              <li>
+                Safety in treatment: having a high sensitivity and speed in
+                diagnosis, it allows health professionals to prioritize the time
+                of attention to patient treatment, avoiding possible medication
+                errors, increasing the chances of patient improvement;
+              </li>
+              <li>
+                Accessibility: our bioinput has a safe and low-cost production.
+                This allows our technology to be applied in the public health
+                system, increasing access for low-income people and more remote
+                places, situations that require greater attention from public
+                health.
+              </li>
+              <li>
+                Innovation in diagnosis: with its commercialization as a bioinput,
+                it increases access to various diagnostic markets, enabling
+                research in the field and innovating diagnostic techniques, such
+                as with greater speed, sensitivity, and reduction of costs in
+                diagnostics.
+              </li>
+            </ul>
+
+            <h1 className="spreading__container__text" id="production">
+              Production
+            </h1>
+
             <img
               src="https://static.igem.wiki/teams/5813/implementation/figura-2-2.webp"
               alt="An integrated value chain fluxograma de produção"
@@ -571,64 +580,67 @@ export function Implementation() {
               enable sustainable commercial partnerships.
             </li>
           </ul>
+          <div className="image__tag">
 
-          <h1 className="spreading__container__text" id="market-implementation">
-            Market implementation planning
-          </h1>
-          <ul className="subparagrath">
-            <li>
-              Initial small-scale production for research use and
-              epidemiological surveillance, distributed through public programs.
-            </li>
-            <li>
-              After ANVISA certification, expansion to national and
-              international markets, prioritizing endemic tropical countries.
-            </li>
-          </ul>
-          <p className="subparagrath">
-            These stages consolidate DiagSyn's trajectory from an academic
-            prototype to an applicable and scalable technology with direct
-            public health impact. The combination of scientific validation,
-            multisectoral engagement, and regulatory compliance ensures that the
-            product not only reaches the market but does so safely, ethically,
-            and sustainably—strengthening national biotechnology and improving
-            arbovirus diagnostics in historically neglected regions.
-          </p>
+            <h1 className="spreading__container__text" id="market-implementation">
+              Market implementation planning
+            </h1>
+            <ul className="subparagrath">
+              <li>
+                Initial small-scale production for research use and
+                epidemiological surveillance, distributed through public programs.
+              </li>
+              <li>
+                After ANVISA certification, expansion to national and
+                international markets, prioritizing endemic tropical countries.
+              </li>
+            </ul>
+            <p className="subparagrath">
+              These stages consolidate DiagSyn's trajectory from an academic
+              prototype to an applicable and scalable technology with direct
+              public health impact. The combination of scientific validation,
+              multisectoral engagement, and regulatory compliance ensures that the
+              product not only reaches the market but does so safely, ethically,
+              and sustainably—strengthening national biotechnology and improving
+              arbovirus diagnostics in historically neglected regions.
+            </p>
+         
 
-          <div className="image__tag"></div>
-          <h1 className="spreading__container__text">References</h1>
-          <p className="spreading__container__paragraph">
-            1. WANG, H. et al. Assessing the global dengue burden: Incidence,
-            mortality, and disability trends over three decades. PLoS Medicine,
-            2024. Available at:
-            https://pmc.ncbi.nlm.nih.gov/articles/PMC11925280/ . Accessed on: 07
-            Sept. 2025.
-          </p>
-          <p className="spreading__container__paragraph">
-            2. EUROPEAN CENTRE FOR DISEASE PREVENTION AND CONTROL (ECDC). Dengue
-            worldwide overview. Available at:
-            https://www.ecdc.europa.eu/en/dengue-monthly . Accessed on: 07 Sept.
-            2025.
-          </p>
-          <p className="spreading__container__paragraph">
-            3. MORDOR INTELLIGENCE. Tamanho do mercado de testes de arbovírus e
-            análise de participação – Relatório de pesquisa da indústria –
-            Tendências de crescimento. Available at:
-            https://www.mordorintelligence.com/pt/industry-reports/arbovirus-testing
-            . Accessed on: 07 Sept. 2025.
-          </p>
-          <p className="spreading__container__paragraph">
-            4. RESEARCH AND MARKETS. Arbovirus Testing – Global Strategic
-            Business Report. Available at:
-            https://www.researchandmarkets.com/reports/5139637/arbovirus-testing-global-strategic-business
-            . Accessed on: 07 Sept. 2025.
-          </p>
-          <p className="spreading__container__paragraph">
-            5. GRAND VIEW RESEARCH. Arbovirus Testing Market Size, Share |
-            Industry Report, 2030. Available at:
-            https://www.grandviewresearch.com/industry-analysis/arbovirus-testing-market-report
-            . Accessed on: 07 Sept. 2025.
-          </p>
+
+              <div className="container_model">
+              <h1 className="spreading__container__text">References</h1>
+              <p className="spreading__container__paragraph">
+                1. WANG, H. et al. Assessing the global dengue burden: Incidence, mortality, and disability trends over three decades. PLoS Medicine, 2024. Available at: https://pmc.ncbi.nlm.nih.gov/articles/PMC11925280/ . Accessed on: 07 Sept. 2025.
+            
+              </p> 
+               <p className="spreading__container__paragraph">
+                2. EUROPEAN CENTRE FOR DISEASE PREVENTION AND CONTROL (ECDC). Dengue
+                worldwide overview. Available at:
+                https://www.ecdc.europa.eu/en/dengue-monthly . Accessed on: 07 Sept.
+                2025.
+              </p>
+              <p className="spreading__container__paragraph">
+                3. MORDOR INTELLIGENCE. Tamanho do mercado de testes de arbovírus e
+                análise de participação - Relatório de pesquisa da indústria -
+                Tendências de crescimento. Available at:
+                https://www.mordorintelligence.com/pt/industry-reports/arbovirus-testing
+                . Accessed on: 07 Sept. 2025.
+              </p>
+              <p className="spreading__container__paragraph">
+                4. RESEARCH AND MARKETS. Arbovirus Testing - Global Strategic
+                Business Report. Available at:
+                https://www.researchandmarkets.com/reports/5139637/arbovirus-testing-global-strategic-business
+                . Accessed on: 07 Sept. 2025.
+              </p>
+              <p className="spreading__container__paragraph">
+                5. GRAND VIEW RESEARCH. Arbovirus Testing Market Size, Share |
+                Industry Report, 2030. Available at:
+                https://www.grandviewresearch.com/industry-analysis/arbovirus-testing-market-report
+                . Accessed on: 07 Sept. 2025.
+              </p> 
+            </div>
+          </div>
+
         </article>
 
         {/* Menu lateral */}
@@ -698,7 +710,7 @@ export function Implementation() {
             </li>
           </ul>
         </aside>
-      </section>
+      </section >
       <div className="liners"></div>
     </>
   );

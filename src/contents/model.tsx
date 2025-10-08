@@ -387,14 +387,16 @@ export function Model() {
             Developing a multiepitope protein model to detect DENV and ZIKV, we used different modeling softwares. First, epitopes of different lengths for each virus were selected and tested in silico, for antigenicity and sequence identity with other arboviruses. Then, the most promising epitopes were selected and integrated using linkers, forming multiple models for protein. The multiepitope protein was then analyzed for physicochemical parameters, hydrophobicity and tertiary structure, which was validated by assesses using the Ramachandran plot. Finally, the models with the best predictions were selected and submitted to a molecular dynamics simulation, when observed that the protein stayed stable, with some flexibility and accessibility for a potential antibody binding.
           </p>
         </article>
-        <aside className="sidebar">
-          <ul>
-            <li><a href="#overview" className="sumario">Overview</a></li>
-            <li><a href="#background-information" className="sumario">Backgorund Information</a></li>
-            <li><a href="#zme" className="sumario">ZME</a></li>
-            <li><a href="#dme" className="sumario">DME</a></li>
-          </ul>
-        </aside>
+        <div className="sidebar_container">
+          <aside className="sidebar">
+            <ul>
+              <li><a href="#overview" className="sumario">Overview</a></li>
+              <li><a href="#background-information" className="sumario">Backgorund Information</a></li>
+              <li><a href="#zme" className="sumario">ZME</a></li>
+              <li><a href="#dme" className="sumario">DME</a></li>
+            </ul>
+          </aside>
+        </div>
 
 
       </section>

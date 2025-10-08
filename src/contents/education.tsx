@@ -614,7 +614,7 @@ export function Education() {
             </a>{" "}
           </p>
           <ul className="subtitle__text__educational">
-            <li>Recipe Book Distribution</li>
+            <li id="recipe-book">Recipe Book Distribution</li>
           </ul>
           <p className="subparagrath">
             Intending to bring science and health closer to people’s daily
@@ -756,6 +756,11 @@ export function Education() {
             <li>
               <a href="#Communit_and_General_Public" className="sumario">
                 Community and General Public
+              </a>
+            </li>
+            <li>
+              <a href="#recipe-book" className="sumario">
+                Recipe Book
               </a>
             </li>
             <li>

@@ -49,18 +49,22 @@ export function Home() {
           </strong>
         </h2>
       </section>
-      <section className="second__content__container">
-        <h2 className="second__component__text">
-          Climate change and El Niño phenomenon expand the survival of the Aedes
-          aegypti mosquito,{" "}
-          <span className="underline">accelerating the epidemic</span>
-        </h2>
-        <img
-          src="https://static.igem.wiki/teams/5813/home/gif-do-mapa.webp"
-          alt="gif brazil"
-          className="image__component_brasil image__component_brasil--large"
-        />
-      </section>
+        <div className="grid_container_map">
+          <div className="section_1">
+            <h2 className="second__component__text">
+            Climate change and El Niño phenomenon expand the survival of the Aedes
+            aegypti mosquito,{" "}
+            <span className="underline">accelerating the epidemic</span>
+                    </h2>
+          </div>
+          <aside className="section_2">
+            <img
+              src="https://static.igem.wiki/teams/5813/home/gif-do-mapa.webp"
+              alt="gif brazil"
+              className="image__component_brasil"
+            />
+          </aside>
+        </div>
       <section className="third__content__container">
         <div className="texto-sobreposto">
           <img
@@ -79,15 +83,21 @@ export function Home() {
           </h2>
         </div>
       </section>
-      <div className="among__container among__container--spaced">
-        <h1 className="among__text">Among then ...</h1>
-      </div>
+        <div className="among_container">
+          <h1 className="among__text">Among then ...</h1>
+        </div>
       <div className="fourth__container">
-        <img
-          src="https://static.igem.wiki/teams/5813/home/dengue-image.webp"
-          alt="colecao"
-          className="fourth__component__image"
-        />
+        <div className="hands_douwn_container">
+          <img
+            src="https://static.igem.wiki/teams/5813/home/mao-esquerda-ezgif-com-crop.webp"
+            alt="mao pra baixo"
+            className="fourth__component__image"
+          />
+        </div>
+       <img src="https://static.igem.wiki/teams/5813/home/bolinhas-homeee.svg" alt="teste" className="teste"/>
+        <div className="hands_up_container">
+          <img src="https://static.igem.wiki/teams/5813/home/mao-direita-ezgif-com-crop.webp" alt="mao pra cima" className="hand_up" />
+        </div>
       </div>
       <div className="main_five_container">
         <div className="five_container">
@@ -124,6 +134,7 @@ export function Home() {
               alt="Multi-epitope protein part 2"
               className="molecula-parte-2"
             />
+            <img src="https://static.igem.wiki/teams/5813/home/img-3168.webp" alt="Multi-epitope protein part 3" className="molecula-parte-2"/>
           </div>
           <h1 className="five__text__component">
             The Rio_UFRJ_Brazil team designed three{" "}
@@ -171,7 +182,7 @@ export function Home() {
       </div>
       <div className="seven_container">
         <h1 className="seven__text">To learn more about our project... </h1>
-        <iframe title="Rio-UFRJ-Brazil: The Powerful Tests - OsirisRioUFRJ (2025) - Project Promotion [English]"  src="https://video.igem.org/videos/embed/eg9GPYdcRfMms1z1SqiZ1w" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms" style={{border: "0px;", width:"50%", height:"400px"}}></iframe>
+        <iframe title="Rio-UFRJ-Brazil: The Powerful Tests - OsirisRioUFRJ (2025) - Project Promotion [English]" src="https://video.igem.org/videos/embed/eg9GPYdcRfMms1z1SqiZ1w" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms" style={{ border: "0px;", width: "50%", height: "400px" }}></iframe>
         <section className="cards__group">
           <a href="/rio-ufrj-brazil/description">
             <img

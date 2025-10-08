@@ -1207,11 +1207,63 @@ body {
     font-size: 1rem;
   }
 
+ 
+
+
 }
 
+@media screen and (max-width: 768px) {
+  table,
+  thead,
+  tbody,
+  th,
+  td,
+  tr {
+    display: block;
+    width: 100%;
+  }
+
+  thead {
+    display: none; /* Esconde o cabeçalho tradicional */
+  }
+
+  tr {
+    margin-bottom: 20px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+
+   td {
+    position: relative;
+    padding-left: 140px; /* aumenta o espaço pro rótulo */
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-align: left;
+    font-size: 1.3rem;
+  }
+
+  td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 15px;
+    top: 10px;
+    font-weight: bold;
+    color: var(--third-color);
+    font-size: 1.2rem;
+    width: 120px; /* largura fixa pro rótulo */
+    white-space: nowrap;
+  }
+
+}
+
+
+
 .table-container {
-  width: 100%;
+ width: 100%;
   padding: 20px;
+  overflow-x: auto;
 }
 
 
@@ -1224,6 +1276,7 @@ table {
 thead {
   background-color: #eeeeee;
   color: white;
+  display: table-header-group;
 }
 
 .target__table {

@@ -2291,6 +2291,121 @@ export function Model() {
               </div>
             </div>
           </Accordion>
+          <p className="subparagrath">Bibliografia:</p>
+          <p className="subparagrath">
+            AHMED, Mustapha Carab; CREHUET, Ramon; LINDORFF-LARSEN, Kresten.
+            Computing, analyzing, and comparing the radius of gyration and
+            hydrodynamic radius in conformational ensembles of intrinsically
+            disordered proteins. In: Intrinsically disordered proteins: methods
+            and protocols. New York, NY: Springer US, 2020. p. 429-445.
+          </p>
+          <p className="subparagrath">
+            Amrun S.N., Yee W.X., Abu Bakar F., Lee B., Kam Y.W., Lum F.M., et
+            al. Novel differential linear B-cell epitopes to identify Zika and
+            dengue virus infections in patients. Clin Transl Immunology.
+            2019;8:e1066.
+          </p>
+          <p className="subparagrath">
+            AnandaRao R., Swaminathan S., Fernando S., Jana A.M., Khanna N. A
+            custom designed recombinant multiepitope protein as a dengue
+            diagnostic reagent. Protein Expr Purif. 2005;41:136-47.
+          </p>
+          <p className="subparagrath">
+            BINER, Daniel W.; GROSCH, Jason S.; ORTOLEVA, Peter J. B-cell
+            epitope discovery: The first protein flexibility-based
+            algorithm–Zika virus conserved epitope demonstration. Plos one, v.
+            18, n. 3, p. e0262321, 2023.
+          </p>
+          <p className="subparagrath">
+            Bui H. H,Sidney J, Li W, Fusseder N, Sette A., 2007. Development of
+            an epitope conservancy analysis tool to facilitate the design of
+            epitope-based diagnostics and vaccines. BMC Bioinformatics 8(1):361.
+          </p>
+          <p className="subparagrath">
+            Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ:
+            Software for Processing and Analysis of Molecular Dynamics
+            Trajectory Data". J. Chem. Theory Comput., 2013, 9 (7), pp
+            3084-3095.
+          </p>
+          <p className="subparagrath">
+            DA FONSECA, Aluísio Marques et al. Screening of potential inhibitors
+            targeting the main protease structure of SARS-CoV-2 via molecular
+            docking, and approach with molecular dynamics, RMSD, RMSF, H-bond,
+            SASA and MMGBSA. Molecular Biotechnology, v. 66, n. 8, p. 1919-1933,
+            2024.
+          </p>
+
+          <p className="subparagrath">
+            Desta, I.T., Kotelnikov, S., Jones, G. et al. The ClusPro AbEMap web
+            server for the prediction of antibody epitopes. Nat Protoc 18,
+            1814–1840 (2023). https://doi.org/10.1038/s41596-023-00826-7
+          </p>
+          <p className="subparagrath">
+            Falconi-Agapito F, Kerkhof K, Merino X, Michiels J, Van Esbroeck M,
+            Bartholomeeusen K, Talledo M and Ariën KK (2021) Temporal Evolution
+            of the Antibody Diversity Against Arboviral Peptides in Dengue
+            Infected Individuals. New Proposed Title: Dynamics of the Magnitude,
+            Breadth and Depth of the Antibody Response at Epitope Level
+            Following Dengue Infection. Front. Immunol. 12:686691. doi:
+            10.3389/fimmu.2021.686691
+          </p>
+          <p className="subparagrath">
+            Falsafi-Zadeh S, Karimi Z, Galehdari H. VMD DisRg: New User-Friendly
+            Implement for calculation distance and radius of gyration in VMD
+            program. Bioinformation. 2012;8(7):341-3. doi:
+            10.6026/97320630008341. Epub 2012 Apr 13. PMID: 22553393; PMCID:
+            PMC3338980.
+          </p>
+          <p className="subparagrath">
+            Hakami, M.A. An immunoinformatics and structural vaccinology
+            approach to design a novel and potent multi-epitope base vaccine
+            targeting Zika virus. BMC Chemistry 18, 31 (2024).
+            https://doi.org/10.1186/s13065-024-01132-3
+          </p>
+          <p className="subparagrath">
+            Kam, Yiu-Wing et al. “ZIKV-Specific NS1 Epitopes as Serological
+            Markers of Acute Zika Virus Infection.” The Journal of infectious
+            diseases vol. 220,2 (2019): 203-212. doi:10.1093/infdis/jiz092
+          </p>
+          <p className="subparagrath">
+            Lee, Hee-Jung et al. “Identification of peptide based B-cell
+            epitopes in Zika virus NS1.” Biochemical and biophysical research
+            communications vol. 505,4 (2018): 1010-1014.
+            doi:10.1016/j.bbrc.2018.10.024
+          </p>
+          <p className="subparagrath">
+            López-Contreras, L., Hernández-Ramírez, V.I., Herrera-Martínez, M.
+            et al. Structural and functional characterization of the divergent
+            Entamoeba Src using Src inhibitor-1. Parasites Vectors 10, 500
+            (2017). https://doi.org/10.1186/s13071-017-2461-5
+          </p>
+          <p className="subparagrath">
+            Lopes-Luz, Leonardo et al. “Dengue and Zika virus multi-epitope
+            antigen expression in insect cells.” Molecular biology reports vol.
+            47,10 (2020): 7333-7340. doi:10.1007/s11033-020-05772-1
+          </p>
+          <p className="subparagrath">
+            Rao R.A., Swaminathan S., Fernando S., Jana A.M., Khanna N.
+            Recombinant multiepitope protein for early detection of dengue
+            infections. Clin Vaccine Immunol. 2006;13:59-67.
+          </p>
+          <p className="subparagrath">
+            REVA, Boris A.; FINKELSTEIN, Alexei V.; SKOLNICK, Jeffrey. What is
+            the probability of a chance prediction of a protein structure with
+            an rmsd of 6 å?. Folding and Design, v. 3, n. 2, p. 141-147, 1998.
+          </p>
+          <p className="subparagrath">
+            SARGSYAN, Karen; GRAUFFEL, Cédric; LIM, Carmay. How molecular size
+            impacts RMSD applications in molecular dynamics simulations. Journal
+            of chemical theory and computation, v. 13, n. 4, p. 1518-1524, 2017.
+          </p>
+          <p className="subparagrath">
+            Sarvmeili, J., Baghban Kohnehrouz, B., Gholizadeh, A. et al.
+            Immunoinformatics design of a structural proteins driven
+            multi-epitope candidate vaccine against different SARS-CoV-2
+            variants based on fynomer. Sci Rep 14, 10297 (2024).
+            https://doi.org/10.1038/s41598-024-61025-2
+          </p>
         </article>
 
         <aside className="sidebar">

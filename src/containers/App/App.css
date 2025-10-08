@@ -1868,6 +1868,7 @@ li {
 .text-list {
   font-size: 1.5rem; /* tamanho padrão para desktop */
 }
+.book{width: 10%;}
 
 @media (max-width: 600px) {
   .text-list {

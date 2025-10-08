@@ -665,10 +665,20 @@ export function Education() {
             knowledge into something practical, useful, and inclusive, extending
             beyond the university walls and directly impacting people’s lives.
           </p>{" "}
-          <img
-            src="https://static.igem.wiki/teams/5813/educacional/livro-receitas-modelo.svg"
-            alt="livro"
-          />
+           <div className="button_container_education">
+            <a
+              href="https://static.igem.wiki/teams/5813/educacional/recipe-book-igem-2025-3-compressed.pdf"
+              target="_blank"
+              className="center_ancor"
+            >
+              <img
+                src="https://static.igem.wiki/teams/5813/educacional/livro-receitas-modelo.svg"
+                alt="handbook"
+                className="button__image_book"
+              />
+            </a>
+          </div>
+         
           <p className="ancor__education">
             Please click the links below to download our cookbook in the
             language version you need:{" "}

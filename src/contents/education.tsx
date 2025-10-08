@@ -51,7 +51,7 @@ export function Education() {
                   1. Children (elementary school)
                 </h2>
 
-                <ul className="subtitle__text__educational">
+                <ul className="subtitle">
                   <li>Biology Workshop - Escola Municipal Machado de Assis</li>
                 </ul>
                 <p className="subparagrath">
@@ -182,16 +182,7 @@ export function Education() {
                     here]
                   </a>
                 </Accordion>
-                <ul
-                  className="title__cascade"
-                  style={{
-                    marginTop: "30px",
-                    marginBottom: "15px",
-                    fontWeight: "bold" /* <-- ESTILO NEGIRTO ADICIONADO AQUI */,
-                  }}
-                >
-                  Impact of our activities
-                </ul>
+                <ul className="subtitle">Impact of our activities</ul>
                 <p className="subparagrath">
                   In this school, we reached 112 children from 10 to 15 years
                   old. We measured the impact of our activity by analyzing short
@@ -235,7 +226,7 @@ export function Education() {
                   alt="feedback2"
                   className="palestra__image"
                 />
-                <ul className="subtitle__text__educational">
+                <ul className="subtitle">
                   <li>Nutrition Talk - Espaço Ciência Viva</li>
                 </ul>
                 <img
@@ -282,14 +273,14 @@ export function Education() {
                   <a
                     href="https://static.igem.wiki/teams/5813/educacional/jogo-da-memoria.pdf"
                     target="_blank"
-                    className="ancor__education"
+                    className="subtitle"
                   >
                     [Portuguese]
                   </a>{" "}
                   <a
                     href="https://static.igem.wiki/teams/5813/educacional/memory-game.pdf"
                     target="_blank"
-                    className="ancor__education"
+                    className="subtitle"
                   >
                     [English]
                   </a>
@@ -313,7 +304,7 @@ export function Education() {
                 reach an even broader audience.
               </p>
               <h4 className="title__cascade">What did we do?</h4>
-              <ul className="subtitle__text__educational">
+              <ul className="subtitle">
                 <li>Synthetic Biology Course - IBQM/UFRJ Summer Program</li>
               </ul>
               <p className="subparagrath">
@@ -359,14 +350,14 @@ export function Education() {
                 <a
                   href="https://static.igem.wiki/teams/5813/educacional/apostila-curso-de-ver-o-2025-portugu-s.pdf "
                   target="_blank"
-                  className="ancor__education"
+                  className="subtitle"
                 >
                   [Portuguese]
                 </a>{" "}
                 <a
                   href="https://static.igem.wiki/teams/5813/educacional/apostila-curso-de-ver-o-ingl-s.pdf"
                   target="_blank"
-                  className="ancor__education"
+                  className="subtitle"
                 >
                   [English]
                 </a>
@@ -390,7 +381,7 @@ export function Education() {
                   }}
                 />
               </p>
-              <ul className="subtitle__text__educational">
+              <ul className="subtitle">
                 <li>Presentation at Biomedicine Week</li>
               </ul>
               <p className="subparagrath">
@@ -416,7 +407,7 @@ export function Education() {
                 alt="palestra"
                 className="palestra__image"
               />
-              <ul className="subtitle__text__educational">
+              <ul className="subtitle">
                 <li>Workshop and Presentation at Biotechnology Symposium</li>
               </ul>
               <Accordion title="Workshop">
@@ -510,7 +501,7 @@ export function Education() {
               </Accordion>
             </section>
           </div>
-          <ul className="subtitle__text__educational">
+          <ul className="subtitle">
             <li>
               Contribution to the Brazilian Synthetic Biology Olympiad (OBBS)
             </li>
@@ -551,7 +542,7 @@ export function Education() {
             concepts understandable to people of all ages and backgrounds.
           </p>{" "}
           <h4 className="title__cascade">What did we do?</h4>
-          <ul className="subtitle__text__educational">
+          <ul className="subtitle">
             <li>
               DiagSyn – Arboviruses Brazil (Pandemic version at Rio Innovation
               Week)– Interactive Activity to Teach Arboviruses and Epidemics
@@ -580,7 +571,11 @@ export function Education() {
             className="palestra__image"
           />
           <div className="button_container_education">
-            <a href="https://static.igem.wiki/teams/5813/educacional/en-jogo-diagsyn-regras-1-compressed.pdf" target="_blank" className="center_ancor">
+            <a
+              href="https://static.igem.wiki/teams/5813/educacional/en-jogo-diagsyn-regras-1-compressed.pdf"
+              target="_blank"
+              className="center_ancor"
+            >
               <img
                 src="https://static.igem.wiki/teams/5813/educacional/hand-book.webp"
                 alt="handbook"
@@ -591,13 +586,16 @@ export function Education() {
           <p className="ancor__education">
             Please click the links below to download our handbook in the
             language version you need:{" "}
-            <a href="https://static.igem.wiki/teams/5813/educacional/pt-jogo-diagsyn-regras-1-compressed.pdf">
+            <a
+              href="https://static.igem.wiki/teams/5813/educacional/pt-jogo-diagsyn-regras-1-compressed.pdf"
+              className="subtitle"
+            >
               [Portuguese]
             </a>{" "}
             <a
               href="https://static.igem.wiki/teams/5813/educacional/en-jogo-diagsyn-regras-1-compressed.pdf"
               target="_blank"
-              className="ancor__education"
+              className="subtitle"
             >
               [English]
             </a>
@@ -605,24 +603,30 @@ export function Education() {
           <p className="ancor__education">
             Please click the links below to download our cards in the language
             version you need:{" "}
-            <a href="https://static.igem.wiki/teams/5813/educacional/cartas-diagsyn-pt.pdf">
+            <a
+              href="https://static.igem.wiki/teams/5813/educacional/cartas-diagsyn-pt.pdf"
+              className="subtitle"
+            >
               [Portuguese]
             </a>{" "}
             <a
               href="https://static.igem.wiki/teams/5813/educacional/cartas-jogo-en.pdf"
               target="_blank"
-              className="ancor__education"
+              className="subtitle"
             >
               [English]
             </a>
           </p>
           <p className="ancor__education">
             Please click the links below to download our board:{" "}
-            <a href="https://static.igem.wiki/teams/5813/educacional/tabuleiro-final-do-jogo.pdf">
+            <a
+              href="https://static.igem.wiki/teams/5813/educacional/tabuleiro-final-do-jogo.pdf"
+              className="subtitle"
+            >
               [Click here]
             </a>{" "}
           </p>
-          <ul className="subtitle__text__educational">
+          <ul className="subtitle">
             <li id="recipe-book">Recipe Book Distribution</li>
           </ul>
           <p className="subparagrath">
@@ -653,22 +657,28 @@ export function Education() {
             knowledge into something practical, useful, and inclusive, extending
             beyond the university walls and directly impacting people’s lives.
           </p>{" "}
-          <img src="https://static.igem.wiki/teams/5813/educacional/livro-receitas-modelo.svg" alt="livro" />
+          <img
+            src="https://static.igem.wiki/teams/5813/educacional/livro-receitas-modelo.svg"
+            alt="livro"
+          />
           <p className="ancor__education">
             Please click the links below to download our cookbook in the
             language version you need:{" "}
-            <a href="https://static.igem.wiki/teams/5813/educacional/livro-de-receitas-igem-2025-pt-4-compressed.pdf">
+            <a
+              href="https://static.igem.wiki/teams/5813/educacional/livro-de-receitas-igem-2025-pt-4-compressed.pdf"
+              className="subtitle"
+            >
               [Portuguese]
             </a>{" "}
             <a
               href="https://static.igem.wiki/teams/5813/educacional/recipe-book-igem-2025-3-compressed.pdf"
               target="_blank"
-              className="ancor__education"
+              className="subtitle"
             >
               [English]
             </a>
           </p>
-          <ul className="subtitle__text__educational">
+          <ul className="subtitle">
             <li>Social Media</li>
           </ul>
           <p className="subparagrath">
@@ -696,7 +706,7 @@ export function Education() {
           >
             3. Scientific and Professional events
           </h2>
-          <ul className="subtitle__text__educational">
+          <ul className="subtitle">
             <li>Presentation at Brazilian Congress of Synthetic Biology</li>
           </ul>
           <p className="subparagrath">
@@ -714,7 +724,7 @@ export function Education() {
             alt="palestra"
             className="palestra__image"
           />
-          <ul className="subtitle__text__educational">
+          <ul className="subtitle">
             <li>Rio Innovation Week (RIW)</li>
           </ul>
           <p className="subparagrath">
@@ -726,19 +736,27 @@ export function Education() {
             diagnostic solutions for arboviruses. This participation took our
             work beyond academia, engaging entrepreneurs, industry
             professionals, and the wider society. As a result our project was
-            published at iG scientific news <a
+            published at iG scientific news,{" "}
+            <a
               href="https://saude.ig.com.br/2025-08-20/ufrj-desenvolve-teste-inovador-para-diagnostico-de-dengue.html"
               target="_blank"
-              rel="noopener noreferrer">
-              LINK
-            </a> and a biomedical Startup Detechta reached us, with interest in
-            commercializing our DiagSyn kit. Check our Human Practices <a
+              rel="noopener noreferrer"
+              className="subtitle"
+            >
+              (LINK)
+            </a>{" "}
+            featured on a radio program, and a biomedical startup, Detechta,
+            reached out to us with interest in commercializing our DiagSyn kit.
+            Check our Human Practices{" "}
+            <a
               href="https://2025.igem.wiki/rio-ufrj-brazil/human-practices"
               target="_blank"
               rel="noopener noreferrer"
+              className="subtitle"
             >
               (LINK)
-            </a> page for more information.
+            </a>{" "}
+            page for more information.
           </p>
           <img
             src="https://static.igem.wiki/teams/5813/educacional/riw.svg"

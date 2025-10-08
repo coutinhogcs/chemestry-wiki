@@ -658,7 +658,7 @@ export function HumanPractices() {
               <div className="step__container">
                 <div className="practices__banner">
                   <img
-                    src="https://static.igem.wiki/teams/5813/humanpratice/image-12.webp"
+                    src="https://static.igem.wiki/teams/5813/shanapicture/shana-pic.avif"
                     alt="image 12"
                     className="image_12"
                   />

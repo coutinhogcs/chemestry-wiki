@@ -777,6 +777,8 @@ body {
   height: fit-content;
   width: 20em;
   padding: 2rem;
+  margin-left: auto;
+  margin-right: 40px;
 }
 
 .sidebar ul {
@@ -804,7 +806,7 @@ body {
 
 /* Texto */
 .content {
-  max-width: 90%;
+  max-width: 100%;
 }
 
 .spreading__container__text {
@@ -921,7 +923,15 @@ body {
 
 
 @media(max-width: 768px) {
-
+.title__education{
+  font-size: 1.5rem;
+}
+.title__education{
+  font-size: 1.2rem;
+}
+.paragraph__education{
+  font-size: 0.9rem;
+}
   .content__container {
     width: auto;
   }
@@ -1573,7 +1583,7 @@ li {
   align-self: center;
 }
 .entrepreneurship_big_image_centro {
-  width: 200%;
+  width: 100%;
   align-self: center;
   margin-top: 30px;
   margin-bottom: 30px; 

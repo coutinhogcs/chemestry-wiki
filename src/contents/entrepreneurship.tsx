@@ -776,7 +776,7 @@ export function Entrepreneurship() {
                 </li>
               </ul>
               <img
-                src="https://static.igem.wiki/teams/5813/entrepreneurship/pestel-analyse.svg"
+                src="https://static.igem.wiki/teams/5813/entrepreneurship/imagem-refeita.webp"
                 alt="3Ws"
                 className="entrepreneurship_big_image_centro"
               />

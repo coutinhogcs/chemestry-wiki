@@ -65,32 +65,44 @@ export function Engineering() {
                 <h1 className="title__education" id="First_DBTL_cycle.">
                   Cycle 1 - Molecular Dynamics
                 </h1>
-                <h2 className="paragraph__education" id="Cycle 1.1 - ZME protein">
+                <h2
+                  className="paragraph__education"
+                  id="Cycle 1.1 - ZME protein"
+                >
                   Cycle 1.1 - ZME protein
                 </h2>
                 <div className="image__tag">
-                  <img src="https://static.igem.wiki/teams/5813/engineering/1.svg" className="engineering_image_1" />
+                  <img
+                    src="https://static.igem.wiki/teams/5813/engineering/1.svg"
+                    className="engineering_image_1"
+                  />
                 </div>
                 <h2 className="paragraph__education" id="youth">
                   Cycle 1.2 - DME protein
                 </h2>
-                <img src="https://static.igem.wiki/teams/5813/engineering/2.svg" className="engineering_image_1" />
+                <img
+                  src="https://static.igem.wiki/teams/5813/engineering/2.svg"
+                  className="engineering_image_1"
+                />
                 <h1 className="title__education" id="Cycle_2_-_DME_protein">
                   Cycle 2 - DME protein
                 </h1>
                 <h2 className="paragraph__education" id="youth">
                   Cycle 2.1 - High isoelectric point and Alpha Fold 3’s scores
                 </h2>
-                <img src="https://static.igem.wiki/teams/5813/engineering/3.svg" className="engineering_image_1" />
+                <img
+                  src="https://static.igem.wiki/teams/5813/engineering/3.svg"
+                  className="engineering_image_1"
+                />
               </div>
 
               <div className="notebook-button-container">
                 <a href="/rio-ufrj-brazil/notebook">
                   <img
-                    src="https://static.igem.wiki/teams/5813/engineering/notebook-botao.svg"
+                    src="https://static.igem.wiki/teams/5813/engineering/bot-o-notebook-certo.svg"
                     alt="button"
                     className="button__image"
-                    />
+                  />
                 </a>
               </div>
 
@@ -98,36 +110,44 @@ export function Engineering() {
                 Cycle 2.2 - Improvement Modeling of Chimeric Proteins
               </h2>
 
-              <img src="https://static.igem.wiki/teams/5813/engineering/4.svg" className="engineering_image_1"/>
+              <img
+                src="https://static.igem.wiki/teams/5813/engineering/4.svg"
+                className="engineering_image_1"
+              />
               <div className="notebook-button-container">
                 <a href="/rio-ufrj-brazil/model">
                   <img
-                    src="https://static.igem.wiki/teams/5813/engineering/model-botao.svg"
+                    src="https://static.igem.wiki/teams/5813/engineering/model-bot-o-certo.svg"
                     alt="button"
                     className="button__image"
-                    />
+                  />
                 </a>
                 <h2 className="paragraph__education" id="youth">
                   Cycle 2.3: Optimized selection of epitopes.
                 </h2>
 
-                <img src="https://static.igem.wiki/teams/5813/engineering/5.svg" className="engineering_image_1"/>
+                <img
+                  src="https://static.igem.wiki/teams/5813/engineering/5.svg"
+                  className="engineering_image_1"
+                />
               </div>
               <h2 className="paragraph__education" id="youth">
                 Cycle 2.4 - Optimized selection of epitopes.
               </h2>
 
-              <img src="https://static.igem.wiki/teams/5813/engineering/6.svg" className="engineering_image_1"/>
+              <img
+                src="https://static.igem.wiki/teams/5813/engineering/6.svg"
+                className="engineering_image_1"
+              />
               <div className="notebook-button-container">
                 <a href="/rio-ufrj-brazil/software">
                   <img
-                    src="https://static.igem.wiki/teams/5813/engineering/software-botao.svg"
+                    src="https://static.igem.wiki/teams/5813/engineering/spftware-bot-o-certo.svg"
                     alt="button"
                     className="button__image"
-                    />
+                  />
                 </a>
               </div>
-                     
             </div>
           </div>
         </article>

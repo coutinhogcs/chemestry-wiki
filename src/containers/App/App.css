@@ -1683,3 +1683,11 @@ li {
 .image_grid {
   width: 90%;
 }
+.chickme_mascote{
+  width: 60%;
+  align-self: center;
+}
+.chickme_fluxograma{
+  width: 60%;
+  align-self: left;
+}

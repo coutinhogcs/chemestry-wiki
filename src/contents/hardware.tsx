@@ -141,7 +141,9 @@ export function Hardware() {
               measurement, calculating the average to reduce noise and increase
               stability of the signal detected by the sensor.
             </p>
-            <img src="#" alt="imagem aqui!" />
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/pTsppcW-zlI?si=dMTYfHyMnmj-m3UQ" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen className="youtube_video"></iframe>
+            <a href="https://gitlab.igem.org/anapaulagoulart/diagcolor" className="text_ancor" style={{paddingBottom:"10px", paddingTop:"10px"}}>Access our code: https://gitlab.igem.org/anapaulagoulart/diagcolor</a>
+            <a href="https://www.tinkercad.com/things/1HNptOQlCHx-diagcolor-igem-2025?sharecode=-tgOXxk4s5sr6Z29iahW-5Q8ZevXveXA2R4oh_MDbMM" className="text_ancor" style={{alignSelf:"center", wordBreak: "break-word", paddingBottom:"10px"}}>Access our TinkerCard project: https://www.tinkercad.com/things/1HNptOQlCHx-diagcolor-igem-2025?sharecode=-tgOXxk4s5sr6Z29iahW-5Q8ZevXveXA2R4oh_MDbMM</a>
           </div>
 
           <div className="image__tag">

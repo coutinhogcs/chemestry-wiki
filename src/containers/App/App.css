@@ -139,23 +139,25 @@ body {
 
 /* FIM DO PRIMEIRO CONTAINER */
 
-.grid_container_map{
+.grid_container_map {
   padding: 2%;
   background-color: #587e5a;
   display: grid;
   grid-template-columns: 1fr 1fr;
   padding: 2%;
 }
-.section_1{
+
+.section_1 {
   padding-right: 45%;
   padding-left: 5%;
   padding-top: 10%;
 }
 
-.section_2{
-   display: flex;
+.section_2 {
+  display: flex;
   justify-content: flex-end;
 }
+
 .second__component__text {
   font-family: 'Urbanist', sans-serif;
   font-size: 3rem;
@@ -164,7 +166,7 @@ body {
 }
 
 .image__component_brasil {
-  width:50%;
+  width: 50%;
   margin-left: auto;
 }
 
@@ -223,10 +225,12 @@ body {
   width: 100%;
   background-color: var(--third-color);
 }
-.among_container h1{
+
+.among_container h1 {
   margin: 0;
   padding-bottom: 5%;
 }
+
 .among__text {
   padding-left: 2%;
   font-family: var(--second-family);
@@ -333,32 +337,37 @@ body {
   background-color: var(--third-color);
 }
 
-.hands_up_container{
+.hands_up_container {
   width: 70%;
   padding-top: 30%;
 }
-.hand_up{
+
+.hand_up {
   width: 100%;
 }
-.hands_douwn_container{
+
+.hands_douwn_container {
   width: 70%;
 }
-.teste{
+
+.teste {
   width: 60%;
   padding-top: 5%;
   padding-bottom: 10%;
 }
-.moleculas-lado-a-lado{
+
+.moleculas-lado-a-lado {
   width: 100%;
   display: flex;
   flex-direction: column;
   gap: 30px;
 }
-.molecula-parte-1{
+
+.molecula-parte-1 {
   width: 100%;
 }
 
-.molecula-parte-2{
+.molecula-parte-2 {
   width: 100%;
 }
 
@@ -498,26 +507,31 @@ body {
 .last__image {
   width: 70%;
 }
-.center_ancor{
+
+.center_ancor {
   align-self: center;
 }
-.button_container_education{
+
+.button_container_education {
   width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
 }
+
 .button__image {
   width: 80%;
   margin-top: 1%;
   padding-left: 1%;
   transition: transform 0.3s ease;
 }
+
 .button__image:hover {
   transform: scale(1.1);
   /* aumenta 10% */
 }
-.button__image_book{
+
+.button__image_book {
   width: 50%;
   margin-top: 1%;
   padding-left: 1%;
@@ -525,6 +539,7 @@ body {
   transition: transform 0.3s ease;
   align-self: center;
 }
+
 .button__image_book:hover {
   transform: scale(1.1);
   /* aumenta 10% */
@@ -940,19 +955,27 @@ body {
 
 
 @media(max-width: 768px) {
-  .cards__group{
+  .image__tag {
+    max-width: 100%;
+  }
+
+  .cards__group {
     flex-direction: column;
     width: 100%;
     align-items: center;
     justify-content: center;
     padding: 10px 20%;
   }
-  .image__seven__component{
+
+  .image__seven__component {
     width: 50%;
     margin-left: 80px;
   }
-  .reference_text{
+
+  .reference_text {
     font-size: 0.5rem;
+    word-break: break-word;
+
   }
 
   .title__education {
@@ -1071,10 +1094,27 @@ body {
     align-items: center;
     gap: 10px;
   }
-.sidebar_container{
-  width: 100%;
-}
+
+  .sidebar_container {
+    width: 100%;
+  }
+
+  .text_ancor {
+    font-size: 0.1rem;
+    display: block;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+
+  .content__grid {
+    padding-right: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
   .sidebar {
+    display: none;
     width: 10em;
     padding-right: 10px;
     margin-right: 10px;
@@ -1108,12 +1148,14 @@ body {
     font-size: 1.2rem;
   }
 
-  .h4_text{
+  .h4_text {
     font-size: 1.1rem;
   }
 
   .subparagrath {
     font-size: 0.9em;
+    word-break: break-word;
+
   }
 
   .container_model {
@@ -1129,10 +1171,19 @@ body {
     text-align: justify;
   }
 
+  .subtitle__text__educational {
+    font-size: 0.8em;
+  }
+
+  .grid_container {
+    display: flex;
+    flex-direction: column;
+  }
 
 }
 
 .table-container {
+  width: 100%;
   padding: 20px;
 }
 
@@ -1383,6 +1434,12 @@ li {
 
 .text_ancor {
   color: #1F7559;
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+.youtube_video {
+  align-self: center;
 }
 
 .equacao_image {
@@ -1546,10 +1603,12 @@ li {
 .protocols_banner_container {
   width: 100%;
 }
-.container_protocols{
+
+.container_protocols {
   padding-left: 1.5%;
   padding-right: 1.5%;
 }
+
 .protocols_banner {
   width: 100%;
 }
@@ -1708,11 +1767,13 @@ li {
 .image_grid {
   width: 90%;
 }
-.chickme_mascote{
+
+.chickme_mascote {
   width: 60%;
   align-self: center;
 }
-.chickme_fluxograma{
+
+.chickme_fluxograma {
   width: 60%;
   align-self: left;
 }
@@ -1733,7 +1794,8 @@ li {
     z-index: 1000;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
   }
-    .navbar-collapse-white .dropdown-menu,
+
+  .navbar-collapse-white .dropdown-menu,
   .navbar-collapse-white li {
     border: none !important;
     box-shadow: none !important;

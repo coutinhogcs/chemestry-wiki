@@ -10,17 +10,6 @@ export function Notebook() {
         />
       </div>
       <div className="image__tag">
-        <Accordion title="Western blot for recognition and analysis of proteins">
-          <iframe
-            src="https://static.igem.wiki/teams/5813/notebook/notebooks-wb.pdf"
-            width="100%"
-            height="1000px"
-            style={{ border: "none" }}
-            title="Western blot for recognition and analysis of proteins"
-          ></iframe>
-        </Accordion>
-      </div>
-      <div className="image__tag">
         <Accordion title="Bioinformatics analysis of DME protein">
           <iframe
             src="https://static.igem.wiki/teams/5813/notebook/notebook-bioinformatica-dme-2025.pdf"
@@ -31,6 +20,29 @@ export function Notebook() {
           ></iframe>
         </Accordion>
       </div>
+      <div className="image__tag">
+        <Accordion title="Bioinformatics analysis of ZME protein">
+          <iframe
+            src="https://static.igem.wiki/teams/5813/notebook/bioinformatics-zme.pdf"
+            width="100%"
+            height="1000px"
+            style={{ border: "none" }}
+            title="Bioinformatics analysis of ZME protein"
+          ></iframe>
+        </Accordion>
+      </div>
+      <div className="image__tag">
+        <Accordion title="Western blot for recognition and analysis of proteins">
+          <iframe
+            src="https://static.igem.wiki/teams/5813/notebook/notebooks-wb.pdf"
+            width="100%"
+            height="1000px"
+            style={{ border: "none" }}
+            title="Western blot for recognition and analysis of proteins"
+          ></iframe>
+        </Accordion>
+      </div>
+
       <div className="image__tag">
         <Accordion title="ELISA analysis of DME protein">
           <iframe

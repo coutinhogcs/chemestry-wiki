@@ -276,15 +276,15 @@ export function HumanPractices() {
                   />
                 </div>
                 <div className="image__tag">
-                <p className="subparagrath">
-                  Regarding diagnosis, 53.3% of respondents reported having
-                  faced difficulties, such as uncertainty in diagnosis or lack
-                  of precise options, and 66.7% had already experienced or
-                  witnessed complications resulting from false diagnoses. This
-                  fragility is compounded by the fact that only 20% stated they
-                  knew how to differentiate the symptoms of dengue, Zika, and
-                  chikungunya, as also reported by healthcare professionals.
-                </p>
+                  <p className="subparagrath">
+                    Regarding diagnosis, 53.3% of respondents reported having
+                    faced difficulties, such as uncertainty in diagnosis or lack
+                    of precise options, and 66.7% had already experienced or
+                    witnessed complications resulting from false diagnoses. This
+                    fragility is compounded by the fact that only 20% stated they
+                    knew how to differentiate the symptoms of dengue, Zika, and
+                    chikungunya, as also reported by healthcare professionals.
+                  </p>
                   <img
                     src="https://static.igem.wiki/teams/5813/humanpratice/figura-5.svg"
                     alt="image 5"
@@ -340,6 +340,9 @@ export function HumanPractices() {
                   the problems they faced, the possible changes that could be
                   made, and to disseminate knowledge on the subject.
                 </p>
+                <h1 className="spreading__container__text">
+                  Experience of patient with Zika
+                </h1>
                 <div className="practices__banner">
                   <img
                     src="https://static.igem.wiki/teams/5813/humanpratice/image-7.webp"
@@ -396,6 +399,33 @@ export function HumanPractices() {
                     bio-inputs and more effective public policies.
                   </p>
                 </div>
+                <div className="practices__banner">
+                  <img
+                    src="https://static.igem.wiki/teams/5813/humanpratice/figura-8.svg"
+                    alt="image 7"
+                    className="image_7"
+                  />
+                  <p className="description_text">
+                    The patient Luciane Medeiros, 47 years old, a special education teacher, contracted Zika at the age of 38, and her experience reveals important challenges that are still present in the diagnosis of arboviruses in Brazil.
+                  </p>
+                  <p className="text_suport">
+                    Her first symptoms were red rashes on her body accompanied by itching, which quickly progressed to severe joint pain that compromised hand mobility and made walking difficult.
+                    When seeking medical care at the onset of symptoms, Luciane encountered unpreparedness among healthcare professionals, reflecting the limited familiarity with the disease at that time. She was initially diagnosed with a possible food poisoning case and, during a second consultation, received a presumptive diagnosis of dengue—illustrating the recurring difficulty faced by the healthcare system in distinguishing between arboviruses. She received a positive result for Zika only after undergoing a serological test.
+
+                  </p>
+                  <p className="text_suport">
+                    Even after the acute phase, Luciane reported chronic symptoms, such as intense joint pain and numbness in her hands—a manifestation that reinforces the need for long-term follow-up in Zika cases and demonstrates how arboviruses can leave persistent sequelae.
+                  </p>
+                  <p className="text_suport">
+                    Regarding her perception of diagnostic testing, the patient emphasized that speed is the most important factor, as it enables early initiation of appropriate treatment. This perspective aligns with the current reality of the Brazilian healthcare system, where delays in laboratory confirmation can compromise both medical management and epidemiological surveillance.
+                  </p>
+                  <p className="text_suport">
+                    As the disease progressed, the social impact was significant: Luciane required three days off work but returned with mobility limitations, facing difficulties in her daily routine. This account highlights how late or inaccurate diagnosis can affect not only patients’ health but also their professional and family lives.
+                  </p>
+                  <p className="text_suport">
+                    In her final message to researchers, Luciane stressed the relevance of science and innovation in addressing arboviruses: “You are essential to our existence. Keep seeking new ways to help our lives—thank you!”
+                  </p>
+                </div>
               </div>
               <div className="step__container">
                 <h1 className="spreading__container__text">
@@ -403,9 +433,9 @@ export function HumanPractices() {
                 </h1>
                 <div className="practices__banner">
                   <img
-                    src="https://static.igem.wiki/teams/5813/humanpratice/figura-10.svg"
+                    src="https://static.igem.wiki/teams/5813/humanpratice/figura-9.svg"
                     alt="image 7"
-                    className="image_7"
+                    className="figura_10"
                   />
                   <p className="description_text">
                     The case of Danilo Ventilari, 23 years old, a marketing
@@ -449,7 +479,7 @@ export function HumanPractices() {
                 </h1>
                 <div className="practices__banner">
                   <img
-                    src="https://static.igem.wiki/teams/5813/humanpratice/image-7.webp"
+                    src="https://static.igem.wiki/teams/5813/humanpratice/figura-10.svg"
                     alt="image 7"
                     className="image_7"
                   />
@@ -512,7 +542,7 @@ export function HumanPractices() {
                   society, aligning with the principles of accessibility, social
                   responsibility, and sustainable development.
                 </p>
-                <img src="#" alt="image 10" />
+                {/* <img src="#" alt="image 10" /> */}
               </div>
             </Accordion>
           </div>
@@ -595,8 +625,8 @@ export function HumanPractices() {
               through three important process stages:
             </p>
             <div className="accordion__list">
-              <ol>
-                <li>What did we hear?</li>
+              <ol className="subparagrath">
+                <li className="subparagrath">What did we hear?</li>
                 <li>How did we reflect?</li>
                 <li>How did we change the project?</li>
               </ol>
@@ -638,10 +668,10 @@ export function HumanPractices() {
                   <p className="description_text_suport">
                     Who was interviewed?
                   </p>
-                  <ol>
+                  <ol className="text-list">
                     <li>Delays in diagnosis:</li>
                     <p>
-                      <ol type="a">
+                      <ol type="a" >
                         <li>
                           In small towns, such as Porto Walter, sample
                           collection for arboviruses takes place only once a
@@ -739,7 +769,7 @@ export function HumanPractices() {
                     Based on Shana's insights, we made the following adjustments
                     and reflections:
                   </p>
-                  <ul>
+                  <ul className="text-list">
                     <li>
                       <strong
                         style={{
@@ -924,7 +954,7 @@ export function HumanPractices() {
               <div className="step__container">
                 <div className="practices__banner">
                   <img
-                    src="https://static.igem.wiki/teams/5813/humanpratice/image-14.webp"
+                    src="https://static.igem.wiki/teams/5813/humanpratice/figura-13.svg"
                     alt="image 14"
                     className="image_14"
                   />
@@ -1004,7 +1034,7 @@ export function HumanPractices() {
               <div className="step__container">
                 <div className="practices__banner">
                   <img
-                    src="https://static.igem.wiki/teams/5813/humanpratice/image-15.webp"
+                    src="https://static.igem.wiki/teams/5813/humanpratice/figura-14.svg"
                     alt="image 15"
                     className="image_15"
                   />
@@ -1219,7 +1249,7 @@ export function HumanPractices() {
               alt="image 16"
               className="image_16"
             /> */}
-            <iframe src="https://static.igem.wiki/teams/5813/humanpratice/riw-diagsyn-20250812-095526-0000-pptx.pdf" style={{border: "0", width:"100%", height:"800px"}} ></iframe>
+            <iframe src="https://static.igem.wiki/teams/5813/humanpratice/riw-diagsyn-20250812-095526-0000-pptx.pdf" style={{ border: "0", width: "100%", height: "800px" }} ></iframe>
             <p className="subparagrath">
               Since we would be speaking with people of different ages and
               knowledge backgrounds, we decided to create a game to promote this

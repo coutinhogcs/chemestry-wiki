@@ -1132,10 +1132,9 @@ body {
   }
 
   .accordion__title {
-    font-size: 0.9rem;
-    height: 20px;
+    font-size: 0.7rem;
+    height: 25px;
     display: flex;
-    justify-content: center;
     align-items: center;
     border-radius: 8px;
   }
@@ -1178,6 +1177,26 @@ body {
   .grid_container {
     display: flex;
     flex-direction: column;
+  }
+
+  .accordion__list li{
+    font-size: 0.7em;
+  }
+
+  .spreading__container__text{
+    font-size: 1rem;
+  }
+
+
+  .text_suport{
+    font-size: 0.9rem;
+  }
+  .description_text_suport{
+    font-size: 1.2rem;
+  }
+
+  .description_text{
+    font-size: 1rem;
   }
 
 }
@@ -1331,8 +1350,11 @@ tbody td {
 
 .image_7 {
   border-radius: 1em;
+  width: 100%;
 }
-
+.figura_10{
+  width: 100%;
+}
 .accordion__list {
   width: 100%;
   font-family: var(--first-family);
@@ -1841,4 +1863,14 @@ li {
 }
 .gif_chickme_3{
   width: 100%;
+}
+
+.text-list {
+  font-size: 1.5rem; /* tamanho padrão para desktop */
+}
+
+@media (max-width: 600px) {
+  .text-list {
+    font-size: 0.8rem; /* tamanho menor para celular */
+  }
 }

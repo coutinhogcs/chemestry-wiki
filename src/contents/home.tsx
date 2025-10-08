@@ -214,7 +214,7 @@ export function Home() {
             />
           </a>
         </section>
-        <iframe title="Rio-UFRJ-Brazil: The Powerful Tests - OsirisRioUFRJ (2025) - Project Promotion [English]" src="https://video.igem.org/videos/embed/eg9GPYdcRfMms1z1SqiZ1w" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms" style={{ border: "0px;", width: "50%", height: "500px", paddingBottom: "50px" }}></iframe>
+        <div className="promo_video_container"><iframe title="Rio-UFRJ-Brazil: The Powerful Tests - OsirisRioUFRJ (2025) - Project Promotion [English]" src="https://video.igem.org/videos/embed/eg9GPYdcRfMms1z1SqiZ1w" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms" className="promo_video"></iframe></div>
       </div>
       <div className="line"></div>
     </main>

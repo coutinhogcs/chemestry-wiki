@@ -23,7 +23,7 @@ export function Description() {
               >
                 Spreading of arboviruses
               </h1>
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 Global climate change is an undeniable modern reality,
                 profoundly impacting the environment and, by extension, One
                 Health—the interconnected health of people, animals, and our
@@ -54,7 +54,7 @@ export function Description() {
               >
                 Arboviruses and travelers
               </h1>
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 According to the European Centre for Disease Prevention and
                 Control (ECDC), there are typically several thousand imported
                 dengue cases reported annually in the European Union and
@@ -67,7 +67,7 @@ export function Description() {
                 excruciating joint pain while working tirelessly on a research
                 mission in the heart of the Amazon.
               </p>
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 The initial diagnosis at the rudimentary mission infirmary was
                 Dengue, a common verdict in the region. However, despite
                 treatment, her condition didn't improve. Weeks later, back at
@@ -75,7 +75,7 @@ export function Description() {
                 analysis was needed to discard Zika as it can cause serious
                 problems to the baby, as she was pregnant.{" "}
               </p>
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 The delayed diagnosis not only postponed her treatment but
                 plunged her into profound anxiety and uncertainty regarding her
                 baby's health, laying bare the tragic reality that diagnostic
@@ -89,7 +89,7 @@ export function Description() {
               >
                 Current diagnostic tests
               </h1>
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 Currently, viral detection relies on molecular assays (for the
                 acute phase) that detect the viral RNA in the bloodstream and
                 serological assays (for the convalescent phase) that recognize
@@ -100,7 +100,7 @@ export function Description() {
                 are produced and begin to predominate in the plasma between 5 to
                 10 days after infection onset.{" "}
               </p>
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 However, diagnosis is challenging due to the genetic similarity
                 among Zika (ZIKV), Dengue (DENV), and Chikungunya (CHKV), which
                 causes similar symptoms (fever, muscle pain) and leads to
@@ -117,7 +117,7 @@ export function Description() {
               <h1 className="spreading__container__text" id="our__solution">
                 Our solution
               </h1>
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 With the aim of reducing cross-reactivity in serological tests
                 and achieving more reliable results, a first{" "}
                 <strong>DiagSyn</strong> test was developed in the 2021 iGEM by
@@ -128,7 +128,7 @@ export function Description() {
                 is their ability to recognize specific viral sequences called
                 epitopes, in order to produce antibodies against them.{" "}
               </p>
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 Particularly, we used linear epitopes from NS1 and envelope
                 proteins which are more antigenic. Through a DBTL cycle, which
                 included a) design of the proteins, b) its expression and c)
@@ -144,7 +144,7 @@ export function Description() {
                 build a multiepitope protein using an array of different
                 linkers.{" "}
               </p>
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 The derived proteins with the best physicochemical properties,
                 structure, and molecular dynamics have been selected. Two Dengue
                 proteins (DEME1 and DEME2) were selected. We have also increased
@@ -156,11 +156,11 @@ export function Description() {
                 arboviruses. In this project, we have brought DiagSyn to a next
                 level, <strong>DiagSyn2.0!.</strong>
               </p>
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 The tool we have created can be used by any iGEM team to build
                 novel synthetic proteins to be used for diagnostic tests.
               </p>
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 We also successfully developed a board game and a opsonization
                 game as educational tools to raise dengue fever awareness,
                 between adults and children. Being aware of the burden of
@@ -186,19 +186,19 @@ export function Description() {
                 />
               </a>
               <h1 className="spreading__container__text">References</h1>
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 TAY, Matthew Zirui; WIEHE, Kevin; POLLARA, Justin.
                 Antibody-dependent cellular phagocytosis in antiviral immune
                 responses. <strong>Frontiers in immunology</strong>, v. 10, p.
                 332, 2019.
               </p>
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 <strong>World Health Organization</strong>. Handbook for
                 clinical management of dengue. Geneva: WHO; 2012. YE, Jing et
                 al. Immune evasion strategies of flaviviruses. Vaccine, v. 31,
                 n. 3, p. 461-471, 2013.
               </p>
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 ZHANG, Xingcui et al. Structure and function of capsid protein
                 in flavivirus infection and its applications in the development
                 of vaccines and therapeutics.{" "}

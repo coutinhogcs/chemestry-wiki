@@ -54,7 +54,7 @@ export function Education() {
                 <ul className="subtitle__text__educational">
                   <li>Biology Workshop - Escola Municipal Machado de Assis</li>
                 </ul>
-                <p className="spreading__container__paragraph">
+                <p className="subparagrath">
                   On August 18th, we visited this school and we had the
                   opportunity to reach a community with greater social
                   vulnerability in our city, composed mainly of children aged
@@ -70,7 +70,7 @@ export function Education() {
                   alt="palestra"
                   className="palestra__image"
                 />
-                <p className="spreading__container__paragraph">
+                <p className="subparagrath">
                   Before each event, we create a dialogue with the teachers. We
                   ask the professors about the childrens background knowledge to
                   have a starting point. We realized that many of them did not
@@ -79,7 +79,7 @@ export function Education() {
                   itself or how dengue is transmitted. With this in mind, we
                   designed an introductory lesson.
                 </p>
-                <p className="spreading__container__paragraph">
+                <p className="subparagrath">
                   The activity began in a classroom giving the students a simple
                   explanation about DNA, showing how scientists use this
                   knowledge to understand and even modify cells for health
@@ -87,7 +87,7 @@ export function Education() {
                   discussed its symptoms, methods of prevention, and the role of
                   science in combating arboviruses.
                 </p>
-                <p className="spreading__container__paragraph">
+                <p className="subparagrath">
                   Following the introduction, we carried out three interactive
                   workshops:
                 </p>
@@ -99,7 +99,7 @@ export function Education() {
                     alt="dna funcional"
                     className="palestra__image"
                   />
-                  <p className="spreading__container__paragraph">
+                  <p className="subparagrath">
                     To reinforce the concept of DNA replication, we revisited
                     the topic of nitrogenous bases and designed an activity in
                     which the children acted as real DNA polymerases. They
@@ -129,7 +129,7 @@ export function Education() {
                     alt="corpo"
                     className="palestra__image"
                   />
-                  <p className="spreading__container__paragraph">
+                  <p className="subparagrath">
                     In this game, we aim to teach the students how we defend
                     ourselves against a viral infection. After this conversation
                     the students play target shooting. The target was a
@@ -160,7 +160,7 @@ export function Education() {
                   </p>
                 </Accordion>
                 <Accordion title="BioSyn Drawing">
-                  <p className="spreading__container__paragraph">
+                  <p className="subparagrath">
                     With the aim to reinforce what they had learned, children
                     were encouraged to explore their artistic side by coloring
                     images related to synthetic biology and dengue. They took
@@ -192,7 +192,7 @@ export function Education() {
                 >
                   Impact of our activities
                 </ul>
-                <p className="spreading__container__paragraph">
+                <p className="subparagrath">
                   In this school, we reached 112 children from 10 to 15 years
                   old. We measured the impact of our activity by analyzing short
                   questionnaires answered by the students. Almost 97% of
@@ -215,7 +215,7 @@ export function Education() {
                   className="palestra__image"
                 />
                 <p
-                  className="spreading__container__paragraph"
+                  className="subparagrath"
                   style={{
                     marginTop: "20px",
                     marginBottom: "20px",
@@ -246,7 +246,7 @@ export function Education() {
                     marginBottom: "15px" /* Valor para o espaçamento abaixo */,
                   }}
                 />
-                <p className="spreading__container__paragraph">
+                <p className="subparagrath">
                   On May 31st, we went to Espaço Ciência Viva (ECV), an
                   interactive science center open to the public of all ages,
                   transforming science into something accessible. This year, the
@@ -256,7 +256,7 @@ export function Education() {
                   showing in a playful way how proper nutrition can support the
                   recovery of patients with dengue.
                 </p>
-                <p className="spreading__container__paragraph">
+                <p className="subparagrath">
                   The game encouraged participants to match the symptoms of the
                   disease with the recommended foods for each case, turning
                   complex information into a hands-on experience Children
@@ -267,7 +267,7 @@ export function Education() {
                   highlighted how playfulness can be a powerful tool in
                   education, especially for younger audiences.
                 </p>
-                <p className="spreading__container__paragraph">
+                <p className="subparagrath">
                   From the feedback we received, we also realized that the cards
                   contained too much text, which sometimes distracted from the
                   main goal. To improve the educational value, we simplified the
@@ -300,7 +300,7 @@ export function Education() {
               <h2 className="spreading__container__text" id="youth">
                 2. Youth and University Students
               </h2>
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 For youth and university students, some concepts of biology and
                 genetics are already well established. However, we noticed that
                 synthetic biology is still not widely known at our university,
@@ -316,7 +316,7 @@ export function Education() {
               <ul className="subtitle__text__educational">
                 <li>Synthetic Biology Course - IBQM/UFRJ Summer Program</li>
               </ul>
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 From February 18th to 21st, during two weeks at the Summer
                 Course of the Institute of Medical Biochemistry (IBQM/UFRJ), we
                 offered an immersive synthetic biology short course for 8
@@ -332,7 +332,7 @@ export function Education() {
                 alt="palestra"
                 className="palestra__image"
               />
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 In addition, throughout these two weeks, they developed a mini
                 iGEM-style project, where they had to propose solutions to a
                 local problem with global impact. The students presented two
@@ -393,7 +393,7 @@ export function Education() {
               <ul className="subtitle__text__educational">
                 <li>Presentation at Biomedicine Week</li>
               </ul>
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 During UFRJ Biomedicine Week, on July 28th, we had the
                 opportunity to introduce synthetic biology to around 200 people.
                 The chosen theme, “Careers of the Future: The Biomedical
@@ -401,7 +401,7 @@ export function Education() {
                 this emerging field opens new professional and scientific
                 opportunities for biomedical students.
               </p>
-              <p className="spreading__container__paragraph">
+              <p className="subparagrath">
                 Throughout the presentation, we clearly and accessibly explained
                 what synthetic biology is, its main potential applications, and
                 how a biomedical scientist can engage in this field. This moment
@@ -420,7 +420,7 @@ export function Education() {
                 <li>Workshop and Presentation at Biotechnology Symposium</li>
               </ul>
               <Accordion title="Workshop">
-                <p className="spreading__container__paragraph">
+                <p className="subparagrath">
                   SimpBiotec (UFRJ Biotechnology Symposium) is an annual event
                   that brings together students and researchers from across
                   Brazil to discuss advances in biotechnology over the course of
@@ -434,7 +434,7 @@ export function Education() {
                   alt="palestra__image"
                   className="palestra__image"
                 />
-                <p className="spreading__container__paragraph">
+                <p className="subparagrath">
                   Before starting the workshop, we applied a short questionnaire
                   to guide us on how to approach the explanations. The same
                   questionnaire was applied again at the end to evaluate whether
@@ -450,7 +450,7 @@ export function Education() {
                   alt="palestra__image"
                   className="palestra__image"
                 />
-                <p className="spreading__container__paragraph">
+                <p className="subparagrath">
                   We also noticed that many students were not familiar with some
                   basic concepts, such as RBS, restriction sites, and promoters.
                   Therefore, we dedicated the beginning of the course to
@@ -464,7 +464,7 @@ export function Education() {
                   alt="palestra__image"
                   className="palestra__image"
                 />
-                <p className="spreading__container__paragraph">
+                <p className="subparagrath">
                   During the practical session, we introduced the participants
                   to Benchling, a digital platform for molecular biology design
                   and data management. Before the workshop, 86.7% of the
@@ -476,7 +476,7 @@ export function Education() {
                   alt="palestra__image"
                   className="palestra__image"
                 />
-                <p className="spreading__container__paragraph">
+                <p className="subparagrath">
                   After the activity, we asked the students to rate their
                   understanding of Benchling on a scale from 1 to 5. The
                   majority of responses were 4 and 5, showing that most
@@ -488,7 +488,7 @@ export function Education() {
                   alt="palestra__image"
                   className="palestra__image"
                 />
-                <p className="spreading__container__paragraph">
+                <p className="subparagrath">
                   In addition, we presented the concept of protein structure
                   prediction using AlphaFold. At the end of the activity, 100%
                   of the students affirmed that they understood how the
@@ -497,7 +497,7 @@ export function Education() {
                 </p>
               </Accordion>
               <Accordion title="Presentation">
-                <p className="spreading__container__paragraph">
+                <p className="subparagrath">
                   At the same event, we delivered the talk “From Emerging
                   Viruses to Synthetic Biology – Innovations at the Frontiers of
                   Virology.” We discussed how climate change has increased the
@@ -515,7 +515,7 @@ export function Education() {
               Contribution to the Brazilian Synthetic Biology Olympiad (OBBS)
             </li>
           </ul>
-          <p className="spreading__container__paragraph">
+          <p className="subparagrath">
             As part of our commitment to expanding synthetic biology education
             to younger students, we contributed three questions to the second
             phase of the Brazilian Synthetic Biology Olympiad (OBBS). This
@@ -528,7 +528,7 @@ export function Education() {
             edition and help shape the educational experience of thousands of
             students across the country.
           </p>
-          <p className="spreading__container__paragraph">
+          <p className="subparagrath">
             Since the second phase of the competition is scheduled for October
             6th and 13th, 2025, we cannot make our questions available here on
             the wiki. However, you can visit their official website to access
@@ -542,7 +542,7 @@ export function Education() {
           >
             3. Community and General Public
           </h2>
-          <p className="spreading__container__paragraph">
+          <p className="subparagrath">
             Our commitment to community engagement goes beyond the laboratory.
             We believe that science should be accessible, inclusive, and capable
             of transforming everyday life. With this in mind, we developed
@@ -557,14 +557,14 @@ export function Education() {
               Week)– Interactive Activity to Teach Arboviruses and Epidemics
             </li>
           </ul>
-          <p className="spreading__container__paragraph">
+          <p className="subparagrath">
             In this game, we turned learning into an experience. Inspired by the
             game Pandemic, we created a playful activity to teach about
             arboviruses and epidemics, allowing participants to understand
             disease spread, containment strategies, and the importance of rapid
             diagnosis.
           </p>{" "}
-          <p className="spreading__container__paragraph">
+          <p className="subparagrath">
             During Rio Innovation Week, on August 12th, the world’s largest
             technology and innovation conference, the game engaged a diverse
             audience, promoting critical thinking, collaboration, and active
@@ -616,7 +616,7 @@ export function Education() {
           <ul className="subtitle__text__educational">
             <li>Recipe Book Distribution</li>
           </ul>
-          <p className="spreading__container__paragraph">
+          <p className="subparagrath">
             Intending to bring science and health closer to people’s daily
             lives, we reached the Nutrition Department of our University for
             advice. Together with Prof. Denise Bouts, a renowned nutrition
@@ -627,7 +627,7 @@ export function Education() {
             the ingredients was selected based on their properties and explained
             throughout the book.
           </p>{" "}
-          <p className="spreading__container__paragraph">
+          <p className="subparagrath">
             To expand its reach, we planned the distribution of flyers with QR
             codes placed in front of the Clementino Fraga Filho University
             Hospital. In addition to promoting the recipe book on our social
@@ -639,7 +639,7 @@ export function Education() {
             alt="palestra"
             className="palestra__image"
           />
-          <p className="spreading__container__paragraph">
+          <p className="subparagrath">
             This initiative reflects our goal of transforming scientific
             knowledge into something practical, useful, and inclusive, extending
             beyond the university walls and directly impacting people’s lives.
@@ -661,14 +661,14 @@ export function Education() {
           <ul className="subtitle__text__educational">
             <li>Social Media</li>
           </ul>
-          <p className="spreading__container__paragraph">
+          <p className="subparagrath">
             Through our digital platforms, we continuously promote scientific
             outreach, expanding the reach of our activities and making content
             accessible to a wide audience. By sharing updates, highlights, and
             educational materials from our events, we engage the community,
             foster curiosity, and bring science closer to people’s daily lives.
           </p>{" "}
-          <p className="spreading__container__paragraph">
+          <p className="subparagrath">
             Our main platform is Instagram, where we currently have 1,875
             followers. In August alone, our posts reached nearly 13,000 views,
             with 51.2% coming from non-followers. These numbers demonstrate that
@@ -689,7 +689,7 @@ export function Education() {
           <ul className="subtitle__text__educational">
             <li>Presentation at Brazilian Congress of Synthetic Biology</li>
           </ul>
-          <p className="spreading__container__paragraph">
+          <p className="subparagrath">
             The CBBS (Brazilian Congress of Synthetic Biology) is the main
             scientific event in Brazil dedicated to synthetic biology, bringing
             together students, researchers, and professionals in the field. On
@@ -707,7 +707,7 @@ export function Education() {
           <ul className="subtitle__text__educational">
             <li>Rio Innovation Week (RIW)</li>
           </ul>
-          <p className="spreading__container__paragraph">
+          <p className="subparagrath">
             Rio Innovation Week (RIW) is one of the largest innovation and
             technology events in Latin America, connecting startups, companies,
             universities, and investors. During the 2025 edition, we had the
@@ -716,24 +716,19 @@ export function Education() {
             diagnostic solutions for arboviruses. This participation took our
             work beyond academia, engaging entrepreneurs, industry
             professionals, and the wider society. As a result our project was
-            published at iG scientific news
-            <a
+            published at iG scientific news <a
               href="https://saude.ig.com.br/2025-08-20/ufrj-desenvolve-teste-inovador-para-diagnostico-de-dengue.html"
               target="_blank"
-              rel="noopener noreferrer"
-            >
+              rel="noopener noreferrer">
               LINK
-            </a>
-            and a biomedical Startup Detechta reached us, with interest in
-            commercializing our DiagSyn kit. Check our Human Practices
-            <a
+            </a> and a biomedical Startup Detechta reached us, with interest in
+            commercializing our DiagSyn kit. Check our Human Practices <a
               href="https://2025.igem.wiki/rio-ufrj-brazil/human-practices"
               target="_blank"
               rel="noopener noreferrer"
             >
               (LINK)
-            </a>
-            page for more information.
+            </a> page for more information.
           </p>
           <img
             src="https://static.igem.wiki/teams/5813/educacional/riw.svg"

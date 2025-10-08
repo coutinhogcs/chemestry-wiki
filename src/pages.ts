@@ -3,7 +3,6 @@ import {
   Contribution,
   Description,
   Engineering,
-  Experiments,
   Home,
   HumanPractices,
   Notebook,
@@ -13,7 +12,6 @@ import {
   Education,
   Entrepreneurship,
   Hardware,
-  Measurement,
   Model,
   Parts,
   Software,
@@ -103,25 +101,11 @@ const Pages: (Page | Folder)[] = [
     name: "Wet Lab",
     folder: [
       {
-        name: "Experiments",
-        title: "Experiments",
-        path: "/experiments",
-        component: Experiments,
-        lead: "Describe the research, experiments, and protocols you used in your project. It is designed to provide sufficient information for other teams to replicate our work.",
-      },
-      {
         name: "Notebook",
         title: "Notebook",
         path: "/notebook",
         component: Notebook,
         lead: "This serves as a chronological record of your team's progress throughout the season. It documents your daily activities, experiments, discussions, and decisions.",
-      },
-      {
-        name: "Measurement",
-        title: "Measurement",
-        path: "/measurement",
-        component: Measurement,
-        lead: "Synthetic Biology needs great measurement approaches for characterizing parts, and efficient new methods for characterizing many parts at once. Describe your measurement approaches on this page.",
       },
       {
         name: "Parts",

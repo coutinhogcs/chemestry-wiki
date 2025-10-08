@@ -797,32 +797,48 @@ export function Model() {
                 </p>
                 <h1 className="subtittle">MOLECULAR DYNAMICS SIMULATION</h1>
                 <p className="subparagrath">
-                  Prior to the simulations, the protein models were analyzed
-                  with respect to their protonation states at pH 7 to ensure
-                  appropriate charge distributions at the PDB2PQR servitor.
-                  Molecular dynamics simulations were then performed using NAMD3
-                  via the Linux Ubuntu terminal, with the simulation workflow
-                  including the following stages: minimization, annealing, NVT
-                  equilibration, NPT equilibration, and production, totaling 150
-                  ns of simulation to DenV, ChikV and Panflavi multiepitope
-                  proteins, and following stages: minimization, annealing, NPT
-                  equilibration, and production, totaling 8.5 ns of simulation
-                  to ZikV multiepitope protein. Simulation input and output
-                  files were prepared and managed using VMD, while structural
-                  analyses were carried out using AmberTools24 and visualized
-                  with GRACE (see protocols page). Analyses included RMSD, RMSF,
-                  SASA, and Rg, to monitor structural stability,
-                  residue-specific flexibility, epitope exposition, and overall
-                  protein compactness, respectively.
+                  Molecular dynamics simulations were performed on the Zika
+                  multiepitope protein for 9.5 ns to assess its structural
+                  stability and flexibility. Alignment of the pre- and post-MD
+                  models revealed a root mean square deviation (RMSD) of
+                  approximately 9 Å (Figure 1), indicating that the protein
+                  underwent conformational adjustments and adopted a more
+                  relaxed, energetically favorable structure. The RMSD
+                  trajectory (Figure 2A) showed an initial rise followed by
+                  partial stabilization around 6 Å, suggesting that the global
+                  fold of the protein is maintained despite local
+                  rearrangements. The radius of gyration (Rg) (figure 2B) showed
+                  an average value of ~26 Å, starting at approximately 18 Å and
+                  decreasing to 16 Å by the end of the simulation. This
+                  reduction indicates that the protein underwent compaction
+                  during the simulation, suggesting the adoption of a more
+                  stable and energetically favorable conformation. After that,
+                  we also analyzed the molecular flexibility through root mean
+                  square fluctuation (RMSF), figure 2C. This analysis was
+                  performed considering all residues of the ZME protein, and it
+                  was observed that most residues displayed RMSF values higher
+                  than 2.0 Å, indicating flexibility of the model. The average
+                  RMSF was 3.29 Å, with peaks above 8.0 Å occurring at the
+                  terminal regions. Such fluctuations at the N- and C-termini
+                  are commonly expected, since terminal residues are less
+                  constrained and often remain unstructured in solution. The
+                  overall flexibility observed suggests that, while the protein
+                  adopts a stable global fold, local mobility may contribute to
+                  the exposure of epitopes, potentially enhancing antigen
+                  recognition and immunogenicity. Solvent Accessible Surface
+                  Area (SASA) analysis revealed that, on average, 10,125 Å² of
+                  the protein surface is accessible to the solvent (figure 4),
+                  figure 2D. This indicates that a substantial portion of the
+                  multiepitope protein is exposed, which is consistent with the
+                  RMSF results showing flexibility in key regions. The
+                  combination of a stable global fold with solvent-exposed
+                  surfaces suggests that the epitopes are accessible for
+                  antibody recognition, supporting the protein’s potential as a
+                  diagnostic probe.
                 </p>
-                <p className="subparagrath">
-                  The simulations and analyses were conducted in collaboration
-                  with the Molecular Modeling and Dynamics Laboratory at the
-                  Institute of Biophysics, from UFRJ, under the supervision of
-                  Professor Dr. Pedro Pascutti.
-                </p>
+
                 <img
-                  src="https://static.igem.wiki/teams/5813/modeling/esquema-image-4.webp"
+                  src="https://static.igem.wiki/teams/5813/modeling/artigo-zme.svg"
                   alt="esquema 4"
                   className="esquema_image_4"
                 />
@@ -1458,15 +1474,20 @@ export function Model() {
                     </p>
                     <div className="gif_chickme_container">
                       <div>
-                        <img src="https://static.igem.wiki/teams/5813/modeling/dme1-ezgif-com-gif-to-webp-converter.webp" alt="git dme1" className="image_1" />
-                        <p className="reference_text">
-                          DME - 1
-                        </p>
+                        <img
+                          src="https://static.igem.wiki/teams/5813/modeling/dme1-ezgif-com-gif-to-webp-converter.webp"
+                          alt="git dme1"
+                          className="image_1"
+                        />
+                        <p className="reference_text">DME - 1</p>
                       </div>
-                      <div><img src="https://static.igem.wiki/teams/5813/modeling/dme2-ezgif-com-gif-to-webp-converter.webp" alt="git dme1" className="image_2" />
-                        <p className="reference_text">
-                          DME - 2
-                        </p>
+                      <div>
+                        <img
+                          src="https://static.igem.wiki/teams/5813/modeling/dme2-ezgif-com-gif-to-webp-converter.webp"
+                          alt="git dme1"
+                          className="image_2"
+                        />
+                        <p className="reference_text">DME - 2</p>
                       </div>
                     </div>
                   </div>
@@ -1632,7 +1653,9 @@ export function Model() {
             </Accordion>
           </div>
           <div>
-            <h1 className="subtittle" id="CHICKME">ChickME</h1>
+            <h1 className="subtittle" id="CHICKME">
+              ChickME
+            </h1>
             <img
               src="https://static.igem.wiki/teams/5813/modeling/mascotes-chickme.svg"
               alt="chickme mascote"
@@ -1711,74 +1734,173 @@ export function Model() {
                   </div>
                   <div className="container_model">
                     <p className="subparagrath">
-                      After the first filtration, key physicochemical parameters that included the instability index, isoelectric point (pI), and GRAVY (Grand Average of Hydropathy) were calculated using the ProtParam tool on the Expasy portal. Epitopes with negative GRAVY values were prioritized to enhance the solubility of the final protein which also can increase the exposure of epitopes to the protein surface.  Finally, the immunogenic potential of the filtered epitopes was predicted with VaxiJen v2.0, applying a threshold score of {'>'} 0.4 for a peptide to be considered a probable antigen.
-                    </p>
-                    <p className="subparagrath">From this process 8 epitopes were selected for the assembly of the CHIKME1 and CHIKME2 models.</p>
-                    <img src="https://static.igem.wiki/teams/5813/modeling/25.svg" alt="table chikme" className="table_chikme" />
-                    <p className="reference_text">
-                      Table 2. CHIKME1 and CHIKME 2 selected epitopes. Filtering of epitopes by PI, gravy index and VaxiJen score.
+                      After the first filtration, key physicochemical parameters
+                      that included the instability index, isoelectric point
+                      (pI), and GRAVY (Grand Average of Hydropathy) were
+                      calculated using the ProtParam tool on the Expasy portal.
+                      Epitopes with negative GRAVY values were prioritized to
+                      enhance the solubility of the final protein which also can
+                      increase the exposure of epitopes to the protein surface.
+                      Finally, the immunogenic potential of the filtered
+                      epitopes was predicted with VaxiJen v2.0, applying a
+                      threshold score of {">"} 0.4 for a peptide to be
+                      considered a probable antigen.
                     </p>
                     <p className="subparagrath">
-                      For CHIKME3, in addition to the immunogenic potential prediction performed by VaxiJen v2.0, it was also implemented the evaluation of the sequences potential as B-cell epitopes through the Bepipred 2.0 method available at the IEDB, using a threshold of 0.350, which gave a new insight to filter the epitope pool even more, identifying 8 epitopes with strongest predicted binding potential for the final CHIKME3 design.
-
+                      From this process 8 epitopes were selected for the
+                      assembly of the CHIKME1 and CHIKME2 models.
                     </p>
-                    <img src="https://static.igem.wiki/teams/5813/modeling/esquemas-model-wiki-20251007-224615-0000.svg" alt="table_chickme2" className="table_chickme_2" />
+                    <img
+                      src="https://static.igem.wiki/teams/5813/modeling/25.svg"
+                      alt="table chikme"
+                      className="table_chikme"
+                    />
                     <p className="reference_text">
-                      Table 3. CHIKME3 selected epitopes. Filtering of epitopes by PI, gravy index, Bepipred Score and VaxiJen score.
+                      Table 2. CHIKME1 and CHIKME 2 selected epitopes. Filtering
+                      of epitopes by PI, gravy index and VaxiJen score.
+                    </p>
+                    <p className="subparagrath">
+                      For CHIKME3, in addition to the immunogenic potential
+                      prediction performed by VaxiJen v2.0, it was also
+                      implemented the evaluation of the sequences potential as
+                      B-cell epitopes through the Bepipred 2.0 method available
+                      at the IEDB, using a threshold of 0.350, which gave a new
+                      insight to filter the epitope pool even more, identifying
+                      8 epitopes with strongest predicted binding potential for
+                      the final CHIKME3 design.
+                    </p>
+                    <img
+                      src="https://static.igem.wiki/teams/5813/modeling/esquemas-model-wiki-20251007-224615-0000.svg"
+                      alt="table_chickme2"
+                      className="table_chickme_2"
+                    />
+                    <p className="reference_text">
+                      Table 3. CHIKME3 selected epitopes. Filtering of epitopes
+                      by PI, gravy index, Bepipred Score and VaxiJen score.
                     </p>
                     <h1 className="subtittle">
                       Constructs Assembly and design for cloning strategy
                     </h1>
                     <p className="subparagrath">
-                      The approved epitopes were organized into the two model strategies (CHIKME1 and CHIKME2). To connect epitopes, GPGPG linkers were selected for their proven ability to provide structural stability and flexibility while also not interfering drastically with the physicochemical parameters.
+                      The approved epitopes were organized into the two model
+                      strategies (CHIKME1 and CHIKME2). To connect epitopes,
+                      GPGPG linkers were selected for their proven ability to
+                      provide structural stability and flexibility while also
+                      not interfering drastically with the physicochemical
+                      parameters.
                     </p>
                     <p className="subparagrath">
-                      While taking the epitopes individual parameters in accountability by following the logic that if one epitope has mostly favorable parameters but has one parameter out of the curve, it can be compensated by another epitope that has opposite characteristics in a way that can make the overall protein data be mostly neutral.
-                      The epitopes organization was made using two different logics: To prioritize neighbouring epitopes with bigger antigenic score (CHIKME1) and to prioritize neighbouring epitopes that are found on the same protein of origin (CHIKME2).
+                      While taking the epitopes individual parameters in
+                      accountability by following the logic that if one epitope
+                      has mostly favorable parameters but has one parameter out
+                      of the curve, it can be compensated by another epitope
+                      that has opposite characteristics in a way that can make
+                      the overall protein data be mostly neutral. The epitopes
+                      organization was made using two different logics: To
+                      prioritize neighbouring epitopes with bigger antigenic
+                      score (CHIKME1) and to prioritize neighbouring epitopes
+                      that are found on the same protein of origin (CHIKME2).
                     </p>
                     <p className="subparagrath">
-                      The CHIKME3 was assembled following the same established design strategy of mirroring the epitope sequences with their native order found on the CHIKV proteome, strategy that showed better protein conformation and balance of individual epitope properties.
+                      The CHIKME3 was assembled following the same established
+                      design strategy of mirroring the epitope sequences with
+                      their native order found on the CHIKV proteome, strategy
+                      that showed better protein conformation and balance of
+                      individual epitope properties.
                     </p>
                     <p className="subparagrath">
-                      To facilitate downstream purification, a C-terminal 6xHis tag was added to all constructs for purification via Immobilized Metal Ion Affinity Chromatography (IMAC). Furthermore, an N-terminal MGGS sequence was incorporated to simplify the cloning process.
+                      To facilitate downstream purification, a C-terminal 6xHis
+                      tag was added to all constructs for purification via
+                      Immobilized Metal Ion Affinity Chromatography (IMAC).
+                      Furthermore, an N-terminal MGGS sequence was incorporated
+                      to simplify the cloning process.
                     </p>
-                    <img src="https://static.igem.wiki/teams/5813/modeling/14.svg" alt="figura 1 chickme" className="figure_chickme" />
-                    <p className="reference_text">Figure 1: Protein sequence of mutiepitope proteins. CHIKME1 (upper panel), CHIKME2 (middle panel), CHIKME3 (lower panel). Each epitope is written with a different color while linkers are in yellow.</p>
+                    <img
+                      src="https://static.igem.wiki/teams/5813/modeling/14.svg"
+                      alt="figura 1 chickme"
+                      className="figure_chickme"
+                    />
+                    <p className="reference_text">
+                      Figure 1: Protein sequence of mutiepitope proteins.
+                      CHIKME1 (upper panel), CHIKME2 (middle panel), CHIKME3
+                      (lower panel). Each epitope is written with a different
+                      color while linkers are in yellow.
+                    </p>
                   </div>
                   <div className="container_model">
                     <h1 className="subtittle">
                       PHYSICOCHEMICAL PARAMETERS ANALYSIS
                     </h1>
                     <p className="subparagrath">
-                      The physicochemical parameters for the final constructs were evaluated, which include molecular weight, instability index, and isoelectric point, were calculated using the ProtParam tool on the Expasy server (table 4). Additionally, a Kyte & Doolittle hydropathy plot was generated using ProtScale to evaluate the local hydrophobicity profile across the multiepitope constructs and also solubility of those proteins was verified in E. coli, according to Query Sol calculation, presenting values higher than 0.660 meaning that they are soluble (figures 4, 5 and 6).
+                      The physicochemical parameters for the final constructs
+                      were evaluated, which include molecular weight,
+                      instability index, and isoelectric point, were calculated
+                      using the ProtParam tool on the Expasy server (table 4).
+                      Additionally, a Kyte & Doolittle hydropathy plot was
+                      generated using ProtScale to evaluate the local
+                      hydrophobicity profile across the multiepitope constructs
+                      and also solubility of those proteins was verified in E.
+                      coli, according to Query Sol calculation, presenting
+                      values higher than 0.660 meaning that they are soluble
+                      (figures 4, 5 and 6).
                     </p>
-                    <img src="https://static.igem.wiki/teams/5813/modeling/15.svg" alt="figure 2" className="figure_chickme" />
+                    <img
+                      src="https://static.igem.wiki/teams/5813/modeling/15.svg"
+                      alt="figure 2"
+                      className="figure_chickme"
+                    />
                     <p className="reference_text">
-                      Figure 2 A- Kyte & Doolittle hydropathy map  and  QuerySol average solubility in comparison to E. coli. ChikME_1 (upper panel), ChikME_2 (middle panel, and ChikME_3 (lower panel).
+                      Figure 2 A- Kyte & Doolittle hydropathy map and QuerySol
+                      average solubility in comparison to E. coli. ChikME_1
+                      (upper panel), ChikME_2 (middle panel, and ChikME_3 (lower
+                      panel).
                     </p>
-                    <img src="https://static.igem.wiki/teams/5813/modeling/19.svg" alt="table 4" className="table_chickme_2" />
+                    <img
+                      src="https://static.igem.wiki/teams/5813/modeling/19.svg"
+                      alt="table 4"
+                      className="table_chickme_2"
+                    />
                     <p className="reference_text">
-                      Table 4: Physicochemical properties from multiepitope peptides ChikME_1, ChikME_2, and ChikME_3.
+                      Table 4: Physicochemical properties from multiepitope
+                      peptides ChikME_1, ChikME_2, and ChikME_3.
                     </p>
                   </div>
                   <div className="container_model">
-                    <h1 className="subtittle">
-                      Tertiary structure
-                    </h1>
+                    <h1 className="subtittle">Tertiary structure</h1>
                     <p className="subparagrath">
-                      The tertiary structures of CHIKME1 and CHIKME2 were predicted using AlphaFold 2 with aleatory seeds. The resulting models were visualized and analyzed using the PyMOL software to assess the overall protein conformation in a neutral environment and to infer the relative exposure of the incorporated epitopes. While the PyMOL analyses were the same for the CHIKME3, the prediction of the protein structure was performed by the updated algorithm available at the Alphafold 3 server.
+                      The tertiary structures of CHIKME1 and CHIKME2 were
+                      predicted using AlphaFold 2 with aleatory seeds. The
+                      resulting models were visualized and analyzed using the
+                      PyMOL software to assess the overall protein conformation
+                      in a neutral environment and to infer the relative
+                      exposure of the incorporated epitopes. While the PyMOL
+                      analyses were the same for the CHIKME3, the prediction of
+                      the protein structure was performed by the updated
+                      algorithm available at the Alphafold 3 server.
                     </p>
                     <div className="gif_chickme_container">
                       <div>
-                        <img src="https://static.igem.wiki/teams/5813/modeling/chikme1-ezgif-com-gif-to-webp-converter-1.webp" alt="gif1" className="gif_chickme" />
+                        <img
+                          src="https://static.igem.wiki/teams/5813/modeling/chikme1-ezgif-com-gif-to-webp-converter-1.webp"
+                          alt="gif1"
+                          className="gif_chickme"
+                        />
                         <p className="reference_text">ChikMe 1</p>
                       </div>
                       <div>
-                        <img src="https://static.igem.wiki/teams/5813/modeling/chikme3-ezgif-com-gif-to-webp-converter-1.webp" alt="gif1" className="gif_chickme_3" />
+                        <img
+                          src="https://static.igem.wiki/teams/5813/modeling/chikme3-ezgif-com-gif-to-webp-converter-1.webp"
+                          alt="gif1"
+                          className="gif_chickme_3"
+                        />
                         <p className="reference_text">ChikMe 3</p>
                       </div>
                       <div>
-                        <img src="https://static.igem.wiki/teams/5813/modeling/chikme2-ezgif-com-gif-to-webp-converter-1.webp" alt="gif1" className="gif_chickme" />
+                        <img
+                          src="https://static.igem.wiki/teams/5813/modeling/chikme2-ezgif-com-gif-to-webp-converter-1.webp"
+                          alt="gif1"
+                          className="gif_chickme"
+                        />
                         <p className="reference_text">ChikMe 2</p>
                       </div>
                     </div>
@@ -1788,130 +1910,384 @@ export function Model() {
                       Validation of the protein model
                     </h1>
                     <p className="subparagrath">
-                      The stereochemical quality of both predicted models was validated using the Ramachandran plot analysis generated by the MolProbity server. This analysis confirmed the quality of the structures, with 97.98% of residues in favoured regions for CHIKME1, 95.09% for CHIKME2 and 87.43% for CHIKME3 with also 9.29% of residues in allowed regions.
+                      The stereochemical quality of both predicted models was
+                      validated using the Ramachandran plot analysis generated
+                      by the MolProbity server. This analysis confirmed the
+                      quality of the structures, with 97.98% of residues in
+                      favoured regions for CHIKME1, 95.09% for CHIKME2 and
+                      87.43% for CHIKME3 with also 9.29% of residues in allowed
+                      regions.
                     </p>
-                    <img src="https://static.igem.wiki/teams/5813/modeling/20.svg" alt="figure 3" className="figure_chickme" />
-                    <p className="reference_text">Figure 3: Ramachandran plot of ChikME_1 protein before (A) and after refinement (B), showing that 98.0% of residues were in favored regions and 99.3% of residues were in allowed  regions; and 99.3% of residues were in favored regions and 100.0% of residues were in allowed regions, respectively.</p>
-                    <img src="https://static.igem.wiki/teams/5813/modeling/21.svg" alt="figure 4" className="figure_chickme" />
+                    <img
+                      src="https://static.igem.wiki/teams/5813/modeling/20.svg"
+                      alt="figure 3"
+                      className="figure_chickme"
+                    />
                     <p className="reference_text">
-                      Figure 4: Ramachandran plot of ChikME_2 protein before (A) and after refinement (B), showing that 93.3% of residues were in favored regions and 100% of residues were in allowed  regions; and 92.7% of residues were in favored regions and 100.0% of residues were in allowed regions, respectively.
+                      Figure 3: Ramachandran plot of ChikME_1 protein before (A)
+                      and after refinement (B), showing that 98.0% of residues
+                      were in favored regions and 99.3% of residues were in
+                      allowed regions; and 99.3% of residues were in favored
+                      regions and 100.0% of residues were in allowed regions,
+                      respectively.
                     </p>
-                    <img src="https://static.igem.wiki/teams/5813/modeling/22.svg" alt="figure 5" className="figure_chickme" />
+                    <img
+                      src="https://static.igem.wiki/teams/5813/modeling/21.svg"
+                      alt="figure 4"
+                      className="figure_chickme"
+                    />
                     <p className="reference_text">
-                      Figure 5: Ramachandran plot of ChikME_3 protein before (A) and after refinement (B), showing that 84.2% of residues were in favored regions and 95.6% of residues were in allowed  regions; and 98.9% of residues were in favored regions and 99.5% of residues were in allowed regions, respectively
+                      Figure 4: Ramachandran plot of ChikME_2 protein before (A)
+                      and after refinement (B), showing that 93.3% of residues
+                      were in favored regions and 100% of residues were in
+                      allowed regions; and 92.7% of residues were in favored
+                      regions and 100.0% of residues were in allowed regions,
+                      respectively.
+                    </p>
+                    <img
+                      src="https://static.igem.wiki/teams/5813/modeling/22.svg"
+                      alt="figure 5"
+                      className="figure_chickme"
+                    />
+                    <p className="reference_text">
+                      Figure 5: Ramachandran plot of ChikME_3 protein before (A)
+                      and after refinement (B), showing that 84.2% of residues
+                      were in favored regions and 95.6% of residues were in
+                      allowed regions; and 98.9% of residues were in favored
+                      regions and 99.5% of residues were in allowed regions,
+                      respectively
                     </p>
                   </div>
                   <div className="container_model">
-                    <h1 className="subtittle">
-                      MOLECULAR DYNAMICS SIMULATION
-                    </h1>
+                    <h1 className="subtittle">MOLECULAR DYNAMICS SIMULATION</h1>
                     <p className="subparagrath">
-                      Molecular dynamics simulations were performed on the Chikungunya multiepitope protein, ChikME_2, using a 150 ns protocol to evaluate its structural stability, flexibility, and solvent accessibility for potential antibody interactions. Analysis of the root mean square deviation (RMSD) of the protein backbone indicated that ChikME_2 maintains a stable global fold around 25 ns of simulation presenting a RMSD value near 17.0 Å, obtaining an average value of 18.1 Å throughout the simulation (figure 6A). These results show that the protein underwent significant changes from its initial structure, indicating flexibility in some residues such as number 160 from 6xHisTag terminal, which is confirmed by analysis of the Root Mean Square Fluctuation (RMSF), presenting a value 55.0 Å (figure 6B). This parameter can be advantageous for the construct proposed, giving exposure of epitopes, facilitating the antibody detection. The radius of gyration (Rg) from this protein indicates that it did not change in size during the simulation, getting only an expansion at 25 ns, presenting 21.0 Å (figure 6C). Overall, an average value from Rg is 21.5 Å, facilitating an exposure of 11,207 Å² of this protein, analysed by Solvent Accessible Surface Area (SASA), figure 8. This indicated the potential for both solubility and accessibility for antibody binding (figure 6D).
+                      Molecular dynamics simulations were performed on the
+                      Chikungunya multiepitope protein, ChikME_2, using a 150 ns
+                      protocol to evaluate its structural stability,
+                      flexibility, and solvent accessibility for potential
+                      antibody interactions. Analysis of the root mean square
+                      deviation (RMSD) of the protein backbone indicated that
+                      ChikME_2 maintains a stable global fold around 25 ns of
+                      simulation presenting a RMSD value near 17.0 Å, obtaining
+                      an average value of 18.1 Å throughout the simulation
+                      (figure 6A). These results show that the protein underwent
+                      significant changes from its initial structure, indicating
+                      flexibility in some residues such as number 160 from
+                      6xHisTag terminal, which is confirmed by analysis of the
+                      Root Mean Square Fluctuation (RMSF), presenting a value
+                      55.0 Å (figure 6B). This parameter can be advantageous for
+                      the construct proposed, giving exposure of epitopes,
+                      facilitating the antibody detection. The radius of
+                      gyration (Rg) from this protein indicates that it did not
+                      change in size during the simulation, getting only an
+                      expansion at 25 ns, presenting 21.0 Å (figure 6C).
+                      Overall, an average value from Rg is 21.5 Å, facilitating
+                      an exposure of 11,207 Å² of this protein, analysed by
+                      Solvent Accessible Surface Area (SASA), figure 8. This
+                      indicated the potential for both solubility and
+                      accessibility for antibody binding (figure 6D).
                     </p>
-                    <img src="https://static.igem.wiki/teams/5813/modeling/23.svg" alt="figure 6" className="figure_chickme" />
+                    <img
+                      src="https://static.igem.wiki/teams/5813/modeling/23.svg"
+                      alt="figure 6"
+                      className="figure_chickme"
+                    />
                     <p className="reference_text">
-                      Figure 6: Molecular dynamics analysis from ChikME_2 protein: A) RMSD plot; B) RMSF plot; C) RG plot; D) SASA plot.
+                      Figure 6: Molecular dynamics analysis from ChikME_2
+                      protein: A) RMSD plot; B) RMSF plot; C) RG plot; D) SASA
+                      plot.
                     </p>
-                    <img src="https://static.igem.wiki/teams/5813/modeling/27-2.svg" alt="figure 7" className="figure_chickme" />
+                    <img
+                      src="https://static.igem.wiki/teams/5813/modeling/27-2.svg"
+                      alt="figure 7"
+                      className="figure_chickme"
+                    />
                     <p className="reference_text">
-                      Figure 7: ChikME_2 protein before (A), after Molecular Dynamics simulation (B), and during an alignment (C).
+                      Figure 7: ChikME_2 protein before (A), after Molecular
+                      Dynamics simulation (B), and during an alignment (C).
                     </p>
-                    <img src="https://static.igem.wiki/teams/5813/modeling/28-2.svg" alt="figure 8 " className="figure_chickme" />
-                    <p className="reference_text">Figure 8: ChikME_2 surface after molecular dynamics simulation.</p>
+                    <img
+                      src="https://static.igem.wiki/teams/5813/modeling/28-2.svg"
+                      alt="figure 8 "
+                      className="figure_chickme"
+                    />
+                    <p className="reference_text">
+                      Figure 8: ChikME_2 surface after molecular dynamics
+                      simulation.
+                    </p>
                     <p className="subparagrath">
-                      Furthermore, a Ramachandran plot was generated to analyze the final geometry of ChikME_2 (Figure 9). The results showed that, after the molecular dynamics simulation, the protein adopted a structure of high quality.
+                      Furthermore, a Ramachandran plot was generated to analyze
+                      the final geometry of ChikME_2 (Figure 9). The results
+                      showed that, after the molecular dynamics simulation, the
+                      protein adopted a structure of high quality.
                     </p>
-                    <img src="https://static.igem.wiki/teams/5813/modeling/29-2.svg" alt="figure 9" className="figure_chickme" />
+                    <img
+                      src="https://static.igem.wiki/teams/5813/modeling/29-2.svg"
+                      alt="figure 9"
+                      className="figure_chickme"
+                    />
                     <p className="reference_text">
-                      Figure 9: Ramachandran plot of ChikME_3 protein before (A) and after refinement (B), showing that 92.1% of residues were in favored regions and 99.3% of residues were in allowed  regions
+                      Figure 9: Ramachandran plot of ChikME_3 protein before (A)
+                      and after refinement (B), showing that 92.1% of residues
+                      were in favored regions and 99.3% of residues were in
+                      allowed regions
                     </p>
                   </div>
                 </div>
               </div>
             </Accordion>
           </div>
-                <div className="image__tag">
-                  <h1 className="subtittle" id="PANFLAVI">PANFLAVI</h1>
-                  <h1 className="subtittle">Overview</h1>
-                  <p className="subparagrath">
-                    Developing a multiepitope protein model to detect DENV and ZIKV, we
-                    used different modeling softwares. First, epitopes of different
-                    lengths for each virus were selected and tested in silico, for
-                    antigenicity and sequence identity with other arboviruses. Then, the
-                    most promising epitopes were selected and integrated using linkers,
-                    forming multiple models for protein. The multiepitope protein was
-                    then analyzed for physicochemical parameters, hydrophobicity and
-                    tertiary structure, which was validated by assesses using the
-                    Ramachandran plot. Finally, the models with the best predictions
-                    were selected and submitted to a molecular dynamics simulation, when
-                    observed that the protein stayed stable, with some flexibility and
-                    accessibility for a potential antibody binding.
-                  </p>
-                <img src="https://static.igem.wiki/teams/5813/modeling/panflavi.svg" alt="" className="figure_1" />
-                </div>
+          <div className="image__tag">
+            <h1 className="subtittle" id="PANFLAVI">
+              PANFLAVI
+            </h1>
+            <h1 className="subtittle">Overview</h1>
+            <p className="subparagrath">
+              Developing a multiepitope protein model to detect DENV and ZIKV,
+              we used different modeling softwares. First, epitopes of different
+              lengths for each virus were selected and tested in silico, for
+              antigenicity and sequence identity with other arboviruses. Then,
+              the most promising epitopes were selected and integrated using
+              linkers, forming multiple models for protein. The multiepitope
+              protein was then analyzed for physicochemical parameters,
+              hydrophobicity and tertiary structure, which was validated by
+              assesses using the Ramachandran plot. Finally, the models with the
+              best predictions were selected and submitted to a molecular
+              dynamics simulation, when observed that the protein stayed stable,
+              with some flexibility and accessibility for a potential antibody
+              binding.
+            </p>
+            <img
+              src="https://static.igem.wiki/teams/5813/modeling/panflavi.svg"
+              alt=""
+              className="figure_1"
+            />
+          </div>
           <Accordion title="Construction and Analysis">
             <div className="practices__banner">
               <div className="container_model">
-                <h1 className="subtittle">
-                  Epitope selection
-                </h1>
+                <h1 className="subtittle">Epitope selection</h1>
                 <p className="subparagrath">
-                  Brazilian Zika and Dengue epitopes were selected from Falconi-Agapito et al. (2021) and confirmed using the sequences retrieved above. We used IEDB to analyze the identity between previously selected epitopes and the proteomes of DENV, yellow fever virus (YFV), and ZIKV. Those epitopes with identity higher than 60% with YFV were excluded (see table 1).
+                  Brazilian Zika and Dengue epitopes were selected from
+                  Falconi-Agapito et al. (2021) and confirmed using the
+                  sequences retrieved above. We used IEDB to analyze the
+                  identity between previously selected epitopes and the
+                  proteomes of DENV, yellow fever virus (YFV), and ZIKV. Those
+                  epitopes with identity higher than 60% with YFV were excluded
+                  (see table 1).
                 </p>
-                <img src="https://static.igem.wiki/teams/5813/modeling/tab1-panp.svg" alt="table 1" className="figure_1" />
-                <p className="reference_text">Table 1. Selected epitopes based on their identity to YFV and DENV</p>
-                <div className="subtittle">
-                  Protein construction
-                </div>
+                <img
+                  src="https://static.igem.wiki/teams/5813/modeling/tab1-panp.svg"
+                  alt="table 1"
+                  className="figure_1"
+                />
+                <p className="reference_text">
+                  Table 1. Selected epitopes based on their identity to YFV and
+                  DENV
+                </p>
+                <div className="subtittle">Protein construction</div>
                 <p className="h4_text">Protein design</p>
                 <p className="subparagrath">
-                  For the construction of the protein sequence, the selected epitopes were randomly organized and linked using the linker  GPGPG, for glycine give flexibility to the protein and proline a rigidity, GSGSG, for promoting flexibility and efficient epitope presentation, and GGGDEGG, contributing to lowering the isoelectric point (pI) of the protein.These two characteristics allow flexibility to the protein without collapsing its structure.  At the N terminal the sequence MGGS was added. M was added as the first aminoacid while the GGS gives flexibility to the protein. Also a 6XHis-Tag was added to the C-terminal to allow purification in Ni2+ - Sepharose, and visualization in Western Blots. The protein sequence is indicated in figure 1.
+                  For the construction of the protein sequence, the selected
+                  epitopes were randomly organized and linked using the linker
+                  GPGPG, for glycine give flexibility to the protein and proline
+                  a rigidity, GSGSG, for promoting flexibility and efficient
+                  epitope presentation, and GGGDEGG, contributing to lowering
+                  the isoelectric point (pI) of the protein.These two
+                  characteristics allow flexibility to the protein without
+                  collapsing its structure. At the N terminal the sequence MGGS
+                  was added. M was added as the first aminoacid while the GGS
+                  gives flexibility to the protein. Also a 6XHis-Tag was added
+                  to the C-terminal to allow purification in Ni2+ - Sepharose,
+                  and visualization in Western Blots. The protein sequence is
+                  indicated in figure 1.
                 </p>
-                <img src="https://static.igem.wiki/teams/5813/modeling/fig1-panflav.svg" alt="figure 1" className="figure_1"/>
-                <p className="reference_text">Figure 1:  The final sequence is displayed with each epitope colored each by a different  color, linkers are in yellow, start sequence in wheat and histag in white.</p>
+                <img
+                  src="https://static.igem.wiki/teams/5813/modeling/fig1-panflav.svg"
+                  alt="figure 1"
+                  className="figure_1"
+                />
+                <p className="reference_text">
+                  Figure 1: The final sequence is displayed with each epitope
+                  colored each by a different color, linkers are in yellow,
+                  start sequence in wheat and histag in white.
+                </p>
                 <h1 className="subtittle">
                   PHYSICOCHEMICAL PARAMETERS OF THE PROTEIN MODELS
                 </h1>
                 <p className="subparagrath">
-                  We evaluated the instability index of each model to select those considered stable, that is, those with an instability index lower than 40. In addition, we also used the GRAVY score to assess the average hydropathy of each protein sequence, selecting the models that presented GRAVY values below the threshold of 0. We also determine the protein isoelectric point such as 7.87, near from pH of human sera. And also verify its molecular weight as 15.7. The solubility from Panflavi protein was determined based on Hidropathy Kyte & Doolittle scores, that presented scores below 1.50 indicating that several residues are hydrophilic, and analysis at QuerySol, that presented a score 0.567, suggesting that the protein is soluble.
+                  We evaluated the instability index of each model to select
+                  those considered stable, that is, those with an instability
+                  index lower than 40. In addition, we also used the GRAVY score
+                  to assess the average hydropathy of each protein sequence,
+                  selecting the models that presented GRAVY values below the
+                  threshold of 0. We also determine the protein isoelectric
+                  point such as 7.87, near from pH of human sera. And also
+                  verify its molecular weight as 15.7. The solubility from
+                  Panflavi protein was determined based on Hidropathy Kyte &
+                  Doolittle scores, that presented scores below 1.50 indicating
+                  that several residues are hydrophilic, and analysis at
+                  QuerySol, that presented a score 0.567, suggesting that the
+                  protein is soluble.
                 </p>
-                <img src="https://static.igem.wiki/teams/5813/modeling/fig2-panflav.svg" alt="figure 2" className="figure_1" />
+                <img
+                  src="https://static.igem.wiki/teams/5813/modeling/fig2-panflav.svg"
+                  alt="figure 2"
+                  className="figure_1"
+                />
                 <p className="reference_text">
-                  Figure 2: Kyte & Doolittle hydropathy map of Panflavi (A); QuerySol Panflavi average solubility in comparison to E. coli (B).
+                  Figure 2: Kyte & Doolittle hydropathy map of Panflavi (A);
+                  QuerySol Panflavi average solubility in comparison to E. coli
+                  (B).
                 </p>
-                <img src="https://static.igem.wiki/teams/5813/modeling/tab2-panp.svg" alt="table 2" className="figure_1" />
+                <img
+                  src="https://static.igem.wiki/teams/5813/modeling/tab2-panp.svg"
+                  alt="table 2"
+                  className="figure_1"
+                />
                 <h1 className="subtittle">
-                  Protein tertiary structure: AlphaFold 3 
+                  Protein tertiary structure: AlphaFold 3
                 </h1>
-                <p className="subparagrath">We used AlphaFold 3 to generate predicted tertiary structure models for the Panflavi protein constructs. Using the "seed" option, we individually selected the first six seeds, one at a time. This process generated multiple models, from which we chose the one with the highest score, as it was considered the most likely to be an accurate representation of the real-world structure. The selected model's secondary structure was composed of 19.7% alpha-helices, 35.4% turns, 28.6% beta-strands, and 16.3% coils. This detailed structural information provides a solid foundation for further analysis of the protein's function and stability.</p>
-                <img src="https://static.igem.wiki/teams/5813/modeling/panflavi-ezgif-com-gif-to-webp-converter.webp" alt="gif" className="figure_1" style={{padding:"10%"}}/>
+                <p className="subparagrath">
+                  We used AlphaFold 3 to generate predicted tertiary structure
+                  models for the Panflavi protein constructs. Using the "seed"
+                  option, we individually selected the first six seeds, one at a
+                  time. This process generated multiple models, from which we
+                  chose the one with the highest score, as it was considered the
+                  most likely to be an accurate representation of the real-world
+                  structure. The selected model's secondary structure was
+                  composed of 19.7% alpha-helices, 35.4% turns, 28.6%
+                  beta-strands, and 16.3% coils. This detailed structural
+                  information provides a solid foundation for further analysis
+                  of the protein's function and stability.
+                </p>
+                <img
+                  src="https://static.igem.wiki/teams/5813/modeling/panflavi-ezgif-com-gif-to-webp-converter.webp"
+                  alt="gif"
+                  className="figure_1"
+                  style={{ padding: "10%" }}
+                />
                 <h1 className="subtittle">
                   RAMACHANDRAN ANALYSIS AND REFINE OF PROTEIN MODELS
                 </h1>
-                <p className="subparagrath">We used the Ramachandran plot to analyze the models' geometry and validate that the selected protein maintained a proper tertiary structure. This involved assessing the percentage of residues in favorable and allowed regions.</p>
-                <p className="subparagrath">The AlphaFold 3 models, which initially showed 93.1% of residues in allowed regions (figure 3A), were then refined using GalaxyRefine. After this refinement, a subsequent Ramachandran analysis was performed. This new analysis showed a significant improvement, with 100% of residues now in allowed positions (figure 3B).</p>
-                <p className="subparagrath">The refinement also resulted in modifications to the secondary structure of the model. The new composition was 21% alpha-helices, 29% beta-strands, 21% turns, and 24% coils. This crucial step improved the accuracy of the predicted models and ensured higher reliability in our structural predictions.</p>
-                <img src="https://static.igem.wiki/teams/5813/modeling/fig3-panp.svg" alt="figure 3" className="figure_1"/>
-                <p className="reference_text">
-                  Figure 3: Ramachandran plots of Alphafold 3 model showing that 79.3% of residues were in favored regions and 93.1% of residues were in allowed regions (A); and Galaxy Refine model showing that 98.6% of residues were in favored regions and 100.0%of residues were in allowed regions (B).
-                </p>
-                <h1 className="subtittle">
-                  MOLECULAR DYNAMICS SIMULATION
-                </h1>
                 <p className="subparagrath">
-                  Molecular dynamics simulations were performed on the Flaviviruses Dengue and Zika multiepitope protein, named Panflavi, using a 150 ns protocol to evaluate its structural stability, flexibility, and solvent accessibility for potential antibody interactions. Analysis of the root mean square deviation (RMSD) of the protein backbone indicated that Panflavi maintained a stable global fold throughout the simulation at approximately 6.8 A ± 0.843871. The results indicate its stability after 100 ns, that is when the protein obtains a constant RMSD approximately 7.0 A (Figure 4A and 5). Studies of the radius of gyration (Rg) further confirmed the stability of the protein, with variations at the size of structure protein of near 16.5 Å ± 0.315 over 150 ns, suggesting that the protein remains compact and structurally robust (Figure 4C). Analysis of root mean square fluctuation (RMSF) showed average residue fluctuations of 3.06 Å ± 1.79, with maximal fluctuations at the N- and C-terminal regions reaching 12.0 Å (Figure 4B). This pattern is commonly observed in proteins, as terminal residues are less constrained and more flexible, providing local mobility that may facilitate epitope exposure. And a Solvent Accessible Surface Area (SASA) analysis revealed that 10,4 Å² ± 1.62 of the protein surface is accessible to solvent (Figure 4D and 6), indicating both solubility and potential accessibility for antibody binding.
+                  We used the Ramachandran plot to analyze the models' geometry
+                  and validate that the selected protein maintained a proper
+                  tertiary structure. This involved assessing the percentage of
+                  residues in favorable and allowed regions.
                 </p>
-                <img src="https://static.igem.wiki/teams/5813/modeling/fig4-panp.svg" alt="figure 4" className="figure_1" style={{alignSelf:"center"}}/>
-                <p className="reference_text">Figure 4: Molecular dynamics analysis from Panflavi protein: A) RMSD plot; B) RMSF plot; C) RG plot; D) SASA plot.</p>
-                <p className="subparagrath">Furthermore, after molecular dynamics simulation we observed small modifications at structure, besides a higher quality of model geometry was analysed by plot Ramachandran, that showed 100.0% of residues were in allowed regions (figure 7), indicating a relaxed model with less energy compared to the AlphaFold's.</p>
-                <img src="https://static.igem.wiki/teams/5813/modeling/fig5-panp.svg" alt="figure 5" className="figure_1" style={{alignSelf:"center"}}/>
-                <p className="reference_text">Figure 5: Panflavi protein before (A), after Molecular Dynamics simulation (B), and during an alignment (C).</p>
-                <img src="https://static.igem.wiki/teams/5813/modeling/fig6-panp.svg" alt="figure 6" className="figure_1" style={{alignSelf:"center"}}/>
-                <p className="reference_text">Figure 6: Panflavi surface after molecular dynamics simulation.</p>
-                <img src="https://static.igem.wiki/teams/5813/modeling/fig7-panp.svg" alt="figure 7" className="figure_1" style={{alignSelf:"center"}}/>
-                <p className="reference_text">Figure 7: Ramachandran plot after MD simulation, showing that 97.1% of residues were in favored regions and 100.0% of residues were in allowed regions.</p>
+                <p className="subparagrath">
+                  The AlphaFold 3 models, which initially showed 93.1% of
+                  residues in allowed regions (figure 3A), were then refined
+                  using GalaxyRefine. After this refinement, a subsequent
+                  Ramachandran analysis was performed. This new analysis showed
+                  a significant improvement, with 100% of residues now in
+                  allowed positions (figure 3B).
+                </p>
+                <p className="subparagrath">
+                  The refinement also resulted in modifications to the secondary
+                  structure of the model. The new composition was 21%
+                  alpha-helices, 29% beta-strands, 21% turns, and 24% coils.
+                  This crucial step improved the accuracy of the predicted
+                  models and ensured higher reliability in our structural
+                  predictions.
+                </p>
+                <img
+                  src="https://static.igem.wiki/teams/5813/modeling/fig3-panp.svg"
+                  alt="figure 3"
+                  className="figure_1"
+                />
+                <p className="reference_text">
+                  Figure 3: Ramachandran plots of Alphafold 3 model showing that
+                  79.3% of residues were in favored regions and 93.1% of
+                  residues were in allowed regions (A); and Galaxy Refine model
+                  showing that 98.6% of residues were in favored regions and
+                  100.0%of residues were in allowed regions (B).
+                </p>
+                <h1 className="subtittle">MOLECULAR DYNAMICS SIMULATION</h1>
+                <p className="subparagrath">
+                  Molecular dynamics simulations were performed on the
+                  Flaviviruses Dengue and Zika multiepitope protein, named
+                  Panflavi, using a 150 ns protocol to evaluate its structural
+                  stability, flexibility, and solvent accessibility for
+                  potential antibody interactions. Analysis of the root mean
+                  square deviation (RMSD) of the protein backbone indicated that
+                  Panflavi maintained a stable global fold throughout the
+                  simulation at approximately 6.8 A ± 0.843871. The results
+                  indicate its stability after 100 ns, that is when the protein
+                  obtains a constant RMSD approximately 7.0 A (Figure 4A and 5).
+                  Studies of the radius of gyration (Rg) further confirmed the
+                  stability of the protein, with variations at the size of
+                  structure protein of near 16.5 Å ± 0.315 over 150 ns,
+                  suggesting that the protein remains compact and structurally
+                  robust (Figure 4C). Analysis of root mean square fluctuation
+                  (RMSF) showed average residue fluctuations of 3.06 Å ± 1.79,
+                  with maximal fluctuations at the N- and C-terminal regions
+                  reaching 12.0 Å (Figure 4B). This pattern is commonly observed
+                  in proteins, as terminal residues are less constrained and
+                  more flexible, providing local mobility that may facilitate
+                  epitope exposure. And a Solvent Accessible Surface Area (SASA)
+                  analysis revealed that 10,4 Å² ± 1.62 of the protein surface
+                  is accessible to solvent (Figure 4D and 6), indicating both
+                  solubility and potential accessibility for antibody binding.
+                </p>
+                <img
+                  src="https://static.igem.wiki/teams/5813/modeling/fig4-panp.svg"
+                  alt="figure 4"
+                  className="figure_1"
+                  style={{ alignSelf: "center" }}
+                />
+                <p className="reference_text">
+                  Figure 4: Molecular dynamics analysis from Panflavi protein:
+                  A) RMSD plot; B) RMSF plot; C) RG plot; D) SASA plot.
+                </p>
+                <p className="subparagrath">
+                  Furthermore, after molecular dynamics simulation we observed
+                  small modifications at structure, besides a higher quality of
+                  model geometry was analysed by plot Ramachandran, that showed
+                  100.0% of residues were in allowed regions (figure 7),
+                  indicating a relaxed model with less energy compared to the
+                  AlphaFold's.
+                </p>
+                <img
+                  src="https://static.igem.wiki/teams/5813/modeling/fig5-panp.svg"
+                  alt="figure 5"
+                  className="figure_1"
+                  style={{ alignSelf: "center" }}
+                />
+                <p className="reference_text">
+                  Figure 5: Panflavi protein before (A), after Molecular
+                  Dynamics simulation (B), and during an alignment (C).
+                </p>
+                <img
+                  src="https://static.igem.wiki/teams/5813/modeling/fig6-panp.svg"
+                  alt="figure 6"
+                  className="figure_1"
+                  style={{ alignSelf: "center" }}
+                />
+                <p className="reference_text">
+                  Figure 6: Panflavi surface after molecular dynamics
+                  simulation.
+                </p>
+                <img
+                  src="https://static.igem.wiki/teams/5813/modeling/fig7-panp.svg"
+                  alt="figure 7"
+                  className="figure_1"
+                  style={{ alignSelf: "center" }}
+                />
+                <p className="reference_text">
+                  Figure 7: Ramachandran plot after MD simulation, showing that
+                  97.1% of residues were in favored regions and 100.0% of
+                  residues were in allowed regions.
+                </p>
                 <p className="subparagrath"></p>
-                Overall, these results suggest that Panflavi combines a stable global fold with flexible regions at the termini, allowing key epitopes to be exposed. The balance between structural stability and localized flexibility supports the potential of protein as a diagnostic probe, as it maintains its overall fold while presenting accessible antigenic regions suitable for antibody recognition.
+                Overall, these results suggest that Panflavi combines a stable
+                global fold with flexible regions at the termini, allowing key
+                epitopes to be exposed. The balance between structural stability
+                and localized flexibility supports the potential of protein as a
+                diagnostic probe, as it maintains its overall fold while
+                presenting accessible antigenic regions suitable for antibody
+                recognition.
               </div>
             </div>
           </Accordion>

@@ -1582,7 +1582,7 @@ export function Model() {
                       between the initial and final structures.
                     </p>
                     <img
-                      src="https://static.igem.wiki/teams/5813/modeling/figure-10.webp"
+                      src="https://static.igem.wiki/teams/5813/modeling/fig10.svg"
                       alt="figure 10"
                       className="figure_10"
                     />
@@ -1592,7 +1592,7 @@ export function Model() {
                       (C).
                     </h5>
                     <img
-                      src="https://static.igem.wiki/teams/5813/modeling/figure-11.webp"
+                      src="https://static.igem.wiki/teams/5813/modeling/fig11.svg"
                       alt="figure 11"
                       className="figure_11"
                     />

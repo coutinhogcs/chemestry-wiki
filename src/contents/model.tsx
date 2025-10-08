@@ -69,7 +69,7 @@ export function Model() {
               ZIKV.
             </p>
             <img
-              src="https://static.igem.wiki/teams/5813/modeling/esquemas-model-wiki-1.webp"
+              src="https://static.igem.wiki/teams/5813/modeling/esquemas-model-wiki.svg"
               alt="schema"
               className="schema_image"
             />
@@ -1830,23 +1830,91 @@ export function Model() {
               </div>
             </Accordion>
           </div>
-
-          <h1 className="subtittle">PANFLAVI</h1>
-          <h1 className="subtittle">Overview</h1>
-          <p className="subparagrath">
-            Developing a multiepitope protein model to detect DENV and ZIKV, we
-            used different modeling softwares. First, epitopes of different
-            lengths for each virus were selected and tested in silico, for
-            antigenicity and sequence identity with other arboviruses. Then, the
-            most promising epitopes were selected and integrated using linkers,
-            forming multiple models for protein. The multiepitope protein was
-            then analyzed for physicochemical parameters, hydrophobicity and
-            tertiary structure, which was validated by assesses using the
-            Ramachandran plot. Finally, the models with the best predictions
-            were selected and submitted to a molecular dynamics simulation, when
-            observed that the protein stayed stable, with some flexibility and
-            accessibility for a potential antibody binding.
-          </p>
+                <div className="image__tag">
+                  <h1 className="subtittle">PANFLAVI</h1>
+                  <h1 className="subtittle">Overview</h1>
+                  <p className="subparagrath">
+                    Developing a multiepitope protein model to detect DENV and ZIKV, we
+                    used different modeling softwares. First, epitopes of different
+                    lengths for each virus were selected and tested in silico, for
+                    antigenicity and sequence identity with other arboviruses. Then, the
+                    most promising epitopes were selected and integrated using linkers,
+                    forming multiple models for protein. The multiepitope protein was
+                    then analyzed for physicochemical parameters, hydrophobicity and
+                    tertiary structure, which was validated by assesses using the
+                    Ramachandran plot. Finally, the models with the best predictions
+                    were selected and submitted to a molecular dynamics simulation, when
+                    observed that the protein stayed stable, with some flexibility and
+                    accessibility for a potential antibody binding.
+                  </p>
+                <img src="https://static.igem.wiki/teams/5813/modeling/panflavi.svg" alt="" className="figure_1" />
+                </div>
+          <Accordion title="Construction and Analysis">
+            <div className="practices__banner">
+              <div className="container_model">
+                <h1 className="subtittle">
+                  Epitope selection
+                </h1>
+                <p className="subparagrath">
+                  Brazilian Zika and Dengue epitopes were selected from Falconi-Agapito et al. (2021) and confirmed using the sequences retrieved above. We used IEDB to analyze the identity between previously selected epitopes and the proteomes of DENV, yellow fever virus (YFV), and ZIKV. Those epitopes with identity higher than 60% with YFV were excluded (see table 1).
+                </p>
+                <img src="https://static.igem.wiki/teams/5813/modeling/tab1-panp.svg" alt="table 1" className="figure_1" />
+                <p className="reference_text">Table 1. Selected epitopes based on their identity to YFV and DENV</p>
+                <div className="subtittle">
+                  Protein construction
+                </div>
+                <p className="h4_text">Protein design</p>
+                <p className="subparagrath">
+                  For the construction of the protein sequence, the selected epitopes were randomly organized and linked using the linker  GPGPG, for glycine give flexibility to the protein and proline a rigidity, GSGSG, for promoting flexibility and efficient epitope presentation, and GGGDEGG, contributing to lowering the isoelectric point (pI) of the protein.These two characteristics allow flexibility to the protein without collapsing its structure.  At the N terminal the sequence MGGS was added. M was added as the first aminoacid while the GGS gives flexibility to the protein. Also a 6XHis-Tag was added to the C-terminal to allow purification in Ni2+ - Sepharose, and visualization in Western Blots. The protein sequence is indicated in figure 1.
+                </p>
+                <img src="https://static.igem.wiki/teams/5813/modeling/fig1-panflav.svg" alt="figure 1" className="figure_1"/>
+                <p className="reference_text">Figure 1:  The final sequence is displayed with each epitope colored each by a different  color, linkers are in yellow, start sequence in wheat and histag in white.</p>
+                <h1 className="subtittle">
+                  PHYSICOCHEMICAL PARAMETERS OF THE PROTEIN MODELS
+                </h1>
+                <p className="subparagrath">
+                  We evaluated the instability index of each model to select those considered stable, that is, those with an instability index lower than 40. In addition, we also used the GRAVY score to assess the average hydropathy of each protein sequence, selecting the models that presented GRAVY values below the threshold of 0. We also determine the protein isoelectric point such as 7.87, near from pH of human sera. And also verify its molecular weight as 15.7. The solubility from Panflavi protein was determined based on Hidropathy Kyte & Doolittle scores, that presented scores below 1.50 indicating that several residues are hydrophilic, and analysis at QuerySol, that presented a score 0.567, suggesting that the protein is soluble.
+                </p>
+                <img src="https://static.igem.wiki/teams/5813/modeling/fig2-panflav.svg" alt="figure 2" className="figure_1" />
+                <p className="reference_text">
+                  Figure 2: Kyte & Doolittle hydropathy map of Panflavi (A); QuerySol Panflavi average solubility in comparison to E. coli (B).
+                </p>
+                <img src="https://static.igem.wiki/teams/5813/modeling/tab2-panp.svg" alt="table 2" className="figure_1" />
+                <h1 className="subtittle">
+                  Protein tertiary structure: AlphaFold 3 
+                </h1>
+                <p className="subparagrath">We used AlphaFold 3 to generate predicted tertiary structure models for the Panflavi protein constructs. Using the "seed" option, we individually selected the first six seeds, one at a time. This process generated multiple models, from which we chose the one with the highest score, as it was considered the most likely to be an accurate representation of the real-world structure. The selected model's secondary structure was composed of 19.7% alpha-helices, 35.4% turns, 28.6% beta-strands, and 16.3% coils. This detailed structural information provides a solid foundation for further analysis of the protein's function and stability.</p>
+                <img src="https://static.igem.wiki/teams/5813/modeling/panflavi-ezgif-com-gif-to-webp-converter.webp" alt="gif" className="figure_1" style={{padding:"10%"}}/>
+                <h1 className="subtittle">
+                  RAMACHANDRAN ANALYSIS AND REFINE OF PROTEIN MODELS
+                </h1>
+                <p className="subparagrath">We used the Ramachandran plot to analyze the models' geometry and validate that the selected protein maintained a proper tertiary structure. This involved assessing the percentage of residues in favorable and allowed regions.</p>
+                <p className="subparagrath">The AlphaFold 3 models, which initially showed 93.1% of residues in allowed regions (figure 3A), were then refined using GalaxyRefine. After this refinement, a subsequent Ramachandran analysis was performed. This new analysis showed a significant improvement, with 100% of residues now in allowed positions (figure 3B).</p>
+                <p className="subparagrath">The refinement also resulted in modifications to the secondary structure of the model. The new composition was 21% alpha-helices, 29% beta-strands, 21% turns, and 24% coils. This crucial step improved the accuracy of the predicted models and ensured higher reliability in our structural predictions.</p>
+                <img src="https://static.igem.wiki/teams/5813/modeling/fig3-panp.svg" alt="figure 3" className="figure_1"/>
+                <p className="reference_text">
+                  Figure 3: Ramachandran plots of Alphafold 3 model showing that 79.3% of residues were in favored regions and 93.1% of residues were in allowed regions (A); and Galaxy Refine model showing that 98.6% of residues were in favored regions and 100.0%of residues were in allowed regions (B).
+                </p>
+                <h1 className="subtittle">
+                  MOLECULAR DYNAMICS SIMULATION
+                </h1>
+                <p className="subparagrath">
+                  Molecular dynamics simulations were performed on the Flaviviruses Dengue and Zika multiepitope protein, named Panflavi, using a 150 ns protocol to evaluate its structural stability, flexibility, and solvent accessibility for potential antibody interactions. Analysis of the root mean square deviation (RMSD) of the protein backbone indicated that Panflavi maintained a stable global fold throughout the simulation at approximately 6.8 A ± 0.843871. The results indicate its stability after 100 ns, that is when the protein obtains a constant RMSD approximately 7.0 A (Figure 4A and 5). Studies of the radius of gyration (Rg) further confirmed the stability of the protein, with variations at the size of structure protein of near 16.5 Å ± 0.315 over 150 ns, suggesting that the protein remains compact and structurally robust (Figure 4C). Analysis of root mean square fluctuation (RMSF) showed average residue fluctuations of 3.06 Å ± 1.79, with maximal fluctuations at the N- and C-terminal regions reaching 12.0 Å (Figure 4B). This pattern is commonly observed in proteins, as terminal residues are less constrained and more flexible, providing local mobility that may facilitate epitope exposure. And a Solvent Accessible Surface Area (SASA) analysis revealed that 10,4 Å² ± 1.62 of the protein surface is accessible to solvent (Figure 4D and 6), indicating both solubility and potential accessibility for antibody binding.
+                </p>
+                <img src="https://static.igem.wiki/teams/5813/modeling/fig4-panp.svg" alt="figure 4" className="figure_1" style={{alignSelf:"center"}}/>
+                <p className="reference_text">Figure 4: Molecular dynamics analysis from Panflavi protein: A) RMSD plot; B) RMSF plot; C) RG plot; D) SASA plot.</p>
+                <p className="subparagrath">Furthermore, after molecular dynamics simulation we observed small modifications at structure, besides a higher quality of model geometry was analysed by plot Ramachandran, that showed 100.0% of residues were in allowed regions (figure 7), indicating a relaxed model with less energy compared to the AlphaFold's.</p>
+                <img src="https://static.igem.wiki/teams/5813/modeling/fig5-panp.svg" alt="figure 5" className="figure_1" style={{alignSelf:"center"}}/>
+                <p className="reference_text">Figure 5: Panflavi protein before (A), after Molecular Dynamics simulation (B), and during an alignment (C).</p>
+                <img src="https://static.igem.wiki/teams/5813/modeling/fig6-panp.svg" alt="figure 6" className="figure_1" style={{alignSelf:"center"}}/>
+                <p className="reference_text">Figure 6: Panflavi surface after molecular dynamics simulation.</p>
+                <img src="https://static.igem.wiki/teams/5813/modeling/fig7-panp.svg" alt="figure 7" className="figure_1" style={{alignSelf:"center"}}/>
+                <p className="reference_text">Figure 7: Ramachandran plot after MD simulation, showing that 97.1% of residues were in favored regions and 100.0% of residues were in allowed regions.</p>
+                <p className="subparagrath"></p>
+                Overall, these results suggest that Panflavi combines a stable global fold with flexible regions at the termini, allowing key epitopes to be exposed. The balance between structural stability and localized flexibility supports the potential of protein as a diagnostic probe, as it maintains its overall fold while presenting accessible antigenic regions suitable for antibody recognition.
+              </div>
+            </div>
+          </Accordion>
         </article>
 
         <aside className="sidebar">

@@ -111,13 +111,16 @@ export function Education() {
                   <p className="ancor__education">
                     Please click the links below to download the handbook in the
                     language version you need:{" "}
-                    <a href="https://static.igem.wiki/teams/5813/educacional/dna-funcional-pt.pdf">
+                    <a
+                      href="https://static.igem.wiki/teams/5813/educacional/dna-funcional-pt.pdf"
+                      className="subtitle"
+                    >
                       [Portuguese]
                     </a>{" "}
                     <a
                       href="https://static.igem.wiki/teams/5813/educacional/functional-dna.pdf"
                       target="_blank"
-                      className="ancor__education"
+                      className="subtitle"
                     >
                       [English]
                     </a>
@@ -146,14 +149,14 @@ export function Education() {
                     <a
                       href="https://static.igem.wiki/teams/5813/educacional/anticorpo-ao-antigeno.pdf"
                       target="_blank"
-                      className="ancor__education"
+                      className="subtitle"
                     >
                       [Portuguese]
                     </a>{" "}
                     <a
                       href="https://static.igem.wiki/teams/5813/educacional/antibody-vs-antigen.pdf"
                       target="_blank"
-                      className="ancor__education"
+                      className="subtitle"
                     >
                       [English]
                     </a>
@@ -176,7 +179,7 @@ export function Education() {
                   <a
                     href="https://static.igem.wiki/teams/5813/educacional/desenho-educacional-20250405-213336-0000.pdf"
                     target="_blank"
-                    className="ancor__education"
+                    className="subtitle"
                   >
                     Please click the links below to download the design: [click
                     here]
@@ -525,7 +528,12 @@ export function Education() {
             the wiki. However, you can visit their official website to access
             questions from previous editions if you wish to incorporate them
             into your iGEM project:{" "}
-            <a href="https://olimpiadadebiologiasintetica.org/">click here</a>
+            <a
+              className="subtitle"
+              href="https://olimpiadadebiologiasintetica.org/"
+            >
+              click here
+            </a>
           </p>
           <h2
             className="spreading__container__text"

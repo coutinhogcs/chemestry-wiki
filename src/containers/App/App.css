@@ -955,6 +955,8 @@ body {
 
 
 @media(max-width: 768px) {
+
+  
   .image__tag {
     max-width: 100%;
   }
@@ -1023,8 +1025,6 @@ body {
 
   .component__header__text {
     font-size: 0.9rem;
-    top: 37%;
-    left: 14%;
   }
 
   .content__container {
@@ -1804,7 +1804,7 @@ li {
 }
 
 .chickme_fluxograma {
-  width: 60%;
+  width:100%;
   align-self: left;
 }
 
@@ -1830,6 +1830,14 @@ li {
     border: none !important;
     box-shadow: none !important;
   }
+
+.grid_container_map{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+}
+.section_2{display: none;}
 
 }
 

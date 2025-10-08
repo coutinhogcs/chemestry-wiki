@@ -39,14 +39,22 @@ export function Navbar() {
   });
 
   return (
-    <BootstrapNavbar expand="lg" className="navbar" >
-        <BootstrapNavbar.Brand>
-        </BootstrapNavbar.Brand>
-        <BootstrapNavbar.Toggle aria-controls="basic-navbar-nav" />
-        <BootstrapNavbar.Collapse id="basic-navbar-nav">
-          <a href="/rio-ufrj-brazil/"><img src="https://static.igem.wiki/teams/5813/home/logocompleta-1.svg" alt="Logo OSIRIS" className="logo"/></a>
-          <Nav className="left-aligned nav-white">{pages}</Nav>
-        </BootstrapNavbar.Collapse>
-    </BootstrapNavbar>
+   <BootstrapNavbar expand="lg" className="navbar">
+  <div className="navbar-content">
+    <a href="/rio-ufrj-brazil/">
+      <img
+        src="https://static.igem.wiki/teams/5813/home/logocompleta-1.svg"
+        alt="Logo OSIRIS"
+        className="logo"
+      />
+    </a>
+    <BootstrapNavbar.Toggle aria-controls="basic-navbar-nav" />
+  </div>
+
+  <BootstrapNavbar.Collapse id="basic-navbar-nav" className="navbar-collapse-white">
+    <Nav className="nav-white">{pages}</Nav>
+  </BootstrapNavbar.Collapse>
+</BootstrapNavbar>
+
   );
 }

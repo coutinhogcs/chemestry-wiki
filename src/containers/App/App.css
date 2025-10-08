@@ -147,7 +147,8 @@ body {
   padding: 2%;
 }
 .section_1{
-  padding-right: 50%;
+  padding-right: 45%;
+  padding-left: 5%;
   padding-top: 10%;
 }
 
@@ -163,7 +164,7 @@ body {
 }
 
 .image__component_brasil {
-  width:60%;
+  width:50%;
   margin-left: auto;
 }
 
@@ -238,8 +239,9 @@ body {
 }
 
 .five_container {
-  width: 50%;
-  margin-left: 20%;
+  padding-left: 20%;
+  padding-right: 20%;
+  width: 100%;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -496,18 +498,38 @@ body {
 .last__image {
   width: 70%;
 }
-
+.center_ancor{
+  align-self: center;
+}
+.button_container_education{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 .button__image {
   width: 80%;
   margin-top: 1%;
   padding-left: 1%;
   transition: transform 0.3s ease;
 }
-
 .button__image:hover {
   transform: scale(1.1);
   /* aumenta 10% */
 }
+.button__image_book{
+  width: 50%;
+  margin-top: 1%;
+  padding-left: 1%;
+  padding-bottom: 10%;
+  transition: transform 0.3s ease;
+  align-self: center;
+}
+.button__image_book:hover {
+  transform: scale(1.1);
+  /* aumenta 10% */
+}
+
 
 .members__banner {
   background-color: var(--backgroundcolor);
@@ -1524,7 +1546,10 @@ li {
 .protocols_banner_container {
   width: 100%;
 }
-
+.container_protocols{
+  padding-left: 1.5%;
+  padding-right: 1.5%;
+}
 .protocols_banner {
   width: 100%;
 }
@@ -1690,4 +1715,28 @@ li {
 .chickme_fluxograma{
   width: 60%;
   align-self: left;
+}
+
+.navbar-collapse-white {
+  padding: 1rem;
+  border-radius: 8px;
+  width: 80%;
+}
+
+/* Garante que no mobile o menu dropdown também tenha fundo branco */
+@media (max-width: 991px) {
+  .navbar-collapse-white {
+    background-color: white;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+    .navbar-collapse-white .dropdown-menu,
+  .navbar-collapse-white li {
+    border: none !important;
+    box-shadow: none !important;
+  }
+
 }

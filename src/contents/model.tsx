@@ -1086,9 +1086,9 @@ export function Model() {
                       epitopes.
                     </p>
                     <img
-                      src="https://static.igem.wiki/teams/5813/modeling/table-3.webp"
-                      alt="table 3"
-                      className="table_3"
+                      src="https://static.igem.wiki/teams/5813/modeling/27.svg"
+                      alt="table 1"
+                      className="table_1"
                     />
                     <h5 className="reference_text">
                       Table 1: In the first column are the epitopes for which
@@ -1220,9 +1220,9 @@ export function Model() {
                       bond by a model of epitope from AlphaFold.
                     </p>
                     <img
-                      src="https://static.igem.wiki/teams/5813/modeling/esquema-image-9.webp"
-                      alt="esquema 9"
-                      className="esquema_image_9"
+                      src="https://static.igem.wiki/teams/5813/modeling/758ccfb45a959ea2.webp"
+                      alt="fig2"
+                      className="table1"
                     />
                     <h5 className="reference_text">
                       Figure 2: Epitope “DSGCIVSWKNKELKC” and its disulfide
@@ -1245,15 +1245,30 @@ export function Model() {
                       epitopes” step, which could not be elongated, were chosen.
                     </p>
                     <img
-                      src="https://static.igem.wiki/teams/5813/modeling/table-4.webp"
-                      alt="table 4"
-                      className="table_4"
+                      src="https://static.igem.wiki/teams/5813/modeling/29.svg"
+                      alt="table 3"
+                      className="table_3"
                     />
+                    <h5 className="reference_text">
+                      Table 3: Parameters of Length, VaxiJen, Gravy, ZIKV
+                      maximum identity, YFV maximum identity, and SARS-CoV-2
+                      maximum identity for the three epitopes for which
+                      elongation was possible. The values of these parameters
+                      before and after elongation are included, being possible a
+                      comparison.
+                    </h5>
                     <img
-                      src="https://static.igem.wiki/teams/5813/modeling/table-5.webp"
-                      alt="table 5"
-                      className="table_5"
+                      src="https://static.igem.wiki/teams/5813/modeling/31.svg"
+                      alt="table 4"
+                      className="table_3"
                     />
+                    <h5 className="reference_text">
+                      Table 4: Origin, VaxiJen 2.0 score, GRAVY and DENV maximum
+                      identity, ZIKV maximum identity, YFV maximum identity and
+                      SARS-CoV-2 maximum identity for the new epitopes chosen
+                      for protein assembly. The first three are elongated
+                      epitopes and the last four are non-elongated epitopes.
+                    </h5>
                   </div>
                   <div className="container_model">
                     <h1 className="subtittle">Construction of the Models </h1>
@@ -1268,11 +1283,11 @@ export function Model() {
                     </p>
                     <ul className="subparagrath">
                       <li>
-                        DME.A - composed exclusively of the seven newly designed
+                        DME.1 - composed exclusively of the seven newly designed
                         epitopes.
                       </li>
                       <li>
-                        DME.B - composed of all ten epitopes, combining the
+                        DME.2 - composed of all ten epitopes, combining the
                         seven new ones with the three derived from DME-BR.
                       </li>
                     </ul>
@@ -1412,8 +1427,8 @@ export function Model() {
                       QuerySol DME2 average solubility in comparison to E. coli.
                     </h5>
                     <img
-                      src="https://static.igem.wiki/teams/5813/modeling/table-6.webp"
-                      alt="table 7"
+                      src="https://static.igem.wiki/teams/5813/modeling/36.svg"
+                      alt="table 5"
                       className="figure_6"
                     />
                     <h5 className="reference_text">
@@ -1701,7 +1716,6 @@ export function Model() {
             observed that the protein stayed stable, with some flexibility and
             accessibility for a potential antibody binding.
           </p>
-          
         </article>
 
         <aside className="sidebar">

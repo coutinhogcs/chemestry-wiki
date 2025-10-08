@@ -168,48 +168,6 @@ body {
 }
 
 
-/* FIM DO SEGUNDO CONTAINER */
-
-
-/* TERCEIRO COMPONENTE */
-/* .third__content__container {
-  background-color: #587e5a;
-  position: relative;
-  width: 100%;
-  display: flex;
-} */
-/* .texto-sobreposto {
-  position: relative;
-  width: 100%;
-}
-
-.third__component__text {
-  font-size: 2.25rem;
-  font-weight: 400;
-  color: white;
-  font-family: 'Urbanist', sans-serif;
-  top: 100%;
-  left: 10%;
-}
-
-.gif-background {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.third__component__text__dinamic {
-  position: absolute;
-  top: 45%;
-  left: 70%;
-  transform: translate(-50%, -50%);
-  font-family: 'Urbanist', sans-serif;
-  color: white;
-  text-align: end;
-  font-size: clamp(2rem, 5vw, 5rem); /* Responsivo 
-  font-weight: 400;
-} */
-
 /* Container geral */
 .third__content__container {
   background-color: #587e5a;

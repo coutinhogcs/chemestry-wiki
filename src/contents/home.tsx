@@ -182,7 +182,7 @@ export function Home() {
       </div>
       <div className="seven_container">
         <h1 className="seven__text">To learn more about our project... </h1>
-        <iframe title="Rio-UFRJ-Brazil: The Powerful Tests - OsirisRioUFRJ (2025) - Project Promotion [English]" src="https://video.igem.org/videos/embed/eg9GPYdcRfMms1z1SqiZ1w" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms" style={{ border: "0px;", width: "50%", height: "400px" }}></iframe>
+        
         <section className="cards__group">
           <a href="/rio-ufrj-brazil/description">
             <img
@@ -213,6 +213,7 @@ export function Home() {
             />
           </a>
         </section>
+        <iframe title="Rio-UFRJ-Brazil: The Powerful Tests - OsirisRioUFRJ (2025) - Project Promotion [English]" src="https://video.igem.org/videos/embed/eg9GPYdcRfMms1z1SqiZ1w" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms" style={{ border: "0px;", width: "50%", height: "500px", paddingBottom: "50px"}}></iframe>
       </div>
       <div className="line"></div>
     </main>

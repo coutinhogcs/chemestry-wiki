@@ -620,7 +620,7 @@ export function Model() {
             <img
               src="https://static.igem.wiki/teams/5813/modeling/mascotes-zme-ezgif-com-crop.webp"
               alt="zme mascote"
-              className="zme_fluxograma"
+              className="chickme_mascote"
             />
             <h2 className="h4_text">Overview</h2>
             <p className="subparagrath">
@@ -934,8 +934,8 @@ export function Model() {
             </h1>
             <img
               src="https://static.igem.wiki/teams/5813/modeling/mascotes-dme-ezgif-com-crop.webp"
-              alt="zme mascote"
-              className="zme_fluxograma"
+              alt="dme mascote"
+              className="chickme_mascote"
             />
             <h4 className="h4_text">Overview</h4>
             <p className="subparagrath">
@@ -1602,6 +1602,89 @@ export function Model() {
               </div>
             </Accordion>
           </div>
+          <div>
+            <h1 className="subtittle">ChickME</h1>
+            <img
+              src="https://static.igem.wiki/teams/5813/modeling/mascotes-chickme.svg"
+              alt="chickme mascote"
+              className="chickme_fluxograma"
+            />
+            <h1 className="subtittle">Overview</h1>
+            <p className="subparagrath">
+              To select the epitopes, an initial set of epitopes derived from
+              the literature was used. After screening for a series of inclusion
+              characteristics such as length, identity to other virus and
+              antigenicity profile, a final set of 18 epitopes was selected for
+              protein construction. Finally, molecular dynamics analysis of the
+              CHIKME protein was performed to analyze the docking between the
+              protein and the antibody.This process is visually illustrated in
+              the following diagram.
+            </p>
+            <img
+              src="https://static.igem.wiki/teams/5813/modeling/esquema-do-overview-da-chikme.svg"
+              alt="chickme fluxograma"
+              className="entrepreneurship_table"
+            />
+          </div>
+          <div id="construction">
+            <Accordion title="Construction and Analysis">
+              <div className="image__tag">
+                <div className="practices__banner">
+                  <div className="container_model">
+                    <h1 className="subtittle">
+                      Epitope Screening and Selection
+                    </h1>
+                    <p className="subparagrath">
+                      A screening pipeline was implemented to identify and
+                      select epitopes from the CHIKV proteome with high
+                      specificity and immunogenic potential. The initial epitope
+                      pool comprised 34 sequences derived from literature, that
+                      were believed to have high chances of presenting epitope
+                      characteristics, and 247 predicted sequences from the
+                      Immune Epitope Database (IEDB) (148 predicted by the
+                      Kolaskar and Tongaonkar method and 99 by BepiPred-2.0).
+                      Following the removal of duplicate sequences, removal of
+                      sequences shorter than 10 amino acids, and sequences with
+                      high cysteine content which could promote undesirable
+                      disulfide bonding and protein aggregation, a final set of
+                      18 epitopes was selected for further analysis to build the
+                      CHIKME1 and CHIKME2 proteins. Incorporating updated tools
+                      and new parameters to refine the final sequence selection,
+                      we are based on the workflow established for CHIKME1 and
+                      CHIKME2 to select the pipeline to CHIKME3, where the
+                      initial candidate pool consisted of 99 epitopes sourced
+                      from the IEDB.
+                    </p>
+                    <h1 className="subtittle">
+                      Specificity Screening, Physicochemical parameters and
+                      antigenicity profile
+                    </h1>
+                    <p className="subparagrath">
+                      To ensure specificity for CHIKV, the sequence identity of
+                      all 18 epitopes was analyzed against related viruses
+                      (DENV, ZIKV, MAYV, RUBV, and YFV) using IEDB, prioritizing
+                      the DENV and ZIKV, which share the same vector and
+                      propagate in similar time periods. Epitopes with more than
+                      60% similarity were excluded. Some epitopes with higher
+                      identity were considered if they present good
+                      physicochemical parameters that can help stabilize the
+                      final construct. We constructed 03 proteins, CHIKME1-3.
+                    </p>
+                    <img
+                      src="https://static.igem.wiki/teams/5813/modeling/24.svg"
+                      alt="chickme table1"
+                      className="entrepreneurship_table"
+                    />
+                    <h5 className="reference_text">
+                      Table 1. Selection of epitopes with identity lower to 60%
+                      with DENV and ZIKV proteomes.
+                    </h5>
+                  </div>
+                </div>
+              </div>
+            </Accordion>
+          </div>
+
           <h1 className="subtittle">PANFLAVI</h1>
           <h1 className="subtittle">Overview</h1>
           <p className="subparagrath">
@@ -1618,7 +1701,9 @@ export function Model() {
             observed that the protein stayed stable, with some flexibility and
             accessibility for a potential antibody binding.
           </p>
+          
         </article>
+
         <aside className="sidebar">
           <ul>
             <li>
@@ -1639,6 +1724,16 @@ export function Model() {
             <li>
               <a href="#dme" className="sumario">
                 DME
+              </a>
+            </li>
+            <li>
+              <a href="#dme" className="sumario">
+                CHICKME
+              </a>
+            </li>
+            <li>
+              <a href="#dme" className="sumario">
+                PANFLAVI
               </a>
             </li>
           </ul>

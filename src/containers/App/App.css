@@ -1495,6 +1495,10 @@ li {
   padding-left: 5%;
 }
 
+.image_2{
+  width: 90%;
+}
+
 .esquema_image_2 {
   width: 90%;
   align-self: center;
@@ -1801,4 +1805,36 @@ li {
     box-shadow: none !important;
   }
 
+}
+
+.table_chikme{
+  width: 100%;
+}
+
+.table_chickme_2{
+  width: 100%;
+  align-self: center;
+}
+.table_1{
+  width: 100%;
+}
+.dme_figure_2{
+  width: 50%;
+  align-self: center;
+}
+.figure_chickme{
+  width: 100%;
+}
+
+.gif_chickme_container{
+  gap: 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.gif_chickme{
+  width: 100%;
+}
+.gif_chickme_3{
+  width: 100%;
 }

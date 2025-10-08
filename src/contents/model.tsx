@@ -925,7 +925,8 @@ export function Model() {
                 </h5>
               </div>
               {/* <h1 className="subtittle">Next steps and Implementation of ZME multiepitope protein as antigen in Elisa tests</h1>
-              <p className="subparagrath">Refer to the Results page for a e detailed discussion of the implementation of ZME multiepitope protein in ELISA tests. In summary, the modelled proteins could be used in diagnostics of Zika infected sera, and pretends to be tested against Dengue infected sera.</p> */}
+              <p className="subparagrath">Refer to the Results page for a e detailed discussion of the implementation of ZME multiepitope protein in ELISA tests. In summary, the modelled proteins could be used in diagnostics of Zika infected sera, and pretends to be tested against Dengue infected sera.</p> 
+              */}
             </div>
           </Accordion>
           <div className="container_model">
@@ -1222,7 +1223,7 @@ export function Model() {
                     <img
                       src="https://static.igem.wiki/teams/5813/modeling/758ccfb45a959ea2.webp"
                       alt="fig2"
-                      className="table1"
+                      className="dme_figure_2"
                     />
                     <h5 className="reference_text">
                       Figure 2: Epitope “DSGCIVSWKNKELKC” and its disulfide
@@ -1455,6 +1456,19 @@ export function Model() {
                       DME.2 model, on the other hand, consists of 69.4% coils,
                       22.2% beta-strands, and 7.9% turns.
                     </p>
+                    <div className="gif_chickme_container">
+                      <div>
+                        <img src="https://static.igem.wiki/teams/5813/modeling/dme1-ezgif-com-gif-to-webp-converter.webp" alt="git dme1" className="image_1" />
+                        <p className="reference_text">
+                          DME - 1
+                        </p>
+                      </div>
+                      <div><img src="https://static.igem.wiki/teams/5813/modeling/dme2-ezgif-com-gif-to-webp-converter.webp" alt="git dme1" className="image_2" />
+                        <p className="reference_text">
+                          DME - 2
+                        </p>
+                      </div>
+                    </div>
                   </div>
                   <div className="container_model">
                     <h1 className="subtittle">
@@ -1694,6 +1708,123 @@ export function Model() {
                       Table 1. Selection of epitopes with identity lower to 60%
                       with DENV and ZIKV proteomes.
                     </h5>
+                  </div>
+                  <div className="container_model">
+                    <p className="subparagrath">
+                      After the first filtration, key physicochemical parameters that included the instability index, isoelectric point (pI), and GRAVY (Grand Average of Hydropathy) were calculated using the ProtParam tool on the Expasy portal. Epitopes with negative GRAVY values were prioritized to enhance the solubility of the final protein which also can increase the exposure of epitopes to the protein surface.  Finally, the immunogenic potential of the filtered epitopes was predicted with VaxiJen v2.0, applying a threshold score of {'>'} 0.4 for a peptide to be considered a probable antigen.
+                    </p>
+                    <p className="subparagrath">From this process 8 epitopes were selected for the assembly of the CHIKME1 and CHIKME2 models.</p>
+                    <img src="https://static.igem.wiki/teams/5813/modeling/25.svg" alt="table chikme" className="table_chikme" />
+                    <p className="reference_text">
+                      Table 2. CHIKME1 and CHIKME 2 selected epitopes. Filtering of epitopes by PI, gravy index and VaxiJen score.
+                    </p>
+                    <p className="subparagrath">
+                      For CHIKME3, in addition to the immunogenic potential prediction performed by VaxiJen v2.0, it was also implemented the evaluation of the sequences potential as B-cell epitopes through the Bepipred 2.0 method available at the IEDB, using a threshold of 0.350, which gave a new insight to filter the epitope pool even more, identifying 8 epitopes with strongest predicted binding potential for the final CHIKME3 design.
+
+                    </p>
+                    <img src="https://static.igem.wiki/teams/5813/modeling/esquemas-model-wiki-20251007-224615-0000.svg" alt="table_chickme2" className="table_chickme_2" />
+                    <p className="reference_text">
+                      Table 3. CHIKME3 selected epitopes. Filtering of epitopes by PI, gravy index, Bepipred Score and VaxiJen score.
+                    </p>
+                    <h1 className="subtittle">
+                      Constructs Assembly and design for cloning strategy
+                    </h1>
+                    <p className="subparagrath">
+                      The approved epitopes were organized into the two model strategies (CHIKME1 and CHIKME2). To connect epitopes, GPGPG linkers were selected for their proven ability to provide structural stability and flexibility while also not interfering drastically with the physicochemical parameters.
+                    </p>
+                    <p className="subparagrath">
+                      While taking the epitopes individual parameters in accountability by following the logic that if one epitope has mostly favorable parameters but has one parameter out of the curve, it can be compensated by another epitope that has opposite characteristics in a way that can make the overall protein data be mostly neutral.
+                      The epitopes organization was made using two different logics: To prioritize neighbouring epitopes with bigger antigenic score (CHIKME1) and to prioritize neighbouring epitopes that are found on the same protein of origin (CHIKME2).
+                    </p>
+                    <p className="subparagrath">
+                      The CHIKME3 was assembled following the same established design strategy of mirroring the epitope sequences with their native order found on the CHIKV proteome, strategy that showed better protein conformation and balance of individual epitope properties.
+                    </p>
+                    <p className="subparagrath">
+                      To facilitate downstream purification, a C-terminal 6xHis tag was added to all constructs for purification via Immobilized Metal Ion Affinity Chromatography (IMAC). Furthermore, an N-terminal MGGS sequence was incorporated to simplify the cloning process.
+                    </p>
+                    <img src="https://static.igem.wiki/teams/5813/modeling/14.svg" alt="figura 1 chickme" className="figure_chickme" />
+                    <p className="reference_text">Figure 1: Protein sequence of mutiepitope proteins. CHIKME1 (upper panel), CHIKME2 (middle panel), CHIKME3 (lower panel). Each epitope is written with a different color while linkers are in yellow.</p>
+                  </div>
+                  <div className="container_model">
+                    <h1 className="subtittle">
+                      PHYSICOCHEMICAL PARAMETERS ANALYSIS
+                    </h1>
+                    <p className="subparagrath">
+                      The physicochemical parameters for the final constructs were evaluated, which include molecular weight, instability index, and isoelectric point, were calculated using the ProtParam tool on the Expasy server (table 4). Additionally, a Kyte & Doolittle hydropathy plot was generated using ProtScale to evaluate the local hydrophobicity profile across the multiepitope constructs and also solubility of those proteins was verified in E. coli, according to Query Sol calculation, presenting values higher than 0.660 meaning that they are soluble (figures 4, 5 and 6).
+                    </p>
+                    <img src="https://static.igem.wiki/teams/5813/modeling/15.svg" alt="figure 2" className="figure_chickme" />
+                    <p className="reference_text">
+                      Figure 2 A- Kyte & Doolittle hydropathy map  and  QuerySol average solubility in comparison to E. coli. ChikME_1 (upper panel), ChikME_2 (middle panel, and ChikME_3 (lower panel).
+                    </p>
+                    <img src="https://static.igem.wiki/teams/5813/modeling/19.svg" alt="table 4" className="table_chickme_2" />
+                    <p className="reference_text">
+                      Table 4: Physicochemical properties from multiepitope peptides ChikME_1, ChikME_2, and ChikME_3.
+                    </p>
+                  </div>
+                  <div className="container_model">
+                    <h1 className="subtittle">
+                      Tertiary structure
+                    </h1>
+                    <p className="subparagrath">
+                      The tertiary structures of CHIKME1 and CHIKME2 were predicted using AlphaFold 2 with aleatory seeds. The resulting models were visualized and analyzed using the PyMOL software to assess the overall protein conformation in a neutral environment and to infer the relative exposure of the incorporated epitopes. While the PyMOL analyses were the same for the CHIKME3, the prediction of the protein structure was performed by the updated algorithm available at the Alphafold 3 server.
+                    </p>
+                    <div className="gif_chickme_container">
+                      <div>
+                        <img src="https://static.igem.wiki/teams/5813/modeling/chikme1-ezgif-com-gif-to-webp-converter-1.webp" alt="gif1" className="gif_chickme" />
+                        <p className="reference_text">ChikMe 1</p>
+                      </div>
+                      <div>
+                        <img src="https://static.igem.wiki/teams/5813/modeling/chikme3-ezgif-com-gif-to-webp-converter-1.webp" alt="gif1" className="gif_chickme_3" />
+                        <p className="reference_text">ChikMe 3</p>
+                      </div>
+                      <div>
+                        <img src="https://static.igem.wiki/teams/5813/modeling/chikme2-ezgif-com-gif-to-webp-converter-1.webp" alt="gif1" className="gif_chickme" />
+                        <p className="reference_text">ChikMe 2</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="container_model">
+                    <h1 className="subtittle">
+                      Validation of the protein model
+                    </h1>
+                    <p className="subparagrath">
+                      The stereochemical quality of both predicted models was validated using the Ramachandran plot analysis generated by the MolProbity server. This analysis confirmed the quality of the structures, with 97.98% of residues in favoured regions for CHIKME1, 95.09% for CHIKME2 and 87.43% for CHIKME3 with also 9.29% of residues in allowed regions.
+                    </p>
+                    <img src="https://static.igem.wiki/teams/5813/modeling/20.svg" alt="figure 3" className="figure_chickme" />
+                    <p className="reference_text">Figure 3: Ramachandran plot of ChikME_1 protein before (A) and after refinement (B), showing that 98.0% of residues were in favored regions and 99.3% of residues were in allowed  regions; and 99.3% of residues were in favored regions and 100.0% of residues were in allowed regions, respectively.</p>
+                    <img src="https://static.igem.wiki/teams/5813/modeling/21.svg" alt="figure 4" className="figure_chickme" />
+                    <p className="reference_text">
+                      Figure 4: Ramachandran plot of ChikME_2 protein before (A) and after refinement (B), showing that 93.3% of residues were in favored regions and 100% of residues were in allowed  regions; and 92.7% of residues were in favored regions and 100.0% of residues were in allowed regions, respectively.
+                    </p>
+                    <img src="https://static.igem.wiki/teams/5813/modeling/22.svg" alt="figure 5" className="figure_chickme" />
+                    <p className="reference_text">
+                      Figure 5: Ramachandran plot of ChikME_3 protein before (A) and after refinement (B), showing that 84.2% of residues were in favored regions and 95.6% of residues were in allowed  regions; and 98.9% of residues were in favored regions and 99.5% of residues were in allowed regions, respectively
+                    </p>
+                  </div>
+                  <div className="container_model">
+                    <h1 className="subtittle">
+                      MOLECULAR DYNAMICS SIMULATION
+                    </h1>
+                    <p className="subparagrath">
+                      Molecular dynamics simulations were performed on the Chikungunya multiepitope protein, ChikME_2, using a 150 ns protocol to evaluate its structural stability, flexibility, and solvent accessibility for potential antibody interactions. Analysis of the root mean square deviation (RMSD) of the protein backbone indicated that ChikME_2 maintains a stable global fold around 25 ns of simulation presenting a RMSD value near 17.0 Å, obtaining an average value of 18.1 Å throughout the simulation (figure 6A). These results show that the protein underwent significant changes from its initial structure, indicating flexibility in some residues such as number 160 from 6xHisTag terminal, which is confirmed by analysis of the Root Mean Square Fluctuation (RMSF), presenting a value 55.0 Å (figure 6B). This parameter can be advantageous for the construct proposed, giving exposure of epitopes, facilitating the antibody detection. The radius of gyration (Rg) from this protein indicates that it did not change in size during the simulation, getting only an expansion at 25 ns, presenting 21.0 Å (figure 6C). Overall, an average value from Rg is 21.5 Å, facilitating an exposure of 11,207 Å² of this protein, analysed by Solvent Accessible Surface Area (SASA), figure 8. This indicated the potential for both solubility and accessibility for antibody binding (figure 6D).
+                    </p>
+                    <img src="https://static.igem.wiki/teams/5813/modeling/23.svg" alt="figure 6" className="figure_chickme" />
+                    <p className="reference_text">
+                      Figure 6: Molecular dynamics analysis from ChikME_2 protein: A) RMSD plot; B) RMSF plot; C) RG plot; D) SASA plot.
+                    </p>
+                    <img src="https://static.igem.wiki/teams/5813/modeling/27-2.svg" alt="figure 7" className="figure_chickme" />
+                    <p className="reference_text">
+                      Figure 7: ChikME_2 protein before (A), after Molecular Dynamics simulation (B), and during an alignment (C).
+                    </p>
+                    <img src="https://static.igem.wiki/teams/5813/modeling/28-2.svg" alt="figure 8 " className="figure_chickme" />
+                    <p className="reference_text">Figure 8: ChikME_2 surface after molecular dynamics simulation.</p>
+                    <p className="subparagrath">
+                      Furthermore, a Ramachandran plot was generated to analyze the final geometry of ChikME_2 (Figure 9). The results showed that, after the molecular dynamics simulation, the protein adopted a structure of high quality.
+                    </p>
+                    <img src="https://static.igem.wiki/teams/5813/modeling/29-2.svg" alt="figure 9" className="figure_chickme" />
+                    <p className="reference_text">
+                      Figure 9: Ramachandran plot of ChikME_3 protein before (A) and after refinement (B), showing that 92.1% of residues were in favored regions and 99.3% of residues were in allowed  regions
+                    </p>
                   </div>
                 </div>
               </div>

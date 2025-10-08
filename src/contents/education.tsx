@@ -720,7 +720,7 @@ export function Education() {
           />
           <h2
             className="spreading__container__text"
-            id="Scientific and professional events"
+            id="Scientific-and-professional-events"
           >
             3. Scientific and Professional events
           </h2>
@@ -810,7 +810,7 @@ export function Education() {
               </a>
             </li>
             <li>
-              <a href="#our__solution" className="sumario">
+              <a href="#Scientific-and-professional-events" className="sumario">
                 Scientific and professional events
               </a>
             </li>

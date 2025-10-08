@@ -1632,7 +1632,7 @@ export function Model() {
             </Accordion>
           </div>
           <div>
-            <h1 className="subtittle">ChickME</h1>
+            <h1 className="subtittle" id="CHICKME">ChickME</h1>
             <img
               src="https://static.igem.wiki/teams/5813/modeling/mascotes-chickme.svg"
               alt="chickme mascote"
@@ -1831,7 +1831,7 @@ export function Model() {
             </Accordion>
           </div>
                 <div className="image__tag">
-                  <h1 className="subtittle">PANFLAVI</h1>
+                  <h1 className="subtittle" id="PANFLAVI">PANFLAVI</h1>
                   <h1 className="subtittle">Overview</h1>
                   <p className="subparagrath">
                     Developing a multiepitope protein model to detect DENV and ZIKV, we
@@ -1940,12 +1940,12 @@ export function Model() {
               </a>
             </li>
             <li>
-              <a href="#dme" className="sumario">
+              <a href="#CHICKME" className="sumario">
                 CHICKME
               </a>
             </li>
             <li>
-              <a href="#dme" className="sumario">
+              <a href="#PANFLAVI" className="sumario">
                 PANFLAVI
               </a>
             </li>

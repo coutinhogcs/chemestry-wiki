@@ -290,7 +290,7 @@ export function Entrepreneurship() {
             <div className="image__tag">
               <h1
                 className="spreading__container__text"
-                id="Market_Entry_Strategy "
+                id="market"
               >
                 4. Market Entry Strategy
               </h1>
@@ -421,7 +421,7 @@ export function Entrepreneurship() {
             <div className="image__tag">
               <h1
                 className="spreading__container__text"
-                id="Technology_Description "
+                id="Technology_Description"
               >
                 5. Technology Description
               </h1>
@@ -512,7 +512,7 @@ export function Entrepreneurship() {
               </p>
             </div>
             <div className="image__tag">
-              <h1 className="spreading__container__text" id="SWOT_Analysis ">
+              <h1 className="spreading__container__text" id="SWOT_Analysis">
                 6. SWOT Analysis
               </h1>
               <p className="subparagrath">
@@ -541,7 +541,7 @@ export function Entrepreneurship() {
             <div className="image__tag">
               <h1
                 className="spreading__container__text"
-                id="Canvas_value_proposition "
+                id="Canvas_value_proposition"
               >
                 7. Canvas Value Proposition
               </h1>
@@ -569,7 +569,7 @@ export function Entrepreneurship() {
               />
             </div>
             <div className="image__tag">
-              <h1 className="spreading__container__text" id="Value_Chain ">
+              <h1 className="spreading__container__text" id="Value_Chain">
                 8. Value Chain
               </h1>
               <p className="subparagrath">
@@ -629,7 +629,7 @@ export function Entrepreneurship() {
               />
             </div>
             <div className="image__tag">
-              <h1 className="spreading__container__text" id="PESTEL_Analysis ">
+              <h1 className="spreading__container__text" id="PESTEL_Analysis">
                 10. PESTEL Analysis
               </h1>
               <p className="subparagrath">
@@ -784,7 +784,7 @@ export function Entrepreneurship() {
             <div className="image__tage">
               <h1
                 className="spreading__container__text"
-                id="Competitor_Analysis "
+                id="Competitor_Analysis"
               >
                 11. Competitor Analysis
               </h1>
@@ -803,7 +803,7 @@ export function Entrepreneurship() {
               />
             </div>
             <div className="image__tag">
-              <h1 className="spreading__container__text" id="Risk_Matrix ">
+              <h1 className="spreading__container__text" id="Risk_Matrix">
                 12. Risk Matrix
               </h1>
               <img
@@ -815,7 +815,7 @@ export function Entrepreneurship() {
             <div className="image__tag">
               <h1
                 className="spreading__container__text"
-                id="Protection_Strategy "
+                id="Protection_Strategy"
               >
                 13. Protection Strategy
               </h1>
@@ -872,7 +872,7 @@ export function Entrepreneurship() {
                 added to strengthen the patent application.
               </p>
             </div>
-            <h1 className="spreading__container__text" id="Finances ">
+            <h1 className="spreading__container__text" id="Finances">
               14. Finances
             </h1>
             <h1 className="subtitle" id="Valuation">
@@ -1060,7 +1060,7 @@ export function Entrepreneurship() {
               seeking support from the NIT (Technology Innovation Center) and
               technology transfer specialists to facilitate negotiations.
             </p>
-            <h1 className="spreading__container__text" id="Marketing_Strategy ">
+            <h1 className="spreading__container__text" id="Marketing_Strategy">
               15. Marketing Strategy
             </h1>
             <h1 className="subtitle" id="Protection_Strategy ">
@@ -1132,7 +1132,7 @@ export function Entrepreneurship() {
             />
             <h1
               className="spreading__container__text"
-              id="Legal_and_Regulatory_Aspects "
+              id="Legal_and_Regulatory_Aspects"
             >
               16. Legal and Regulatory Aspects of DiagSyn
             </h1>
@@ -1212,7 +1212,7 @@ export function Entrepreneurship() {
               enable the product’s market entry and to ensure its scientific,
               clinical, and regulatory credibility.
             </p>
-            <h1 className="spreading__container__text" id="Next_Steps ">
+            <h1 className="spreading__container__text" id="Next_Steps">
               17. Next Steps
             </h1>
             <p className="subparagrath">
@@ -1320,7 +1320,7 @@ export function Entrepreneurship() {
               </a>
             </li>
             <li>
-              <a href="Unmet_needs" className="sumario">
+              <a href="#Unmet_needs" className="sumario">
                 1. Unmet needs
               </a>
             </li>
@@ -1335,7 +1335,7 @@ export function Entrepreneurship() {
               </a>
             </li>
             <li>
-              <a href="#Market_Entry_Strategy" className="sumario">
+              <a href="#market" className="sumario">
                 4. Market Entry Strategy
               </a>
             </li>

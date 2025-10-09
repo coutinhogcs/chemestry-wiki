@@ -43,20 +43,27 @@ export function Home() {
       <div className="line"></div>
       <section className="content__container">
         <h2 className="text__component__begin">
-          Dengue infects up to 400 million people every year, according to the{" "}
+          Dengue infects up to{" "}
           <strong style={{ color: "var(--secondary-color)" }}>
-            World Health Organization (WHO)
+            400 million people every year
           </strong>
+          , according to the World Health Organization (WHO)
         </h2>
       </section>
       <div className="grid_container_map">
         <div className="section_1">
           <h2 className="second__component__text">
-            Climate change and El Niño phenomenon expand the survival of the Aedes
-            aegypti mosquito,{" "}
-            <span className="underline">accelerating the epidemic</span>
+            Climate change and El Niño phenomenon expand the survival of the
+            Aedes aegypti mosquito,{" "}
+            <b
+              style={{
+                background: "var(--primary-color)",
+                color: "var(--secondary-color)",
+              }}
+            >
+              accelerating the epidemic!
+            </b>
           </h2>
-          
         </div>
         <aside className="section_2">
           <img
@@ -95,9 +102,17 @@ export function Home() {
             className="fourth__component__image"
           />
         </div>
-        <img src="https://static.igem.wiki/teams/5813/home/bolinhas-homeee.svg" alt="teste" className="teste" />
+        <img
+          src="https://static.igem.wiki/teams/5813/home/bolinhas-homeee.svg"
+          alt="teste"
+          className="teste"
+        />
         <div className="hands_up_container">
-          <img src="https://static.igem.wiki/teams/5813/home/mao-direita-ezgif-com-crop.webp" alt="mao pra cima" className="hand_up" />
+          <img
+            src="https://static.igem.wiki/teams/5813/home/mao-direita-ezgif-com-crop.webp"
+            alt="mao pra cima"
+            className="hand_up"
+          />
         </div>
       </div>
       <div className="main_five_container">
@@ -135,13 +150,24 @@ export function Home() {
               alt="Multi-epitope protein part 2"
               className="molecula-parte-2"
             />
-            <img src="https://static.igem.wiki/teams/5813/home/img-3168.webp" alt="Multi-epitope protein part 3" className="molecula-parte-2" />
+            <img
+              src="https://static.igem.wiki/teams/5813/home/img-3168.webp"
+              alt="Multi-epitope protein part 3"
+              className="molecula-parte-2"
+            />
           </div>
           <h1 className="five__text__component">
             The Rio_UFRJ_Brazil team designed three{" "}
-            <span className="underline">recombinant proteins</span> to serve as
-            specific biomarkers for the serological diagnosis of Dengue, Zika,
-            and Chikungunya.
+            <b
+              style={{
+                background: "var(--primary-color)",
+                color: "var(--secondary-color)",
+              }}
+            >
+              recombinant proteins
+            </b>{" "}
+            to serve as specific biomarkers for the serological diagnosis of
+            Dengue, Zika, and Chikungunya.
           </h1>
         </div>
       </div>
@@ -214,7 +240,15 @@ export function Home() {
             />
           </a>
         </section>
-        <div className="promo_video_container"><iframe title="Rio-UFRJ-Brazil: The Powerful Tests - OsirisRioUFRJ (2025) - Project Promotion [English]" src="https://video.igem.org/videos/embed/eg9GPYdcRfMms1z1SqiZ1w" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms" className="promo_video"></iframe></div>
+        <div className="promo_video_container">
+          <iframe
+            title="Rio-UFRJ-Brazil: The Powerful Tests - OsirisRioUFRJ (2025) - Project Promotion [English]"
+            src="https://video.igem.org/videos/embed/eg9GPYdcRfMms1z1SqiZ1w"
+            allow="fullscreen"
+            sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
+            className="promo_video"
+          ></iframe>
+        </div>
       </div>
       <div className="line"></div>
     </main>

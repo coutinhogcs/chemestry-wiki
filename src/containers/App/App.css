@@ -126,10 +126,10 @@ body {
 
 .text__component__begin {
   font-family: 'Urbanist' sans-serif;
-  font-weight: 600;
+  font-weight: 800;
   font-size: 3em;
-  color: white;
-  width: 70%;
+  color: var(--primary-color);
+  max-width: 70%;
   padding-right: 2%;
   margin-left: 65%;
   padding-top: 6%;
@@ -162,8 +162,8 @@ body {
 .second__component__text {
   font-family: 'Urbanist', sans-serif;
   font-size: 3rem;
-  font-weight: 600;
-  color: #F5F0E7;
+  font-weight: 800;
+  color: var(--primary-color);
 }
 
 .image__component_brasil {
@@ -2006,11 +2006,6 @@ li {
     font-size: 0.8rem;
     /* tamanho menor para celular */
   }
-}
-.sumario-subitem {
-    list-style: none; /* Remove a bolinha */
-    margin: 0;
-    padding: 0;
 }
 .sumario-subitem li a {
     padding-left: 20px; 

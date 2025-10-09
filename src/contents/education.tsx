@@ -51,8 +51,8 @@ export function Education() {
                   1. Children (elementary school)
                 </h2>
 
-                <ul className="subtitle">
-                  <li>Biology Workshop - Escola Municipal Machado de Assis</li>
+                <ul className="subtitle" id="Biology_Workshop">
+                  <li>Biology Workshop - Escola Municipal Machado de Assis </li>
                 </ul>
                 <p className="subparagrath">
                   On August 18th, we visited this school and we had the
@@ -229,7 +229,7 @@ export function Education() {
                   alt="feedback2"
                   className="palestra__image"
                 />
-                <ul className="subtitle">
+                <ul className="subtitle" id="Nutrition_Talk">
                   <li>Nutrition Talk - Espaço Ciência Viva</li>
                 </ul>
                 <img
@@ -307,7 +307,7 @@ export function Education() {
                 reach an even broader audience.
               </p>
               <h4 className="title__cascade">What did we do?</h4>
-              <ul className="subtitle">
+              <ul className="subtitle" id="Synthetic_Biology_Course">
                 <li>Synthetic Biology Course - IBQM/UFRJ Summer Program</li>
               </ul>
               <p className="subparagrath">
@@ -384,7 +384,7 @@ export function Education() {
                   }}
                 />
               </p>
-              <ul className="subtitle">
+              <ul className="subtitle" id="Presentation_at">
                 <li>Presentation at Biomedicine Week</li>
               </ul>
               <p className="subparagrath">
@@ -410,7 +410,7 @@ export function Education() {
                 alt="palestra"
                 className="palestra__image"
               />
-              <ul className="subtitle">
+              <ul className="subtitle" id="Workshop_and">
                 <li>Workshop and Presentation at Biotechnology Symposium</li>
               </ul>
               <Accordion title="Workshop">
@@ -501,10 +501,15 @@ export function Education() {
                   monitoring. During this presentation, we were able to reach
                   over 150 people.
                 </p>
+                <img
+                  src="https://static.igem.wiki/teams/5813/educacional/palestravirus.svg"
+                  alt="palestra__image"
+                  className="palestra__image"
+                />
               </Accordion>
             </section>
           </div>
-          <ul className="subtitle">
+          <ul className="subtitle" id="cbbs">
             <li>
               Contribution to the Brazilian Synthetic Biology Olympiad (OBBS)
             </li>
@@ -550,7 +555,7 @@ export function Education() {
             concepts understandable to people of all ages and backgrounds.
           </p>{" "}
           <h4 className="title__cascade">What did we do?</h4>
-          <ul className="subtitle">
+          <ul className="subtitle" id="DiagSyn">
             <li>
               DiagSyn – Arboviruses Brazil (Pandemic version at Rio Innovation
               Week)– Interactive Activity to Teach Arboviruses and Epidemics
@@ -665,7 +670,7 @@ export function Education() {
             knowledge into something practical, useful, and inclusive, extending
             beyond the university walls and directly impacting people’s lives.
           </p>{" "}
-           <div className="button_container_education">
+          <div className="button_container_education">
             <a
               href="https://static.igem.wiki/teams/5813/educacional/recipe-book-igem-2025-3-compressed.pdf"
               target="_blank"
@@ -678,7 +683,6 @@ export function Education() {
               />
             </a>
           </div>
-         
           <p className="ancor__education">
             Please click the links below to download our cookbook in the
             language version you need:{" "}
@@ -696,7 +700,7 @@ export function Education() {
               [English]
             </a>
           </p>
-          <ul className="subtitle">
+          <ul className="subtitle" id="social_media">
             <li>Social Media</li>
           </ul>
           <p className="subparagrath">
@@ -722,9 +726,9 @@ export function Education() {
             className="spreading__container__text"
             id="Scientific-and-professional-events"
           >
-            3. Scientific and Professional events
+            4. Scientific and Professional events
           </h2>
-          <ul className="subtitle">
+          <ul className="subtitle" id="sp">
             <li>Presentation at Brazilian Congress of Synthetic Biology</li>
           </ul>
           <p className="subparagrath">
@@ -742,7 +746,7 @@ export function Education() {
             alt="palestra"
             className="palestra__image"
           />
-          <ul className="subtitle">
+          <ul className="subtitle" id="riw_">
             <li>Rio Innovation Week (RIW)</li>
           </ul>
           <p className="subparagrath">
@@ -784,36 +788,108 @@ export function Education() {
         </article>
         <aside className="sidebar">
           <ul>
-            <li>
-              <a href="#ourgoal" className="sumario">
-                Our Goal
+            <a href="#ourgoal" className="sumario">
+              Our Goal
+            </a>
+
+            <div>
+              <a href="#children" className="principal">
+                1. Children
               </a>
-            </li>
-            <li>
-              <a href="#children" className="sumario">
-                Children
-              </a>
-            </li>
-            <li>
+              <ul class="sumario-subitem">
+                <li>
+                  <a href="#Biology_Workshop" className="sumario">
+                    Biology Workshop
+                  </a>
+                </li>
+              </ul>
+              <ul class="sumario-subitem">
+                <li>
+                  <a href="#Nutrition_Talk" className="sumario">
+                    Nutrition Talk
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div>
               <a href="#youth" className="sumario">
-                Youth and University Students
+                2. Youth and University Students
               </a>
-            </li>
-            <li>
+              <ul class="sumario-subitem">
+                <li>
+                  <a href="#Synthetic_Biology_Course" className="sumario">
+                    Synthetic Biology Course
+                  </a>
+                </li>
+              </ul>
+              <ul class="sumario-subitem">
+                <li>
+                  <a href="#Presentation_at" className="sumario">
+                    Presentation
+                  </a>
+                </li>
+              </ul>
+              <ul class="sumario-subitem">
+                <li>
+                  <a href="#Workshop_and" className="sumario">
+                    Workshop
+                  </a>
+                </li>
+              </ul>
+              <ul class="sumario-subitem">
+                <li>
+                  <a href="#cbbs" className="sumario">
+                    Brazilian Synthetic Biology Olympiad
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div>
               <a href="#Communit_and_General_Public" className="sumario">
-                Community and General Public
+                3. Community and General Public
               </a>
-            </li>
-            <li>
-              <a href="#recipe-book" className="sumario">
-                Recipe Book
-              </a>
-            </li>
-            <li>
+              <ul class="sumario-subitem">
+                <li>
+                  <a href="#DiagSyn" className="sumario">
+                    DiagSyn - Interactive Activity
+                  </a>
+                </li>
+              </ul>
+              <ul class="sumario-subitem">
+                <li>
+                  <a href="#recipe-book" className="sumario">
+                    Recipe Book
+                  </a>
+                </li>
+              </ul>
+              <ul class="sumario-subitem">
+                <li>
+                  <a href="#social_media" className="sumario">
+                    Social Media
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div>
               <a href="#Scientific-and-professional-events" className="sumario">
-                Scientific and professional events
+                4. Scientific and professional events
               </a>
-            </li>
+              <ul class="sumario-subitem">
+                <li>
+                  <a href="#sp" className="sumario">
+                    Brazilian Congress of Synthetic Biology
+                  </a>
+                </li>
+              </ul>
+              <ul class="sumario-subitem">
+                <li>
+                  <a href="#riw_" className="sumario">
+                    Rio Innovation Week
+                  </a>
+                </li>
+              </ul>
+            </div>
           </ul>
         </aside>
       </section>

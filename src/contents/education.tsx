@@ -796,14 +796,14 @@ export function Education() {
               <a href="#children" className="principal">
                 1. Children
               </a>
-              <ul class="sumario-subitem">
+              <ul className="sumario-subitem">
                 <li>
                   <a href="#Biology_Workshop" className="sumario">
                     Biology Workshop
                   </a>
                 </li>
               </ul>
-              <ul class="sumario-subitem">
+              <ul className="sumario-subitem">
                 <li>
                   <a href="#Nutrition_Talk" className="sumario">
                     Nutrition Talk
@@ -815,28 +815,28 @@ export function Education() {
               <a href="#youth" className="sumario">
                 2. Youth and University Students
               </a>
-              <ul class="sumario-subitem">
+              <ul className="sumario-subitem">
                 <li>
                   <a href="#Synthetic_Biology_Course" className="sumario">
                     Synthetic Biology Course
                   </a>
                 </li>
               </ul>
-              <ul class="sumario-subitem">
+              <ul className="sumario-subitem">
                 <li>
                   <a href="#Presentation_at" className="sumario">
                     Presentation
                   </a>
                 </li>
               </ul>
-              <ul class="sumario-subitem">
+              <ul className="sumario-subitem">
                 <li>
                   <a href="#Workshop_and" className="sumario">
                     Workshop
                   </a>
                 </li>
               </ul>
-              <ul class="sumario-subitem">
+              <ul className="sumario-subitem">
                 <li>
                   <a href="#cbbs" className="sumario">
                     Brazilian Synthetic Biology Olympiad
@@ -848,21 +848,21 @@ export function Education() {
               <a href="#Communit_and_General_Public" className="sumario">
                 3. Community and General Public
               </a>
-              <ul class="sumario-subitem">
+              <ul className="sumario-subitem">
                 <li>
                   <a href="#DiagSyn" className="sumario">
                     DiagSyn - Interactive Activity
                   </a>
                 </li>
               </ul>
-              <ul class="sumario-subitem">
+              <ul className="sumario-subitem">
                 <li>
                   <a href="#recipe-book" className="sumario">
                     Recipe Book
                   </a>
                 </li>
               </ul>
-              <ul class="sumario-subitem">
+              <ul className="sumario-subitem">
                 <li>
                   <a href="#social_media" className="sumario">
                     Social Media
@@ -875,14 +875,14 @@ export function Education() {
               <a href="#Scientific-and-professional-events" className="sumario">
                 4. Scientific and professional events
               </a>
-              <ul class="sumario-subitem">
+              <ul className="sumario-subitem">
                 <li>
                   <a href="#sp" className="sumario">
                     Brazilian Congress of Synthetic Biology
                   </a>
                 </li>
               </ul>
-              <ul class="sumario-subitem">
+              <ul className="sumario-subitem">
                 <li>
                   <a href="#riw_" className="sumario">
                     Rio Innovation Week
